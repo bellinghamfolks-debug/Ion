@@ -1,0 +1,242 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "It must be, it can't be: working things out",
+  "titleAr": "الاستنتاج: لا بد وربما ومستحيل",
+  "explain": [
+   "حين تستنتج من دليل تستعمل الأفعال نفسها بمعنى آخر: must «لا بد أنه»، وmight «ربما»، وcan't «لا يمكن أن يكون». عكس must في الاستنتاج can't، لا mustn't.",
+   "للماضي أضف have مع التصريف الثالث: He must have forgotten «لا بد أنه نسي»."
+  ],
+  "forms": [
+   {
+    "form": "must be / must have + ت3",
+    "when": "واثق أنه صحيح"
+   },
+   {
+    "form": "might, may, could be / have + ت3",
+    "when": "ممكن"
+   },
+   {
+    "form": "can't be / can't have + ت3",
+    "when": "واثق أنه غير صحيح"
+   },
+   {
+    "form": "must be + ing",
+    "when": "لا بد أنه يفعل الآن"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The lights are off. They must be asleep.",
+    "ar": "الأنوار مطفأة. لا بد أنهم نائمون."
+   },
+   {
+    "en": "That can't be Tom. He's in Peru.",
+    "ar": "لا يمكن أن يكون هذا توم. هو في بيرو."
+   },
+   {
+    "en": "She might be stuck in traffic.",
+    "ar": "ربما علقت في الزحام."
+   },
+   {
+    "en": "You must have dropped it on the bus.",
+    "ar": "لا بد أنك أسقطته في الحافلة."
+   },
+   {
+    "en": "He can't have read the email.",
+    "ar": "لا يمكن أن يكون قد قرأ الرسالة."
+   },
+   {
+    "en": "Somebody must be cooking. Smell that!",
+    "ar": "لا بد أن أحدًا يطبخ. شم هذه الرائحة!"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "It mustn't be true. (أستنتج أنه غير صحيح)",
+    "right": "It can't be true.",
+    "whyAr": "عكس must في الاستنتاج can't."
+   },
+   {
+    "wrong": "She must has left.",
+    "right": "She must have left.",
+    "whyAr": "بعد must الفعل في أصله have."
+   },
+   {
+    "wrong": "He might forgot.",
+    "right": "He might have forgotten.",
+    "whyAr": "للماضي have مع التصريف الثالث."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "You've been working since six. You ____ exhausted.",
+    "choices": [
+     "must be",
+     "can't be",
+     "must have"
+    ],
+    "answer": "must be",
+    "why": "دليل قوي."
+   },
+   {
+    "q": "The ground is dry, so it ____ last night.",
+    "choices": [
+     "can't have rained",
+     "must have rained",
+     "might rain"
+    ],
+    "answer": "can't have rained",
+    "why": "الدليل ينفي المطر."
+   },
+   {
+    "q": "\"She may have missed the bus\" means ____.",
+    "choices": [
+     "perhaps she missed it",
+     "she was allowed to miss it",
+     "she definitely missed it"
+    ],
+    "answer": "perhaps she missed it",
+    "why": "احتمال."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ must",
+    "given": "I'm sure he is at work.",
+    "answers": [
+     "He must be at work."
+    ],
+    "why": "واثق أنه صحيح."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ can't",
+    "given": "I'm sure this isn't the right address.",
+    "answers": [
+     "This can't be the right address."
+    ],
+    "why": "واثق أنه غير صحيح."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ might",
+    "given": "Perhaps they missed the train.",
+    "answers": [
+     "They might have missed the train."
+    ],
+    "why": "احتمال في الماضي."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ must",
+    "given": "I'm sure someone took it by mistake.",
+    "answers": [
+     "Someone must have taken it by mistake."
+    ],
+    "why": "استنتاج عن الماضي."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا بد أنك جائع.",
+    "given": "",
+    "answers": [
+     "You must be hungry."
+    ],
+    "why": "دليل حاضر."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا بد أنني تركت مفاتيحي في السيارة.",
+    "given": "",
+    "answers": [
+     "I must have left my keys in the car."
+    ],
+    "why": "استنتاج عن الماضي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "They must went home early.",
+    "answers": [
+     "They must have gone home early."
+    ],
+    "why": "have مع التصريف الثالث."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين",
+    "given": "He ____ be her father! He's only twenty.",
+    "answers": [
+     "can not",
+     "cannot"
+    ],
+    "why": "نكتبها cannot أو can't، والمعنى مستحيل."
+   },
+   {
+    "kind": "say",
+    "ask": "طرق أحد الباب، وأنت تنتظر البيتزا. استنتج",
+    "given": "",
+    "answers": [
+     "That must be the pizza.",
+     "It must be the pizza.",
+     "That must be the pizza guy.",
+     "That must be our pizza.",
+     "That must be my pizza."
+    ],
+    "why": "استنتاج قوي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She can't have hear you. Say it louder.",
+    "answers": [
+     "She can't have heard you. Say it louder."
+    ],
+    "why": "التصريف الثالث heard."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ can't",
+    "given": "I'm sure she didn't write this.",
+    "answers": [
+     "She can't have written this."
+    ],
+    "why": "نفي عن الماضي."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ might",
+    "given": "Maybe he's sleeping.",
+    "answers": [
+     "He might be sleeping."
+    ],
+    "why": "احتمال الآن."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "It must to be expensive.",
+    "answers": [
+     "It must be expensive."
+    ],
+    "why": "لا to بعد must."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ربما نسي الموعد.",
+    "given": "",
+    "answers": [
+     "He might have forgotten the appointment.",
+     "He may have forgotten the appointment.",
+     "He could have forgotten the appointment."
+    ],
+    "why": "احتمال في الماضي."
+   }
+  ]
+ },
+ "log": []
+}

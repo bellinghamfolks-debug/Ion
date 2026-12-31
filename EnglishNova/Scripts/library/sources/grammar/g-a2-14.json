@@ -1,0 +1,251 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Have to, must, should",
+  "titleAr": "يجب وينبغي",
+  "explain": [
+   "have to واجب من الخارج كقانون أو عمل، وmust أقوى وتأتي في اللافتات والقواعد، وshould نصيحة لا واجب.",
+   "الفرق المهم في النفي: mustn't تعني ممنوع، أما don't have to فتعني لا داعي، والخيار لك."
+  ],
+  "forms": [
+   {
+    "form": "have to / has to + فعل",
+    "when": "واجب"
+   },
+   {
+    "form": "must + فعل",
+    "when": "قاعدة قوية"
+   },
+   {
+    "form": "should / shouldn't + فعل",
+    "when": "نصيحة"
+   },
+   {
+    "form": "don't have to / mustn't",
+    "when": "لا داعي / ممنوع"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I have to work on Saturday.",
+    "ar": "يجب أن أعمل يوم السبت."
+   },
+   {
+    "en": "You should see a doctor.",
+    "ar": "ينبغي أن ترى طبيبًا."
+   },
+   {
+    "en": "You mustn't touch this wire.",
+    "ar": "ممنوع أن تلمس هذا السلك."
+   },
+   {
+    "en": "You don't have to pay now.",
+    "ar": "لا داعي أن تدفع الآن."
+   },
+   {
+    "en": "Does she have to wear a uniform?",
+    "ar": "هل يجب أن ترتدي زيًا؟"
+   },
+   {
+    "en": "We had to walk home.",
+    "ar": "اضطررنا إلى المشي إلى البيت."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "You must to wait.",
+    "right": "You must wait.",
+    "whyAr": "لا to بعد must."
+   },
+   {
+    "wrong": "She have to go.",
+    "right": "She has to go.",
+    "whyAr": "مفرد غائب."
+   },
+   {
+    "wrong": "You shouldn't to worry.",
+    "right": "You shouldn't worry.",
+    "whyAr": "لا to بعد should."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The museum is free. You ____ buy a ticket.",
+    "choices": [
+     "don't have to",
+     "mustn't",
+     "must"
+    ],
+    "answer": "don't have to",
+    "why": "لا داعي، وليس ممنوعًا."
+   },
+   {
+    "q": "You look tired. You ____ go to bed early.",
+    "choices": [
+     "should",
+     "has to",
+     "shouldn't"
+    ],
+    "answer": "should",
+    "why": "نصيحة."
+   },
+   {
+    "q": "This medicine is only for adults. Children ____ take it.",
+    "choices": [
+     "mustn't",
+     "don't have to",
+     "should"
+    ],
+    "answer": "mustn't",
+    "why": "ممنوع."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: يجب أن أذهب الآن.",
+    "given": "",
+    "answers": [
+     "I have to go now.",
+     "I must go now.",
+     "I've got to go now."
+    ],
+    "why": "have to هي الأشيع في الكلام."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ينبغي أن تشرب ماءً أكثر.",
+    "given": "",
+    "answers": [
+     "You should drink more water."
+    ],
+    "why": "نصيحة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He must to finish today.",
+    "answers": [
+     "He must finish today."
+    ],
+    "why": "احذف to."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر I إلى My brother وما يلزم",
+    "given": "I have to get up at five.",
+    "answers": [
+     "My brother has to get up at five."
+    ],
+    "why": "has مع المفرد الغائب."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي وابدأ بـ Yesterday",
+    "given": "We have to wait outside.",
+    "answers": [
+     "Yesterday we had to wait outside.",
+     "Yesterday, we had to wait outside."
+    ],
+    "why": "ماضي have to هو had to."
+   },
+   {
+    "kind": "say",
+    "ask": "صديقك عنده صداع شديد. انصحه أن يرتاح",
+    "given": "",
+    "answers": [
+     "You should rest.",
+     "You should get some rest.",
+     "You should take a rest.",
+     "You should have a rest."
+    ],
+    "why": "نصيحة بـ should."
+   },
+   {
+    "kind": "re",
+    "ask": "عبّر عن أنه لا داعي للأمر",
+    "given": "You must bring a gift.",
+    "answers": [
+     "You don't have to bring a gift.",
+     "You do not have to bring a gift.",
+     "You don't need to bring a gift."
+    ],
+    "why": "لا داعي لا تعني ممنوع."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Do she has to leave?",
+    "answers": [
+     "Does she have to leave?"
+    ],
+    "why": "تنتقل العلامة إلى does."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا ينبغي أن تقود وأنت متعب.",
+    "given": "",
+    "answers": [
+     "You shouldn't drive when you're tired.",
+     "You shouldn't drive when you are tired.",
+     "You should not drive when you're tired."
+    ],
+    "why": "نصيحة بعدم الفعل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين",
+    "given": "It's a secret. You ____ anyone.",
+    "answers": [
+     "mustn't tell",
+     "can't tell",
+     "shouldn't tell"
+    ],
+    "why": "منع."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My mother have to take two pills a day.",
+    "answers": [
+     "My mother has to take two pills a day."
+    ],
+    "why": "مفرد غائب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا داعي أن تنتظرني.",
+    "given": "",
+    "answers": [
+     "You don't have to wait for me.",
+     "You don't need to wait for me."
+    ],
+    "why": "لا داعي."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي وابدأ بـ Last year",
+    "given": "I have to sell my car.",
+    "answers": [
+     "Last year I had to sell my car.",
+     "Last year, I had to sell my car."
+    ],
+    "why": "ماضي have to."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك سائح: What should I visit? انصحه بزيارة السوق القديم",
+    "given": "",
+    "answers": [
+     "You should visit the old market.",
+     "You should see the old market.",
+     "You should go to the old market."
+    ],
+    "why": "نصيحة."
+   }
+  ]
+ },
+ "log": []
+}

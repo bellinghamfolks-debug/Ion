@@ -1,0 +1,250 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "At seven, on Monday, in June",
+  "titleAr": "حروف الجر مع الزمن",
+  "explain": [
+   "من الأدق إلى الأوسع: at لساعة محددة، وon ليوم، وin لشهر أو سنة أو جزء من اليوم.",
+   "استثناءات تُحفظ: at night، at the weekend في بريطانيا وon the weekend في أمريكا. ولا حرف جر قبل next وlast وevery وthis."
+  ],
+  "forms": [
+   {
+    "form": "at + ساعة",
+    "when": "at half past nine"
+   },
+   {
+    "form": "on + يوم أو تاريخ",
+    "when": "on May 3rd"
+   },
+   {
+    "form": "in + شهر، سنة، فصل",
+    "when": "in 2020, in winter"
+   },
+   {
+    "form": "from… to… / until",
+    "when": "من… إلى… / حتى"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The meeting is at ten.",
+    "ar": "الاجتماع في العاشرة."
+   },
+   {
+    "en": "I was born on a Friday.",
+    "ar": "ولدت يوم جمعة."
+   },
+   {
+    "en": "It's hot in August.",
+    "ar": "الجو حار في أغسطس."
+   },
+   {
+    "en": "We study in the evening.",
+    "ar": "ندرس في المساء."
+   },
+   {
+    "en": "The shop is open until midnight.",
+    "ar": "المتجر مفتوح حتى منتصف الليل."
+   },
+   {
+    "en": "See you next week.",
+    "ar": "أراك الأسبوع القادم."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I wake up in six o'clock.",
+    "right": "I wake up at six o'clock.",
+    "whyAr": "الساعة مع at."
+   },
+   {
+    "wrong": "He came at Sunday.",
+    "right": "He came on Sunday.",
+    "whyAr": "اليوم مع on."
+   },
+   {
+    "wrong": "We met in last year.",
+    "right": "We met last year.",
+    "whyAr": "لا حرف جر قبل last."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My exam is ____ Tuesday morning.",
+    "choices": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "why": "مع اسم اليوم نستعمل on حتى لو تبعه الصباح."
+   },
+   {
+    "q": "The bakery opens ____ 5 a.m.",
+    "choices": [
+     "at",
+     "on",
+     "in"
+    ],
+    "answer": "at",
+    "why": "ساعة محددة."
+   },
+   {
+    "q": "She graduated ____ 2019.",
+    "choices": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "in",
+    "why": "سنة."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: الموعد يوم الأربعاء في الثالثة.",
+    "given": "",
+    "answers": [
+     "The appointment is on Wednesday at three.",
+     "The appointment is at three on Wednesday.",
+     "The appointment is on Wednesday at 3.",
+     "The appointment is on Wednesday at three o'clock."
+    ],
+    "why": "يوم مع on، وساعة مع at."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف جر",
+    "given": "My birthday is ____ October.",
+    "answers": [
+     "in"
+    ],
+    "why": "شهر."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف جر",
+    "given": "I can't sleep ____ night.",
+    "answers": [
+     "at"
+    ],
+    "why": "استثناء يُحفظ."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The flight leaves on 7:15.",
+    "answers": [
+     "The flight leaves at 7:15."
+    ],
+    "why": "ساعة محددة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'll call you in tomorrow morning.",
+    "answers": [
+     "I'll call you tomorrow morning."
+    ],
+    "why": "لا حرف جر قبل tomorrow."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك موظف: When is your birthday? قل 4 يوليو",
+    "given": "",
+    "answers": [
+     "It's on July 4th.",
+     "On July 4th.",
+     "It's July 4th.",
+     "It's on July fourth.",
+     "July 4th.",
+     "It's on the fourth of July.",
+     "My birthday is on July 4th."
+    ],
+    "why": "التاريخ الكامل مع on."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أعمل من الثامنة إلى الرابعة.",
+    "given": "",
+    "answers": [
+     "I work from eight to four.",
+     "I work from 8 to 4.",
+     "I work from eight until four."
+    ],
+    "why": "من… إلى… مع from وto."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر Friday إلى the evening وما يلزم",
+    "given": "They arrive on Friday.",
+    "answers": [
+     "They arrive in the evening."
+    ],
+    "why": "جزء من اليوم مع in."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Wait here ____ I come back.",
+    "answers": [
+     "until",
+     "till"
+    ],
+    "why": "معنى حتى."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: في الشتاء تغلق المدرسة باكرًا.",
+    "given": "",
+    "answers": [
+     "In winter, the school closes early.",
+     "In the winter, the school closes early.",
+     "The school closes early in winter.",
+     "The school closes early in the winter."
+    ],
+    "why": "فصل من السنة."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We go there in every Friday.",
+    "answers": [
+     "We go there every Friday."
+    ],
+    "why": "لا حرف جر قبل every."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف جر",
+    "given": "The party is ____ Saturday night.",
+    "answers": [
+     "on"
+    ],
+    "why": "اسم اليوم حاضر."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ولدت في الصباح.",
+    "given": "",
+    "answers": [
+     "I was born in the morning."
+    ],
+    "why": "جزء من اليوم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف جر",
+    "given": "Let's meet ____ noon.",
+    "answers": [
+     "at"
+    ],
+    "why": "نقطة محددة من اليوم."
+   }
+  ]
+ },
+ "log": []
+}

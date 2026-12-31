@@ -1,0 +1,114 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Three sentences about me",
+  "titleAr": "ثلاث جمل عني",
+  "goalAr": "تكتب جملًا كاملة، فيها فعل وتنتهي بنقطة",
+  "plan": [
+   "اكتب اسمك وبلدك وعملك كلمات فقط",
+   "حوّل كل كلمة إلى جملة تبدأ بـ My أو I",
+   "راجع: حرف كبير في البداية ونقطة في النهاية"
+  ],
+  "phrases": [
+   {
+    "en": "My name is",
+    "ar": "اسمي"
+   },
+   {
+    "en": "I am from",
+    "ar": "أنا من"
+   },
+   {
+    "en": "I live in",
+    "ar": "أسكن في"
+   },
+   {
+    "en": "I work as",
+    "ar": "أعمل كـ"
+   }
+  ],
+  "good": [
+   "My name is Huda. I am from Yemen, but I live in Jeddah. I work as a nurse. I like my job."
+  ],
+  "weak": [
+   "my name huda, I from yemen and I live in jeddah and nurse I like"
+  ],
+  "differences": [
+   "كل جملة في النموذج الجيد فيها فعل: is وam وlive وwork. في الضعيف «my name huda» بلا فعل.",
+   "أسماء الأشخاص والبلدان والمدن تبدأ بحرف كبير: Huda, Yemen, Jeddah.",
+   "النقطة تفصل بين الأفكار. النموذج الضعيف سلسلة واحدة طويلة."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I from Egypt.",
+    "answers": [
+     "I am from Egypt.",
+     "I'm from Egypt."
+    ],
+    "why": "لا جملة بلا فعل."
+   },
+   {
+    "kind": "pt",
+    "ask": "أصلح الحروف الكبيرة",
+    "given": "my name is omar.",
+    "answers": [
+     "My name is Omar."
+    ],
+    "why": "أول الجملة واسم الشخص."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أعمل معلمًا.",
+    "given": "",
+    "answers": [
+     "I work as a teacher.",
+     "I am a teacher.",
+     "I'm a teacher."
+    ],
+    "why": "المهنة المفردة تحتاج إلى a."
+   },
+   {
+    "kind": "pt",
+    "ask": "ضع النقطة والحرف الكبير",
+    "given": "I live in Oman I am a student",
+    "answers": [
+     "I live in Oman. I am a student."
+    ],
+    "why": "فكرتان في جملتين."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ but",
+    "given": "I am from Syria. I live in Germany.",
+    "answers": [
+     "I am from Syria, but I live in Germany.",
+     "I am from Syria but I live in Germany.",
+     "I'm from Syria, but I live in Germany."
+    ],
+    "why": "but تصل بين أمرين مختلفين."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 12-40",
+    "ar": "من 12 إلى 40 كلمة"
+   },
+   {
+    "test": "sentences 3",
+    "ar": "ثلاث جمل على الأقل، كل واحدة تنتهي بنقطة"
+   },
+   {
+    "test": "capitals",
+    "ar": "كل جملة تبدأ بحرف كبير"
+   },
+   {
+    "test": "self",
+    "ar": "قرأت كل جملة وتأكدت أن فيها فعلًا"
+   }
+  ],
+  "task": "عرّف بنفسك في ثلاث جمل أو أربع: اسمك، ومن أين أنت، وماذا تعمل أو تدرس."
+ },
+ "log": []
+}

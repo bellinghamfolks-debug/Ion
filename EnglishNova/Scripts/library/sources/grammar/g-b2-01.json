@@ -1,0 +1,256 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "By the time I arrived: past perfect",
+  "titleAr": "الماضي التام",
+  "explain": [
+   "عندما تحكي قصة في الماضي ثم ترجع إلى ما وقع قبلها، استعمل had مع التصريف الثالث. إنه «ماضي الماضي».",
+   "لا تحتاج إليه إذا حكيت الأحداث بترتيبها. قارن: When I arrived, he left (وصلت ثم غادر) وWhen I arrived, he had left (كان قد غادر قبل وصولي)."
+  ],
+  "forms": [
+   {
+    "form": "had + التصريف الثالث",
+    "when": "she had left"
+   },
+   {
+    "form": "by the time + ماضٍ، had…",
+    "when": "حين وصلت كان قد…"
+   },
+   {
+    "form": "hadn't … before",
+    "when": "لم يسبق أن"
+   },
+   {
+    "form": "had been + ing",
+    "when": "نشاط استمر حتى نقطة في الماضي"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The train had already left when we got there.",
+    "ar": "كان القطار قد غادر حين وصلنا."
+   },
+   {
+    "en": "I realized I had left my phone at home.",
+    "ar": "أدركت أنني نسيت هاتفي في البيت."
+   },
+   {
+    "en": "She'd never flown before that day.",
+    "ar": "لم تكن قد سافرت بالطائرة قبل ذلك اليوم."
+   },
+   {
+    "en": "He was tired because he'd been driving all night.",
+    "ar": "كان متعبًا لأنه كان يقود طوال الليل."
+   },
+   {
+    "en": "Had you met her before the interview?",
+    "ar": "هل كنت قد قابلتها قبل المقابلة؟"
+   },
+   {
+    "en": "By midnight everyone had gone home.",
+    "ar": "بحلول منتصف الليل كان الجميع قد عادوا إلى بيوتهم."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "When I arrived, the shop has closed an hour before.",
+    "right": "When I arrived, the shop had closed an hour before.",
+    "whyAr": "قصة في الماضي، فنستعمل had لا has."
+   },
+   {
+    "wrong": "I had seen him yesterday.",
+    "right": "I saw him yesterday.",
+    "whyAr": "لا حدث لاحق نقارن به، فيكفي الماضي البسيط."
+   },
+   {
+    "wrong": "He told me he has lost his job.",
+    "right": "He told me he had lost his job.",
+    "whyAr": "فقدان العمل سبق إخباره لي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When I opened the box, someone ____ the cookies.",
+    "choices": [
+     "had eaten",
+     "has eaten",
+     "was eaten"
+    ],
+    "answer": "had eaten",
+    "why": "الأكل سبق الفتح."
+   },
+   {
+    "q": "\"When she came in, we stopped talking.\" What happened first?",
+    "choices": [
+     "She came in.",
+     "They stopped talking.",
+     "Both happened a day before."
+    ],
+    "answer": "She came in.",
+    "why": "ترتيب عادي بالماضي البسيط."
+   },
+   {
+    "q": "The road was wet because it ____ all morning.",
+    "choices": [
+     "had been raining",
+     "has been raining",
+     "is raining"
+    ],
+    "answer": "had been raining",
+    "why": "نشاط استمر حتى تلك اللحظة."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ because واستعمل had",
+    "given": "I forgot my wallet. So I couldn't pay.",
+    "answers": [
+     "I couldn't pay because I had forgotten my wallet.",
+     "I couldn't pay because I'd forgotten my wallet."
+    ],
+    "why": "النسيان سبق."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ by the time وابدأ بها",
+    "given": "We arrived at eight. The film started at half past seven.",
+    "answers": [
+     "By the time we arrived, the film had started.",
+     "By the time we arrived, the film had already started.",
+     "By the time we arrived, the movie had started."
+    ],
+    "why": "البداية سبقت وصولنا."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أكن قد رأيته من قبل.",
+    "given": "",
+    "answers": [
+     "I had never seen him before.",
+     "I'd never seen him before.",
+     "I hadn't seen him before."
+    ],
+    "why": "قبل لحظة في الماضي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She was sad because her cat has died.",
+    "answers": [
+     "She was sad because her cat had died."
+    ],
+    "why": "الموت سبق الحزن."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة leave",
+    "given": "I called his office, but he ____ already ____.",
+    "answers": [
+     "had left"
+    ],
+    "why": "had قبل already وleft بعدها."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر المعنى: كان قد غادر قبل وصولي",
+    "given": "When I arrived, he left.",
+    "answers": [
+     "When I arrived, he had left.",
+     "When I arrived, he'd left.",
+     "When I arrived, he had already left.",
+     "When I arrived, he'd already left."
+    ],
+    "why": "had تعيد الحدث إلى الوراء."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كنا ننتظر منذ ساعتين حين وصلت الحافلة.",
+    "given": "",
+    "answers": [
+     "We had been waiting for two hours when the bus came.",
+     "We had been waiting for two hours when the bus arrived.",
+     "We'd been waiting for two hours when the bus arrived.",
+     "We'd been waiting for two hours when the bus came."
+    ],
+    "why": "نشاط مستمر حتى نقطة في الماضي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "After I had woke up, I checked my messages.",
+    "answers": [
+     "After I had woken up, I checked my messages.",
+     "After I woke up, I checked my messages."
+    ],
+    "why": "التصريف الثالث woken، ومع after يكفي الماضي البسيط."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك المدير: Why didn't you answer my call? قل إنك كنت قد أطفأت هاتفك",
+    "given": "",
+    "answers": [
+     "I had turned off my phone.",
+     "I'd turned off my phone.",
+     "I had turned my phone off.",
+     "I'd turned my phone off.",
+     "Because I had turned off my phone.",
+     "I had switched off my phone.",
+     "I had switched my phone off."
+    ],
+    "why": "الإطفاء سبق الاتصال."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "It was the best meal I ____ ever eaten.",
+    "answers": [
+     "had"
+    ],
+    "why": "تفضيل في سياق ماضٍ."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ because واستعمل had",
+    "given": "I didn't sleep. So I was tired.",
+    "answers": [
+     "I was tired because I hadn't slept.",
+     "I was tired because I had not slept."
+    ],
+    "why": "قلة النوم سبقت التعب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أدركت أنني فقدت المفتاح.",
+    "given": "",
+    "answers": [
+     "I realized I had lost the key.",
+     "I realized that I had lost the key.",
+     "I realized I'd lost the key."
+    ],
+    "why": "الفقدان سبق الإدراك."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "By the time the police came, the thief has escaped.",
+    "answers": [
+     "By the time the police came, the thief had escaped."
+    ],
+    "why": "قصة ماضية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة never try",
+    "given": "I ____ never ____ coffee until I moved to Ethiopia.",
+    "answers": [
+     "had tried"
+    ],
+    "why": "had قبل never وtried بعدها."
+   }
+  ]
+ },
+ "log": []
+}

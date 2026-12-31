@@ -8,8 +8,8 @@
   "mistakes": [
    {
     "wrong": "Omar woke up early and he packed his bag and he drove to the airport and he met his client.",
-    "right": "Omar woke up early and packed his bag. Then he drove to the airport to meet his client.",
-    "whyAr": "تكرار and عدة مرات يثقل الجملة في الإنجليزية. الأفضل إنهاء الفكرة الأولى بنقطة، والبدء بظرف تتابع زمني مثل Then."
+    "right": "Omar woke up early and packed his bag. Then he drove to the airport and met his client.",
+    "whyAr": "الجملة الأولى مفهومة لكنها ثقيلة لكثرة and. الأحسن أن تنهي الفكرة الأولى بنقطة وتبدأ ما بعدها بكلمة مثل Then."
    },
    {
     "wrong": "My phone died, I couldn't call a taxi.",
@@ -24,7 +24,7 @@
    {
     "wrong": "We waited outside. And nobody answered the door. And it started raining.",
     "right": "We waited outside, but nobody answered the door. Soon after that, it started raining.",
-    "whyAr": "بدء كل جملة جديدة بكلمة And نقلاً للواو العربية يضعف النص المكتوب. الأفضل استعمال روابط تدل على التباين كـ but أو التتابع الزمني."
+    "whyAr": "بدء كل جملة بكلمة And يضعف النص المتصل، وإن جاز مرة لأثر مقصود. استعمل but للتباين وSoon after that للتتابع."
    }
   ],
   "examples": [

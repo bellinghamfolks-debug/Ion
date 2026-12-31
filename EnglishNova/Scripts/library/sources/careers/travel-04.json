@@ -78,7 +78,7 @@
    {
     "speaker": "Desk",
     "voice": "uk-male",
-    "text": "It's \"goodmorning\", one word, small letters.",
+    "text": "It's \"goodmorning\", one word, all lowercase.",
     "ar": "هي «goodmorning» كلمة واحدة بحروف صغيرة."
    },
    {
@@ -132,7 +132,7 @@
     "why": "قال next to the elevator."
    },
    {
-    "q": "How will she know the door is open?",
+    "q": "How will she know the door has unlocked?",
     "choices": [
      "by a sound",
      "by a light",

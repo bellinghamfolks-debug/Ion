@@ -46,7 +46,7 @@
     "why": "الجملة الختامية تلخص الأسباب."
    },
    {
-    "q": "Which sentence is clear about who was tired?",
+    "q": "Which sentence makes it clear that Sara was tired?",
     "choices": [
      "Sara was tired when she spoke to Muna.",
      "Sara spoke to Muna when she was tired.",
@@ -68,15 +68,15 @@
     "why": "البداية بالمحاولة الأولى ثم فشلها ثم المحاولة الثانية."
    },
    {
-    "q": "Which sentence uses \"its\" or \"it's\" correctly when written?",
+    "q": "Which sentence compares the two climates correctly?",
     "choices": [
-     "The dog hurt its leg.",
-     "The dog hurt it's leg.",
-     "Its raining again today.",
-     "Its a very long story."
+     "The climate of Abha is cooler than that of Jeddah.",
+     "The climate of Abha is cooler than Jeddah.",
+     "The climate of Abha is more cooler than that of Jeddah.",
+     "The climate of Abha is cool than that of Jeddah."
     ],
-    "answer": "The dog hurt its leg.",
-    "why": "تدل its على الملكية من دون فاصلة علوية، وit's اختصار it is."
+    "answer": "The climate of Abha is cooler than that of Jeddah.",
+    "why": "نقارن مناخًا بمناخ، فتحل that of محل the climate of، ومع cooler لا نضيف more."
    },
    {
     "q": "Which sentence is parallel in form?",

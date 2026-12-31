@@ -1,0 +1,117 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "My room",
+  "titleAr": "غرفتي",
+  "goalAr": "تصف مكانًا بـ there is وthere are وحروف المكان",
+  "plan": [
+   "اختر أربعة أشياء في المكان",
+   "ابدأ بأكبرها",
+   "قل أين كل شيء بالنسبة إلى غيره"
+  ],
+  "phrases": [
+   {
+    "en": "There is",
+    "ar": "يوجد"
+   },
+   {
+    "en": "There are",
+    "ar": "توجد"
+   },
+   {
+    "en": "next to",
+    "ar": "بجانب"
+   },
+   {
+    "en": "in front of",
+    "ar": "أمام"
+   }
+  ],
+  "good": [
+   "My room is small and quiet. There is a bed next to the door. There are two pillows on it, and one is very old. My desk is in front of the window. I can hear the birds from there."
+  ],
+  "weak": [
+   "My room is nice. It have bed. It have desk. It have window. It have two pillow. It is nice."
+  ],
+  "differences": [
+   "لوصف الموجودات نقول There is / There are، لا It have.",
+   "الجيد يحدد المكان: next to the door، in front of the window. فيتخيله القارئ.",
+   "تفصيل واحد حقيقي مثل صوت الطيور أقوى من تكرار nice."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "There is three chairs in the kitchen.",
+    "answers": [
+     "There are three chairs in the kitchen."
+    ],
+    "why": "جمع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يوجد مصباح بجانب السرير.",
+    "given": "",
+    "answers": [
+     "There is a lamp next to the bed.",
+     "There's a lamp next to the bed.",
+     "There is a lamp beside the bed.",
+     "There's a lamp beside the bed."
+    ],
+    "why": "شيء واحد."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "There is a mirror in the bathroom.",
+    "answers": [
+     "Is there a mirror in the bathroom?"
+    ],
+    "why": "يتقدم is."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The shoes are ____ front of the door.",
+    "answers": [
+     "in"
+    ],
+    "why": "العبارة in front of."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "It have a big window.",
+    "answers": [
+     "It has a big window.",
+     "There is a big window."
+    ],
+    "why": "مع it نقول has."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 25-70",
+    "ar": "من 25 إلى 70 كلمة"
+   },
+   {
+    "test": "has there is / there are / there's",
+    "ar": "استعملت there is أو there are"
+   },
+   {
+    "test": "has next to / in front of / behind / under / between / on",
+    "ar": "حددت المكان بحرف جر"
+   },
+   {
+    "test": "none nice",
+    "ar": "لم تستعمل nice، واخترت وصفًا أدق"
+   },
+   {
+    "test": "self",
+    "ar": "يستطيع شخص لم يرَ الغرفة أن يرسمها"
+   }
+  ],
+  "task": "صف غرفتك أو المكان الذي تجلس فيه الآن لشخص لم يره."
+ },
+ "log": []
+}

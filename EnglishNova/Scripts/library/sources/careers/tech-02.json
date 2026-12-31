@@ -91,7 +91,7 @@
     "speaker": "Max",
     "voice": "young-male",
     "text": "You win a working button by tonight.",
-    "ar": "تفوزين بزر يعمل قبل الليلة."
+    "ar": "تفوزين بزر يعمل بحلول هذه الليلة."
    }
   ],
   "quiz": [
@@ -118,11 +118,11 @@
    {
     "q": "Why is Max pleased with her report?",
     "choices": [
-     "She found the exact cause.",
+     "She found out exactly when it fails.",
      "She fixed it herself.",
      "She wrote it in one line."
     ],
-    "answer": "She found the exact cause.",
+    "answer": "She found out exactly when it fails.",
     "why": "جربت أربع مرات وعرفت متى يحدث الخطأ بالضبط."
    },
    {
@@ -133,7 +133,7 @@
      "a prize for Salma"
     ],
     "answer": "a button that works",
-    "why": "وعدها ماكس بزر يعمل قبل الليلة."
+    "why": "وعدها ماكس بزر يعمل بحلول هذه الليلة."
    }
   ],
   "words": [
@@ -202,7 +202,7 @@
    },
    {
     "en": "by tonight",
-    "ar": "قبل الليلة"
+    "ar": "بحلول هذه الليلة"
    }
   ],
   "roleplay": "A button in an app has stopped working and you call the developer; the tutor is the developer who needs exact steps."

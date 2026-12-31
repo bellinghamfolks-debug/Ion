@@ -1,0 +1,243 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Was and were",
+  "titleAr": "كان وكانت: was وwere",
+  "explain": [
+   "ماضي am وis هو was، وماضي are هو were. لا نضيف إليهما did في السؤال أو النفي.",
+   "نولد في الإنجليزية بصيغة الماضي المبني للمجهول: I was born in Amman. احفظها كاملة."
+  ],
+  "forms": [
+   {
+    "form": "I / he / she / it was",
+    "when": "المفرد"
+   },
+   {
+    "form": "we / you / they were",
+    "when": "الجمع والمخاطب"
+   },
+   {
+    "form": "wasn't / weren't",
+    "when": "نفي"
+   },
+   {
+    "form": "Was it…? / Were you…?",
+    "when": "سؤال"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I was at work yesterday.",
+    "ar": "كنت في العمل أمس."
+   },
+   {
+    "en": "The rooms were clean.",
+    "ar": "كانت الغرف نظيفة."
+   },
+   {
+    "en": "The food wasn't expensive.",
+    "ar": "لم يكن الطعام غاليًا."
+   },
+   {
+    "en": "Were you at home last night?",
+    "ar": "هل كنت في البيت ليلة أمس؟"
+   },
+   {
+    "en": "Where were you born?",
+    "ar": "أين ولدت؟"
+   },
+   {
+    "en": "It was cold, so we stayed inside.",
+    "ar": "كان الجو باردًا فبقينا في الداخل."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Yesterday I am sick.",
+    "right": "Yesterday I was sick.",
+    "whyAr": "كلمة yesterday تحتاج إلى الماضي."
+   },
+   {
+    "wrong": "Did you were tired?",
+    "right": "Were you tired?",
+    "whyAr": "لا نستعمل did مع were."
+   },
+   {
+    "wrong": "I born in 1990.",
+    "right": "I was born in 1990.",
+    "whyAr": "لا بد من was قبل born."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The streets ____ empty this morning.",
+    "choices": [
+     "were",
+     "was",
+     "are"
+    ],
+    "answer": "were",
+    "why": "جمع في وقت مضى."
+   },
+   {
+    "q": "\"____ the movie good?\" \"No, it was too long.\"",
+    "choices": [
+     "Was",
+     "Did",
+     "Were"
+    ],
+    "answer": "Was",
+    "why": "فيلم واحد وصفة بعده."
+   },
+   {
+    "q": "We ____ late, but the doctor waited for us.",
+    "choices": [
+     "were",
+     "was",
+     "did"
+    ],
+    "answer": "were",
+    "why": "مع we نستعمل were."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: كنت متعبًا أمس.",
+    "given": "",
+    "answers": [
+     "I was tired yesterday.",
+     "Yesterday I was tired."
+    ],
+    "why": "ماضي am هو was."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي وابدأ بـ Last week",
+    "given": "My parents are in Turkey.",
+    "answers": [
+     "Last week my parents were in Turkey.",
+     "Last week, my parents were in Turkey."
+    ],
+    "why": "ماضي are هو were."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "The train was late.",
+    "answers": [
+     "Was the train late?"
+    ],
+    "why": "يتقدم was."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "The questions were easy.",
+    "answers": [
+     "The questions weren't easy.",
+     "The questions were not easy."
+    ],
+    "why": "نفي were هو weren't."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Did the shop was open?",
+    "answers": [
+     "Was the shop open?"
+    ],
+    "why": "لا did مع was."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك شخص: Where were you born? قل إنك ولدت في مسقط",
+    "given": "",
+    "answers": [
+     "I was born in Muscat.",
+     "In Muscat."
+    ],
+    "why": "was born ثابتة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لماذا كنت حزينًا؟",
+    "given": "",
+    "answers": [
+     "Why were you sad?"
+    ],
+    "why": "كلمة السؤال ثم were."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We was at the same school.",
+    "answers": [
+     "We were at the same school."
+    ],
+    "why": "مع we نستعمل were."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "It ____ my fault. I'm sorry.",
+    "answers": [
+     "was"
+    ],
+    "why": "شيء مفرد مضى."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم يكن أحد في المكتب. ابدأ بـ There",
+    "given": "",
+    "answers": [
+     "There was nobody in the office.",
+     "There was no one in the office.",
+     "There wasn't anybody in the office.",
+     "There wasn't anyone in the office."
+    ],
+    "why": "كلمة nobody تحمل معنى النفي."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي وابدأ بـ Yesterday",
+    "given": "I am at the dentist's.",
+    "answers": [
+     "Yesterday I was at the dentist's.",
+     "Yesterday, I was at the dentist's."
+    ],
+    "why": "ماضي am هو was."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Why you were angry?",
+    "answers": [
+     "Why were you angry?"
+    ],
+    "why": "يتقدم were على الفاعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كان الشاي ساخنًا جدًا.",
+    "given": "",
+    "answers": [
+     "The tea was very hot."
+    ],
+    "why": "شيء مفرد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Your friends ____ very kind to me last night.",
+    "answers": [
+     "were"
+    ],
+    "why": "جمع."
+   }
+  ]
+ },
+ "log": []
+}

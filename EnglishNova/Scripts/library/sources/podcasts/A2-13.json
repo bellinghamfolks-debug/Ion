@@ -1,13 +1,13 @@
 {
  "doc": {
   "title": "Jon Without an H",
-  "titleAr": "جون بلا حرف الهاء",
+  "titleAr": "جون من دون حرف إتش",
   "lines": [
    {
     "speaker": "Agent",
     "voice": "uk-female",
     "text": "Your passport says Jon, J-O-N, but your ticket says John with an H.",
-    "ar": "جواز سفرك يقول Jon، لكن تذكرتك تقول John بحرف H."
+    "ar": "اسمك في الجواز جون، جيه أو إن، وفي التذكرة جون، جيه أو إتش إن."
    },
    {
     "speaker": "Jon",
@@ -78,8 +78,8 @@
    {
     "speaker": "Agent",
     "voice": "uk-female",
-    "text": "Your new ticket, Mr. Jon. Gate twelve, and please run.",
-    "ar": "تذكرتك الجديدة يا سيد جون. البوابة الثانية عشرة، واركض من فضلك."
+    "text": "Here's your new ticket, Jon. Gate twelve. Please hurry!",
+    "ar": "هذه تذكرتك الجديدة يا جون. البوابة الثانية عشرة. أسرع من فضلك!"
    },
    {
     "speaker": "Jon",

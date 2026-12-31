@@ -54,8 +54,8 @@
    {
     "speaker": "Pharmacist",
     "voice": "uk-male",
-    "text": "It means you finish the whole box, even if you feel better on day three.",
-    "ar": "تعني أن تنهي العلبة كلها، حتى لو تحسنتِ في اليوم الثالث."
+    "text": "It means you take every dose you were prescribed, even if you feel better on day three, unless your doctor tells you to stop.",
+    "ar": "تعني أن تأخذي كل الجرعات الموصوفة لك، حتى لو تحسنتِ في اليوم الثالث، ما لم يطلب منك طبيبك التوقف."
    },
    {
     "speaker": "Reem",
@@ -97,7 +97,7 @@
     "speaker": "Reem",
     "voice": "us-female",
     "text": "And a rubber band on the box, please, so I know which one it is.",
-    "ar": "وضع رباطًا مطاطيًا على العلبة من فضلك كي أميزها."
+    "ar": "وأرجو أن تضع رباطًا مطاطيًا حول العلبة لأميّزها."
    }
   ],
   "quiz": [
@@ -114,12 +114,12 @@
    {
     "q": "What does \"complete the course\" tell a patient?",
     "choices": [
-     "to finish the whole box",
+     "to take all the prescribed doses",
      "to stop when better",
      "to come back in three days"
     ],
-    "answer": "to finish the whole box",
-    "why": "تعني إنهاء العلبة كلها حتى مع التحسن."
+    "answer": "to take all the prescribed doses",
+    "why": "تعني أخذ كل الجرعات الموصوفة حتى مع التحسن، وقد يبقى في العلبة دواء زائد عنها."
    },
    {
     "q": "Why does Reem ask for a web page?",
@@ -204,7 +204,7 @@
    },
    {
     "en": "What should I do if I forget one?",
-    "ar": "ماذا أفعل إذا نسيت واحدًا؟"
+    "ar": "ماذا أفعل إذا نسيت جرعة؟"
    },
    {
     "en": "Call me if it isn't clear.",

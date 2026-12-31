@@ -49,7 +49,7 @@
     "speaker": "Tim",
     "voice": "young-male",
     "text": "By Wednesday.",
-    "ar": "قبل الأربعاء."
+    "ar": "بحلول الأربعاء."
    },
    {
     "speaker": "Nora",
@@ -73,7 +73,7 @@
     "speaker": "Tim",
     "voice": "young-male",
     "text": "\"Price list needed by Wednesday\". Is that too direct?",
-    "ar": "«مطلوب قائمة الأسعار قبل الأربعاء». هل هذا مباشر أكثر من اللازم؟"
+    "ar": "«قائمة الأسعار مطلوبة بحلول الأربعاء». هل هذا مباشر أكثر من اللازم؟"
    },
    {
     "speaker": "Nora",
@@ -188,7 +188,7 @@
    },
    {
     "en": "By Wednesday.",
-    "ar": "قبل الأربعاء."
+    "ar": "بحلول الأربعاء."
    },
    {
     "en": "Is that too direct?",

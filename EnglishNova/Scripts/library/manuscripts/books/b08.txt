@@ -28,7 +28,7 @@ Ingrid: They've been dead for three months, and they sounded as though they'd ju
 =Ingrid:ukf, Marsh:usm, Oduya:ukm, Expedition:ukm
 Marsh: You were tired. You'd been listening to nothing for eight hours. | كنتِ متعبة. ظللتِ تستمعين إلى لا شيء ثماني ساعات.
 Ingrid: He gave his name, Marsh. He gave the depot. | لقد ذكر اسمه يا مارش. وذكر المستودع.
-Oduya: In my first winter, I smelled oranges for a week. There wasn't an orange within two thousand kilometers. | في شتائي الأول شممت البرتقال أسبوعًا كاملًا. لم تكن هناك برتقالة على بعد ألفي كيلومتر.
+Oduya: In my first winter, I smelled oranges for a week. There wasn't an orange within two thousand kilometers. | في أول شتاء لي شممت رائحة البرتقال أسبوعًا كاملًا، ولم تكن هناك برتقالة واحدة في نطاق ألفي كيلومتر.
 Ingrid: So I'm not lying; I'm merely ill. | إذن لست كاذبة، بل مريضة فحسب.
 Oduya: I didn't say that. I said that the dark is a very good storyteller. | لم أقل ذلك. قلت إن الظلام راوٍ بارع جدًا.
 Ingrid: There was a simple way to settle it. The next night, I asked them both to sit with me. | كانت هناك طريقة بسيطة لحسم الأمر. في الليلة التالية طلبت منهما أن يجلسا معي.
@@ -96,15 +96,15 @@ Ingrid: Marsh, this is Ingrid. Turn around. The signal is not where you're going
 Marsh: Say again? You're breaking up. I've got wind here, a lot of wind. | كرري؟ صوتك يتقطع. لدي ريح هنا، ريح شديدة.
 Ingrid: Turn around! They're not out there! | عد! إنهم ليسوا هناك!
 Marsh: I can see a light, Ingrid. There's a light ahead of me. | أرى ضوءًا يا إنغريد. هناك ضوء أمامي.
-Ingrid: And then his radio went dead, in the middle of a word. | ثم انقطع جهازه في منتصف كلمة.
+Ingrid: And then his radio went dead, before I could answer. | ثم انقطع جهازه قبل أن أتمكن من الرد.
 Oduya: What light? What could possibly be out there? | أي ضوء؟ ماذا يمكن أن يكون هناك؟
-Ingrid: His own. In blowing snow, headlights shine back at you. He was chasing himself. | ضوءه هو. في الثلج المتطاير ينعكس ضوء المصابيح عليك. كان يطارد نفسه.
+Ingrid: His own. In blowing snow, headlights shine back at you. He was chasing himself. | ضوؤه هو. حين تتطاير الثلوج ينعكس ضوء المصابيح نحوك. كان يطارد نفسه.
 Oduya: We've got one snowmobile and enough fuel for thirty kilometers. | لدينا دراجة ثلج واحدة ووقود يكفي ثلاثين كيلومترًا.
 Ingrid: At nine minutes past midnight, while we were pulling on our boots, the receiver spoke again. | بعد منتصف الليل بتسع دقائق، ونحن نلبس أحذيتنا، تكلم جهاز الاستقبال من جديد.
 Expedition: This is Halvorsen. The surface is bad here. We are going to try the western route. Over. | هنا هالفورسن. السطح سيئ هنا. سنجرب الطريق الغربي. انتهى.
 Ingrid: I stopped with one boot on. That sentence was not in the reports. | توقفت وفي قدمي حذاء واحد. لم تكن تلك الجملة في التقارير.
 ?How does Ingrid locate the signal?|by turning the antenna|by asking headquarters|by following Marsh's tracks|أدارت الهوائي ببطء ودونت قوة الإشارة.
-?What was the light that Marsh saw?|a reflection of his own headlights|a lamp at the second depot|the first sunrise of the year|ينعكس ضوء المصابيح في الثلج المتطاير.
+?What does Ingrid think caused the light Marsh saw?|a reflection of his own headlights|a lamp at the second depot|the first sunrise of the year|ينعكس ضوء المصابيح في الثلج المتطاير.
 ?What is new about the last message?|It had never been reported before.|It was spoken by Marsh himself.|It answered her question directly.|لم تكن الجملة موجودة في تقارير مارس.
 +antenna|هوائي
 +fades|يخفت
@@ -124,7 +124,7 @@ Oduya: Is that a battery? | هل هذه بطارية؟
 Ingrid: In the corner stood a gray machine with two reels, turning. Above it, somebody had left a note. | في الزاوية كان جهاز رمادي فيه بكرتان تدوران. وفوقه ترك أحدهم ورقة.
 Ingrid: "Automatic recorder. Receives by day, repeats by night, so that weak signals can reach Station Nine. Do not switch off. K. Halvorsen." | «مسجل آلي. يستقبل نهارًا ويعيد الإرسال ليلًا كي تصل الإشارات الضعيفة إلى المحطة التاسعة. لا تطفئوه. ك. هالفورسن».
 Oduya: He built it himself. Before they left. | صنعه بنفسه. قبل أن يغادروا.
-Ingrid: He knew that their radio was too weak to reach us from the mountains. The cold must have stopped it in March, and something started it again in June. | كان يعرف أن جهازهم أضعف من أن يصل إلينا من الجبال. لا بد أن البرد أوقفه في مارس ثم أعاد شيء ما تشغيله في يونيو.
+Ingrid: He knew their radio was too weak to reach us from the mountains. Maybe the playback motor froze in March while the recorder kept running. Something got the motor going again in June. | عرف أن جهازهم أضعف من أن يصل إلينا من الجبال. ربما تجمّد محرك التشغيل في مارس فيما استمر التسجيل، ثم عاد المحرك للعمل في يونيو.
 Marsh: Then there are more. Messages that never got through. | هناك المزيد إذن. رسائل لم تصل قط.
 Ingrid: The reel on the left was still thick with tape. I put my finger on it to slow it down, and I turned up the sound. | كانت البكرة اليسرى ما زالت ممتلئة بالشريط. وضعت إصبعي عليها لأبطئها ورفعت الصوت.
 Ingrid: They had gone west on the thirteenth. On the fifteenth, they'd found an old whaling hut on the coast, with a stove and four years' worth of tinned food. | كانوا قد اتجهوا غربًا في الثالث عشر. وفي الخامس عشر وجدوا كوخًا قديمًا لصيادي الحيتان على الساحل، فيه موقد ومعلبات تكفي أربع سنوات.

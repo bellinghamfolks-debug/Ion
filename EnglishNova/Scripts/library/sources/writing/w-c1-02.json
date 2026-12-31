@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Two sources, one conversation",
+  "titleAr": "مصدران في حوار",
+  "goalAr": "تجعل المصادر تتحاور بدل أن تلخص كلًا على حدة",
+  "plan": [
+   "ما الذي يقيسه كل مصدر؟",
+   "أين يتفقان وأين يفترقان",
+   "ما الذي يفسر الفرق",
+   "نتيجتك أنت"
+  ],
+  "phrases": [
+   {
+    "en": "appear to contradict",
+    "ar": "يبدو أنهما يتعارضان"
+   },
+   {
+    "en": "On closer inspection",
+    "ar": "عند التدقيق"
+   },
+   {
+    "en": "whereas",
+    "ar": "بينما"
+   },
+   {
+    "en": "Taken together",
+    "ar": "إذا أُخذا معًا"
+   }
+  ],
+  "good": [
+   "At first sight the two studies appear to contradict each other. Marsh reports that employees at a travel company completed thirteen percent more calls after moving home, whereas Oduya finds that new engineers who rarely shared a room with their seniors received far less feedback on their work.",
+   "On closer inspection, they are measuring different things at different moments. Marsh counts what experienced people produce this month; Oduya asks who will be experienced in three years. A company could easily see both effects at once: a rise in output today, paid for by a shortage of judgment later, which no monthly figure would reveal.",
+   "Taken together, the findings suggest that the useful question is not where people work but who needs whom. Two veterans with a clear task lose little by being apart. A beginner loses the overheard phone call, the raised eyebrow, the question too small for an email. If that is so, a single rule for the whole office, in either direction, is likely to fail half of it."
+  ],
+  "weak": [
+   "Marsh says that working from home increases productivity by thirteen percent. Oduya says that working from home is bad for new employees. So some people agree and some people disagree. In my opinion working from home has good sides and bad sides."
+  ],
+  "differences": [
+   "الضعيف وضع المصدرين جنبًا إلى جنب ولم يجعل أحدهما يفسر الآخر.",
+   "السؤال الذي حل التناقض: ماذا يقيس كل منهما ومتى؟",
+   "suggest وis likely to تحفظان الفرق بين ما قالته الدراسات وما استنتجه الكاتب.",
+   "ثلاث صور صغيرة، the overheard phone call، تشرح معنى feedback أفضل من تعريفه."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "قابل بينهما بـ whereas",
+    "given": "Lee praises the plan. Novak calls it reckless.",
+    "answers": [
+     "Lee praises the plan, whereas Novak calls it reckless.",
+     "Whereas Lee praises the plan, Novak calls it reckless."
+    ],
+    "why": "مقابلة في جملة."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Taken together",
+    "given": "The two reports suggest that prices will rise.",
+    "answers": [
+     "Taken together, the two reports suggest that prices will rise.",
+     "Taken together, the reports suggest that prices will rise."
+    ],
+    "why": "تركيب المصادر."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "On the closer inspection, the figures don't match.",
+    "answers": [
+     "On closer inspection, the figures don't match."
+    ],
+    "why": "on closer inspection بلا the."
+   },
+   {
+    "kind": "re",
+    "ask": "أظهر أن الاستنتاج استنتاجك: خففه بـ is likely to",
+    "given": "One rule will fail.",
+    "answers": [
+     "One rule is likely to fail."
+    ],
+    "why": "استنتاج لا نقل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The two accounts appear to ____ each other: one says he left, the other says he stayed.",
+    "answers": [
+     "contradict"
+    ],
+    "why": "تعارض ظاهر."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 140-300",
+    "ar": "من 140 إلى 300 كلمة"
+   },
+   {
+    "test": "has whereas / while / by contrast / on the other hand",
+    "ar": "قابلت بين المصدرين"
+   },
+   {
+    "test": "has taken together / both / together / combined",
+    "ar": "جمعتهما في نتيجة"
+   },
+   {
+    "test": "has suggest / suggests / likely / may / appear / appears",
+    "ar": "لغة حذرة"
+   },
+   {
+    "test": "none good sides / some people agree",
+    "ar": "لا جمع بلا تفسير"
+   }
+  ],
+  "task": "مصدر يقول إن العمل من البيت يزيد الإنتاج، وآخر يقول إنه يضعف تدريب الموظفين الجدد. اكتب فقرتين أو ثلاثًا تجمعهما في نتيجة."
+ },
+ "log": []
+}

@@ -150,10 +150,13 @@ final class EnglishNovaFeatureTests: XCTestCase {
         let menus = app.buttons.matching(identifier: "lesson.pairMenu")
         if menus.count > 0 && !(btn("تحقق").isEnabled) {
             for index in 0..<menus.count {
-                menus.element(boundBy: index).tap()
-                sleep(1)
+                // The menu before this one may still be closing.
+                let menu = menus.element(boundBy: index)
+                for _ in 0..<20 where !menu.isHittable { usleep(400_000) }
+                guard menu.isHittable else { continue }
+                menu.tap()
                 let item = app.collectionViews.buttons.element(boundBy: index)
-                if item.exists { item.tap() } else { app.buttons.element(boundBy: app.buttons.count - 1).tap() }
+                if item.waitForExistence(timeout: 5) { item.tap() } else { app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.2)).tap() }
                 sleep(1)
             }
         }

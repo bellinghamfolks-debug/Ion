@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Revise a paragraph",
+  "titleAr": "مراجعة فقرة",
+  "goalAr": "تعيد كتابة فقرتك وتحسنها في ثلاث جولات",
+  "plan": [
+   "مسودة سريعة بلا توقف",
+   "جولة المعنى: احذف جملة لا تخدم الفكرة، وأضف مثالًا",
+   "جولة الأفعال: هل الزمن واحد؟",
+   "جولة العلامات"
+  ],
+  "phrases": [
+   {
+    "en": "The person who",
+    "ar": "الشخص الذي"
+   },
+   {
+    "en": "One day",
+    "ar": "ذات يوم"
+   },
+   {
+    "en": "I still remember",
+    "ar": "ما زلت أتذكر"
+   },
+   {
+    "en": "Because of",
+    "ar": "بسبب"
+   }
+  ],
+  "good": [
+   "The person who changed me was my first boss, Mr. Tan. He never raised his voice. One day I sent an important letter to the wrong city, and I waited for him to shout. He only said, \"Now you will never do it again. Let's call them.\" I still remember my hands on the phone. Because of him, when someone makes a mistake in my team, I begin with \"Let's call them.\""
+  ],
+  "weak": [
+   "The person who changed me was my boss. He is good man. he teach me many thing. He work hard and he was kind and he is kind for everyone. I will not forget him never"
+  ],
+  "differences": [
+   "في الضعيف تتنقل الأفعال بين is وteach وwas. القصة الماضية تبقى في الماضي.",
+   "بعد المراجعة صار «He was kind» مشهدًا: الرسالة والهاتف وجملته.",
+   "الجملة نفسها في آخر الفقرة تربط الماضي بالحاضر.",
+   "never وnot معًا نفيان. اختر واحدًا."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I will not forget him never.",
+    "answers": [
+     "I will never forget him.",
+     "I'll never forget him.",
+     "I will not forget him.",
+     "I won't forget him."
+    ],
+    "why": "نفي واحد."
+   },
+   {
+    "kind": "pt",
+    "ask": "أصلح الحروف والعلامات",
+    "given": "he taught me to wait he was always calm",
+    "answers": [
+     "He taught me to wait. He was always calm."
+    ],
+    "why": "جملتان."
+   },
+   {
+    "kind": "re",
+    "ask": "وحّد الزمن في الماضي",
+    "given": "She was my teacher. She helps me and gives me books.",
+    "answers": [
+     "She was my teacher. She helped me and gave me books."
+    ],
+    "why": "زمن واحد للقصة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He teached me many thing.",
+    "answers": [
+     "He taught me many things."
+    ],
+    "why": "taught، وmany مع الجمع."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف الكلمات الزائدة",
+    "given": "In my opinion I personally think that he was really very kind.",
+    "answers": [
+     "I think he was very kind.",
+     "In my opinion, he was very kind.",
+     "He was very kind.",
+     "I think he was kind.",
+     "I think that he was very kind."
+    ],
+    "why": "المعنى نفسه بكلمات أقل."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 45-130",
+    "ar": "من 45 إلى 130 كلمة"
+   },
+   {
+    "test": "has one day / once / i remember / i still remember",
+    "ar": "فيها موقف واحد محدد"
+   },
+   {
+    "test": "none good man / many thing / teach",
+    "ar": "لا أخطاء من المسودة"
+   },
+   {
+    "test": "capitals",
+    "ar": "كل جملة تبدأ بحرف كبير"
+   },
+   {
+    "test": "self",
+    "ar": "حذفت جملة واحدة على الأقل من المسودة"
+   }
+  ],
+  "task": "اكتب فقرة عن شخص أثر فيك. ثم راجعها ثلاث مرات: مرة للمعنى، ومرة للأفعال، ومرة للنقاط والحروف الكبيرة."
+ },
+ "log": []
+}

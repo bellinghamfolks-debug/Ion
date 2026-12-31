@@ -1,0 +1,242 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Enjoy doing, want to do",
+  "titleAr": "أفعال تأخذ ing وأفعال تأخذ to",
+  "explain": [
+   "الفعل الأول يحدد شكل الثاني. فكرة تساعدك: to تنظر غالبًا إلى الأمام (want, plan, decide)، وing إلى شيء حدث أو يُعاش (enjoy, finish, avoid).",
+   "بعد كل حرف جر الفعل بـ ing: good at cooking. ومع stop وremember يتغير المعنى: stopped smoking ترك التدخين، وstopped to smoke توقف كي يدخن."
+  ],
+  "forms": [
+   {
+    "form": "enjoy, finish, avoid, mind, keep + ing",
+    "when": "بعد هذه ing"
+   },
+   {
+    "form": "want, decide, hope, need, promise + to",
+    "when": "بعد هذه to"
+   },
+   {
+    "form": "حرف جر + ing",
+    "when": "before leaving, without asking"
+   },
+   {
+    "form": "want someone to do",
+    "when": "أريد من شخص أن يفعل"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I enjoy working with people.",
+    "ar": "أستمتع بالعمل مع الناس."
+   },
+   {
+    "en": "We decided to sell the car.",
+    "ar": "قررنا بيع السيارة."
+   },
+   {
+    "en": "Would you mind waiting?",
+    "ar": "هل تمانع أن تنتظر؟"
+   },
+   {
+    "en": "She left without saying goodbye.",
+    "ar": "غادرت دون أن تودع."
+   },
+   {
+    "en": "Remember to lock the door.",
+    "ar": "تذكر أن تقفل الباب."
+   },
+   {
+    "en": "I remember locking the door.",
+    "ar": "أتذكر أنني أقفلت الباب."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I want that you help me.",
+    "right": "I want you to help me.",
+    "whyAr": "want شخص to فعل."
+   },
+   {
+    "wrong": "I enjoy to read.",
+    "right": "I enjoy reading.",
+    "whyAr": "بعد enjoy ing."
+   },
+   {
+    "wrong": "Thank you for help me.",
+    "right": "Thank you for helping me.",
+    "whyAr": "بعد حرف الجر ing."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "He promised ____ me back.",
+    "choices": [
+     "to pay",
+     "paying",
+     "pay"
+    ],
+    "answer": "to pay",
+    "why": "promise تأخذ to."
+   },
+   {
+    "q": "\"I stopped to buy bread.\" What did the speaker do?",
+    "choices": [
+     "bought bread",
+     "gave up bread",
+     "refused to buy bread"
+    ],
+    "answer": "bought bread",
+    "why": "توقف لكي يشتري."
+   },
+   {
+    "q": "She's very good at ____ people laugh.",
+    "choices": [
+     "making",
+     "to make",
+     "make"
+    ],
+    "answer": "making",
+    "why": "بعد at."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة cook",
+    "given": "Do you mind ____ tonight?",
+    "answers": [
+     "cooking"
+    ],
+    "why": "بعد mind ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة see",
+    "given": "I hope ____ you again soon.",
+    "answers": [
+     "to see"
+    ],
+    "why": "بعد hope to."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أريدك أن تكون سعيدًا.",
+    "given": "",
+    "answers": [
+     "I want you to be happy."
+    ],
+    "why": "want شخص to."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She avoided to answer me.",
+    "answers": [
+     "She avoided answering me."
+    ],
+    "why": "بعد avoid ing."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ without",
+    "given": "He left. He didn't pay.",
+    "answers": [
+     "He left without paying."
+    ],
+    "why": "بعد without ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: قررنا أن نبقى في البيت.",
+    "given": "",
+    "answers": [
+     "We decided to stay home.",
+     "We decided to stay at home."
+    ],
+    "why": "بعد decide to."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ stop بمعنى ترك العادة",
+    "given": "My father doesn't smoke anymore.",
+    "answers": [
+     "My father stopped smoking.",
+     "My father has stopped smoking."
+    ],
+    "why": "stop مع ing."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My boss wants that I work on Friday.",
+    "answers": [
+     "My boss wants me to work on Friday."
+    ],
+    "why": "want شخص to."
+   },
+   {
+    "kind": "say",
+    "ask": "اشكر صديقك على أنه انتظرك",
+    "given": "",
+    "answers": [
+     "Thank you for waiting.",
+     "Thanks for waiting.",
+     "Thank you for waiting for me.",
+     "Thanks for waiting for me."
+    ],
+    "why": "بعد for ing."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Don't forget calling your mother tonight.",
+    "answers": [
+     "Don't forget to call your mother tonight."
+    ],
+    "why": "تنبيه لشيء قادم، فنستعمل to."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة smoke",
+    "given": "He's trying to give up ____.",
+    "answers": [
+     "smoking"
+    ],
+    "why": "بعد give up ing."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'm interested in learn Spanish.",
+    "answers": [
+     "I'm interested in learning Spanish.",
+     "I am interested in learning Spanish."
+    ],
+    "why": "بعد in ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل انتهيت من الأكل؟",
+    "given": "",
+    "answers": [
+     "Have you finished eating?",
+     "Did you finish eating?"
+    ],
+    "why": "بعد finish ing."
+   },
+   {
+    "kind": "re",
+    "ask": "قل المعنى نفسه بـ want",
+    "given": "\"Please close the door,\" she tells me.",
+    "answers": [
+     "She wants me to close the door."
+    ],
+    "why": "want شخص to."
+   }
+  ]
+ },
+ "log": []
+}

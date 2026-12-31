@@ -1,0 +1,118 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Linking with so, because, but",
+  "titleAr": "الربط: السبب والنتيجة والتناقض",
+  "goalAr": "تصل الجمل القصيرة في كلام طبيعي",
+  "plan": [
+   "الموقف قبل القرار",
+   "السبب بـ because",
+   "النتيجة بـ so، والمفاجأة بـ but"
+  ],
+  "phrases": [
+   {
+    "en": "because",
+    "ar": "لأن"
+   },
+   {
+    "en": "so",
+    "ar": "لذلك"
+   },
+   {
+    "en": "but",
+    "ar": "لكن"
+   },
+   {
+    "en": "In the end",
+    "ar": "في النهاية"
+   }
+  ],
+  "good": [
+   "Last month I stopped taking the elevator because it was always crowded in the morning. My office is on the sixth floor, so the first week was terrible. I arrived with a red face every day, but nobody laughed. In the end, I started to enjoy it. Now I reach my desk before the people who wait downstairs."
+  ],
+  "weak": [
+   "Last month I stopped elevator. It was crowded. I walk stairs. It was hard. I am happy now. It is good for health."
+  ],
+  "differences": [
+   "في الضعيف ست جمل منفصلة، والقارئ يخمن العلاقة بينها.",
+   "because للسبب وso للنتيجة. لا تجتمعان في جملة واحدة لمعنى واحد.",
+   "الجملة الأخيرة في الجيد نتيجة طريفة ومحددة، وليست نصيحة عامة عن الصحة."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ so",
+    "given": "The road was closed. We took the train.",
+    "answers": [
+     "The road was closed, so we took the train.",
+     "The road was closed so we took the train."
+    ],
+    "why": "النتيجة بعد so."
+   },
+   {
+    "kind": "re",
+    "ask": "اقلب الجملة وابدأ بالنتيجة",
+    "given": "It was late, so I went to bed.",
+    "answers": [
+     "I went to bed because it was late."
+    ],
+    "why": "السبب بعد because."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Because I was hungry, so I made a sandwich.",
+    "answers": [
+     "Because I was hungry, I made a sandwich.",
+     "I was hungry, so I made a sandwich."
+    ],
+    "why": "رابط واحد يكفي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The jacket was expensive, ____ I bought it anyway.",
+    "answers": [
+     "but",
+     "yet"
+    ],
+    "why": "تناقض."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كنت متعبًا لكنني لم أستطع النوم.",
+    "given": "",
+    "answers": [
+     "I was tired, but I couldn't sleep.",
+     "I was tired but I couldn't sleep.",
+     "I was tired, but I could not sleep."
+    ],
+    "why": "تناقض."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 40-110",
+    "ar": "من 40 إلى 110 كلمات"
+   },
+   {
+    "test": "has because",
+    "ar": "سبب بـ because"
+   },
+   {
+    "test": "has so",
+    "ar": "نتيجة بـ so"
+   },
+   {
+    "test": "has but / however / although",
+    "ar": "تناقض بـ but"
+   },
+   {
+    "test": "self",
+    "ar": "قرأت النص بصوت عالٍ ولم أسمع جملًا متقطعة"
+   }
+  ],
+  "task": "اكتب عن قرار صغير اتخذته هذا الشهر: ماذا حدث، ولماذا، وماذا كانت النتيجة."
+ },
+ "log": []
+}

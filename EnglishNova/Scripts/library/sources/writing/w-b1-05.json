@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "My opinion, and why you may disagree",
+  "titleAr": "رأيي وما قد تقوله ضده",
+  "goalAr": "تذكر الاعتراض وترد عليه",
+  "plan": [
+   "رأيك في جملة",
+   "سببان",
+   "الاعتراض الأقوى",
+   "ردك ثم خاتمة"
+  ],
+  "phrases": [
+   {
+    "en": "I believe that",
+    "ar": "أعتقد أن"
+   },
+   {
+    "en": "Some people argue that",
+    "ar": "يرى بعضهم أن"
+   },
+   {
+    "en": "That is true, but",
+    "ar": "هذا صحيح، لكن"
+   },
+   {
+    "en": "For these reasons",
+    "ar": "لهذه الأسباب"
+   }
+  ],
+  "good": [
+   "I believe that phones should stay in school bags during lessons, but not be banned from schools. A phone on the desk pulls the eyes away even when it is silent, and teachers spend too much time asking students to put it down.",
+   "Some people argue that a complete ban would be simpler. That is true, but it would also hurt the students who need a phone to learn. A blind student may use one to read the board, and a new arrival may use one to understand a word. A rule that ignores them is simple only for the person who wrote it.",
+   "For these reasons, I would keep the phones and change the habit: bags closed, unless the lesson needs them open."
+  ],
+  "weak": [
+   "In my opinion phones are bad in school. Phones are bad because students play. Some people say phones are good but they are wrong. So phones should be banned in all schools in the world."
+  ],
+  "differences": [
+   "«they are wrong» ليست ردًا. الجيد يعترف بما في الاعتراض من صواب ثم يبين حدوده.",
+   "مثال الطالب الكفيف والطالب الجديد يجعل الحجة ملموسة.",
+   "الخاتمة تقترح قاعدة عملية بدل تكرار الرأي."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اذكرها كرأي لغيرك وابدأ بـ Some people argue that",
+    "given": "Homework is useless.",
+    "answers": [
+     "Some people argue that homework is useless."
+    ],
+    "why": "تنقل الرأي ولا تتبناه."
+   },
+   {
+    "kind": "re",
+    "ask": "اعترف ثم رد: اربطهما بـ That is true, but",
+    "given": "Buses are slow. They are cheaper than cars.",
+    "answers": [
+     "That is true, but they are cheaper than cars.",
+     "Buses are slow. That is true, but they are cheaper than cars."
+    ],
+    "why": "اعتراف ثم رد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I am agree with this idea.",
+    "answers": [
+     "I agree with this idea."
+    ],
+    "why": "agree فعل، فلا am."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لهذه الأسباب أؤيد الخطة.",
+    "given": "",
+    "answers": [
+     "For these reasons, I support the plan.",
+     "For these reasons I support the plan."
+    ],
+    "why": "خاتمة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Schools ____ teach first aid.",
+    "answers": [
+     "should",
+     "must"
+    ],
+    "why": "رأي بالتوصية."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 90-190",
+    "ar": "من 90 إلى 190 كلمة"
+   },
+   {
+    "test": "has i believe / in my opinion / i think / in my view",
+    "ar": "رأيك واضح"
+   },
+   {
+    "test": "has some people / others",
+    "ar": "ذكرت الاعتراض"
+   },
+   {
+    "test": "has but / however",
+    "ar": "رددت عليه"
+   },
+   {
+    "test": "none they are wrong / in the world",
+    "ar": "لا تعميم ولا إسكات"
+   }
+  ],
+  "task": "هل يجب أن تُمنع الهواتف في المدارس؟ اكتب رأيك واذكر أقوى اعتراض عليه ورد عليه."
+ },
+ "log": []
+}

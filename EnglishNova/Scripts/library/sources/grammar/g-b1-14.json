@@ -1,0 +1,249 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "So tired that… such a long day",
+  "titleAr": "so وsuch وtoo وenough",
+  "explain": [
+   "so قبل صفة وحدها، وsuch قبل اسم معه صفة: so hot / such a hot day. ويمكن أن تأتي بعدهما that والنتيجة.",
+   "too تعني أكثر من اللازم، وenough تعني كافٍ. موضع enough بعد الصفة وقبل الاسم: old enough / enough money."
+  ],
+  "forms": [
+   {
+    "form": "so + صفة + that",
+    "when": "so tired that I slept"
+   },
+   {
+    "form": "such (a) + صفة + اسم",
+    "when": "such a kind man"
+   },
+   {
+    "form": "too + صفة + to",
+    "when": "too tired to drive"
+   },
+   {
+    "form": "صفة + enough + to",
+    "when": "tall enough to reach"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The exam was so easy that I finished in ten minutes.",
+    "ar": "كان الامتحان سهلًا جدًا حتى إنني أنهيته في عشر دقائق."
+   },
+   {
+    "en": "It was such a boring film that we left.",
+    "ar": "كان الفيلم مملًا جدًا فغادرنا."
+   },
+   {
+    "en": "This bag is too heavy to carry.",
+    "ar": "هذه الحقيبة أثقل من أن تُحمل."
+   },
+   {
+    "en": "Is the water warm enough?",
+    "ar": "هل الماء دافئ بما يكفي؟"
+   },
+   {
+    "en": "We don't have enough chairs.",
+    "ar": "ليس عندنا كراسي كافية."
+   },
+   {
+    "en": "You have such beautiful handwriting.",
+    "ar": "خطك جميل جدًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "It was so good meal.",
+    "right": "It was such a good meal.",
+    "whyAr": "قبل الاسم such."
+   },
+   {
+    "wrong": "He isn't enough old to vote.",
+    "right": "He isn't old enough to vote.",
+    "whyAr": "enough بعد الصفة."
+   },
+   {
+    "wrong": "The tea is too delicious! (مديح)",
+    "right": "The tea is so delicious!",
+    "whyAr": "too تعني زيادة ضارة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "I was ____ nervous that I forgot my own name.",
+    "choices": [
+     "so",
+     "such",
+     "too"
+    ],
+    "answer": "so",
+    "why": "صفة وبعدها that."
+   },
+   {
+    "q": "They're ____ nice people.",
+    "choices": [
+     "such",
+     "so",
+     "too"
+    ],
+    "answer": "such",
+    "why": "صفة مع اسم."
+   },
+   {
+    "q": "The shelf is ____ high for me to reach.",
+    "choices": [
+     "too",
+     "enough",
+     "so"
+    ],
+    "answer": "too",
+    "why": "أعلى مما أستطيع."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ so … that",
+    "given": "The coffee was very hot. I couldn't drink it.",
+    "answers": [
+     "The coffee was so hot that I couldn't drink it.",
+     "The coffee was so hot I couldn't drink it."
+    ],
+    "why": "نتيجة بعد that."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ too … to",
+    "given": "He is very young. He can't drive.",
+    "answers": [
+     "He is too young to drive.",
+     "He's too young to drive."
+    ],
+    "why": "too تحمل معنى النفي."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ enough",
+    "given": "I'm too short to reach it.",
+    "answers": [
+     "I'm not tall enough to reach it.",
+     "I am not tall enough to reach it."
+    ],
+    "why": "عكس الصفة مع النفي."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ such",
+    "given": "The trip was so long!",
+    "answers": [
+     "It was such a long trip!"
+    ],
+    "why": "صفة مع اسم مفرد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She has so a big family.",
+    "answers": [
+     "She has such a big family."
+    ],
+    "why": "قبل الاسم such."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ليس معي مال كافٍ.",
+    "given": "",
+    "answers": [
+     "I don't have enough money.",
+     "I haven't got enough money."
+    ],
+    "why": "enough قبل الاسم."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كان متعبًا جدًا حتى إنه نام في القطار.",
+    "given": "",
+    "answers": [
+     "He was so tired that he fell asleep on the train.",
+     "He was so tired that he slept on the train.",
+     "He was so tired he fell asleep on the train."
+    ],
+    "why": "النتيجة بعد so … that."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This room is too much small for us.",
+    "answers": [
+     "This room is too small for us."
+    ],
+    "why": "too مباشرة قبل الصفة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Your son is clever ____ to win.",
+    "answers": [
+     "enough"
+    ],
+    "why": "بعد الصفة."
+   },
+   {
+    "kind": "say",
+    "ask": "جرّبت حذاء فوجدته صغيرًا عليك. قل ذلك للبائع",
+    "given": "",
+    "answers": [
+     "They're too small for me.",
+     "These are too small for me.",
+     "They're too small.",
+     "These shoes are too small for me.",
+     "They are too small for me.",
+     "These are too small."
+    ],
+    "why": "أصغر من اللازم."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ such … that",
+    "given": "It was a beautiful day. We ate outside.",
+    "answers": [
+     "It was such a beautiful day that we ate outside.",
+     "It was such a beautiful day we ate outside."
+    ],
+    "why": "صفة مع اسم."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Is it enough big for two people?",
+    "answers": [
+     "Is it big enough for two people?"
+    ],
+    "why": "enough بعد الصفة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: so أو such",
+    "given": "I've never met ____ friendly neighbors.",
+    "answers": [
+     "such"
+    ],
+    "why": "صفة مع اسم."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: الشارع خطر جدًا على الأطفال فلا يلعبون فيه. استعمل too",
+    "given": "",
+    "answers": [
+     "The street is too dangerous for children to play in.",
+     "The street is too dangerous for the children to play in.",
+     "The street is too dangerous for kids to play in."
+    ],
+    "why": "نذكر الأطفال بـ for قبل to."
+   }
+  ]
+ },
+ "log": []
+}

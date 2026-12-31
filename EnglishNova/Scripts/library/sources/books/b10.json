@@ -173,8 +173,8 @@
      {
       "speaker": "Layla",
       "voice": "uk-female",
-      "text": "An amana is a thing left in your care by someone who trusts you. You may use it. You may not own it, and one day you'll be asked about it.",
-      "ar": "الأمانة شيء يتركه في رعايتك من يثق بك. لك أن تستعمله. وليس لك أن تملكه، وستُسأل عنه يومًا."
+      "text": "An amana is a thing left in your care by someone who trusts you. You look after it; you don't own it, and one day you'll be asked about it.",
+      "ar": "الأمانة شيء يتركه في رعايتك من يثق بك. تحفظه ولا تملكه، وستُسأل عنه يومًا."
      },
      {
       "speaker": "Layla",
@@ -270,7 +270,7 @@
        "a valuable gift that can never be returned"
       ],
       "answer": "a duty to protect something for others",
-      "why": "شيء تُرك في رعايتك تستعمله ولا تملكه وستُسأل عنه."
+      "why": "شيء تُرك في رعايتك تحفظه ولا تملكه وستُسأل عنه."
      },
      {
       "q": "How did Mr. Sorel understand the translation?",
@@ -437,11 +437,11 @@
      {
       "q": "Why does Layla have a personal interest in the talks?",
       "choices": [
-       "Her family comes from the river.",
+       "Her family comes from a village by the river.",
        "Her salary depends on the result.",
        "She once worked for Mr. Sorel."
       ],
-      "answer": "Her family comes from the river.",
+      "answer": "Her family comes from a village by the river.",
       "why": "وُلدت جدتها في إحدى قرى النهر."
      },
      {
@@ -677,8 +677,8 @@
      {
       "speaker": "Layla",
       "voice": "uk-female",
-      "text": "In a way, sir. Under article nine of our code, I'm obliged to report that a term has been understood differently by the two parties.",
-      "ar": "بمعنى ما يا سيدي. بموجب المادة التاسعة من ميثاقنا عليّ أن أبلغ بأن الطرفين فهما مصطلحًا فهمًا مختلفًا."
+      "text": "In a way, sir. Under article nine of our code, I may inform both parties that a term has been understood differently.",
+      "ar": "بمعنى ما يا سيدي. تجيز لي المادة التاسعة من ميثاقنا أن أبلغ الطرفين بأن مصطلحًا فُهم فهمًا مختلفًا."
      },
      {
       "speaker": "Sorel",
@@ -690,7 +690,7 @@
       "speaker": "Layla",
       "voice": "uk-female",
       "text": "\"Trust.\" On Tuesday, Dr. Amani used the word amana. I rendered it as \"trust\". That was correct, and it was not enough.",
-      "ar": "«الأمانة». يوم الثلاثاء استعملت الدكتورة أماني كلمة «أمانة»، ونقلتها إلى كلمة إنجليزية لها معنى قانوني. كان ذلك صحيحًا، ولم يكن كافيًا."
+      "ar": "«الثقة». يوم الثلاثاء استعملت الدكتورة أماني كلمة «أمانة»، ونقلتها إلى كلمة trust. كان ذلك صحيحًا، ولم يكن كافيًا."
      },
      {
       "speaker": "Layla",
@@ -767,12 +767,12 @@
      {
       "q": "What had Dr. Amani misunderstood about the penalties?",
       "choices": [
-       "that his own side would pay them",
+       "that Mr. Sorel's own side would pay them",
        "that they had already been paid",
        "that they applied only to farmers"
       ],
-      "answer": "that his own side would pay them",
-      "why": "قال إنهم هم من يقبلون الغرامات على أنفسهم."
+      "answer": "that Mr. Sorel's own side would pay them",
+      "why": "قال سوريل إنه ووفده يقبلون أن تُفرض الغرامات عليهم، ففوجئت أماني."
      },
      {
       "q": "What does Mr. Sorel's final request show?",
@@ -795,8 +795,8 @@
       "ar": "غير مألوف"
      },
      {
-      "en": "obliged",
-      "ar": "ملزم"
+      "en": "withdraws",
+      "ar": "ينسحب"
      },
      {
       "en": "accurately",

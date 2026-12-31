@@ -1,0 +1,247 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Now: the present continuous",
+  "titleAr": "الآن: المضارع المستمر",
+  "explain": [
+   "حين يحدث الشيء وأنت تتكلم استعمل am أو is أو are مع فعل ينتهي بـ ing: I'm cooking.",
+   "العربية تستعمل «أطبخ» للعادة وللآن. الإنجليزية تفرّق: I cook كل يوم، وI'm cooking الآن."
+  ],
+  "forms": [
+   {
+    "form": "I'm / she's / they're + ing",
+    "when": "يحدث الآن"
+   },
+   {
+    "form": "isn't / aren't + ing",
+    "when": "لا يحدث الآن"
+   },
+   {
+    "form": "Are you… ing?",
+    "when": "سؤال"
+   },
+   {
+    "form": "make → making / sit → sitting",
+    "when": "تُحذف e، ويتكرر الحرف الأخير بعد حركة قصيرة"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'm waiting for the bus.",
+    "ar": "أنتظر الحافلة."
+   },
+   {
+    "en": "She's talking on the phone.",
+    "ar": "تتكلم في الهاتف."
+   },
+   {
+    "en": "The baby is sleeping.",
+    "ar": "الطفل نائم."
+   },
+   {
+    "en": "What are you doing?",
+    "ar": "ماذا تفعل؟"
+   },
+   {
+    "en": "It isn't raining now.",
+    "ar": "لا تمطر الآن."
+   },
+   {
+    "en": "They're making dinner.",
+    "ar": "يحضّرون العشاء."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I cooking now.",
+    "right": "I'm cooking now.",
+    "whyAr": "لا بد من am قبل cooking."
+   },
+   {
+    "wrong": "She is work now.",
+    "right": "She is working now.",
+    "whyAr": "بعد is نحتاج إلى ing."
+   },
+   {
+    "wrong": "I am drinking tea every day.",
+    "right": "I drink tea every day.",
+    "whyAr": "العادة بالمضارع البسيط."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Shh! The baby ____.",
+    "choices": [
+     "is sleeping",
+     "sleeps",
+     "sleeping"
+    ],
+    "answer": "is sleeping",
+    "why": "يحدث الآن."
+   },
+   {
+    "q": "He usually walks, but today he ____.",
+    "choices": [
+     "is driving",
+     "drives",
+     "driving"
+    ],
+    "answer": "is driving",
+    "why": "كلمة today تعني حالة مختلفة الآن."
+   },
+   {
+    "q": "____ you listening to me?",
+    "choices": [
+     "Are",
+     "Do",
+     "Is"
+    ],
+    "answer": "Are",
+    "why": "مع ing نستعمل are."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنا أطبخ الآن.",
+    "given": "",
+    "answers": [
+     "I'm cooking now.",
+     "I'm cooking.",
+     "I'm cooking right now."
+    ],
+    "why": "يحدث الآن."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا تفعل؟ أي الآن",
+    "given": "",
+    "answers": [
+     "What are you doing?",
+     "What are you doing now?"
+    ],
+    "why": "كلمة السؤال ثم are."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر every day إلى now وما يلزم",
+    "given": "She reads the news every day.",
+    "answers": [
+     "She is reading the news now.",
+     "She's reading the news now.",
+     "Now she's reading the news."
+    ],
+    "why": "من عادة إلى حدث الآن."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "They are play in the garden.",
+    "answers": [
+     "They are playing in the garden."
+    ],
+    "why": "بعد are نحتاج إلى ing."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب الفعل sit بالصيغة المناسبة",
+    "given": "Who is ____ in my chair?",
+    "answers": [
+     "sitting"
+    ],
+    "why": "يتكرر حرف t."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "He is using the computer.",
+    "answers": [
+     "He isn't using the computer.",
+     "He's not using the computer.",
+     "He is not using the computer."
+    ],
+    "why": "النفي بعد is."
+   },
+   {
+    "kind": "say",
+    "ask": "اتصلت بك صديقتك وأنت تقود. قل لها إنك تقود",
+    "given": "",
+    "answers": [
+     "I'm driving.",
+     "I'm driving now.",
+     "I'm driving right now.",
+     "Sorry, I'm driving."
+    ],
+    "why": "يحدث الآن."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Why you are crying?",
+    "answers": [
+     "Why are you crying?"
+    ],
+    "why": "يتقدم are على الفاعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: إنهم ينتظروننا.",
+    "given": "",
+    "answers": [
+     "They're waiting for us.",
+     "They are waiting for us."
+    ],
+    "why": "نقول wait for."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب الفعل write بالصيغة المناسبة",
+    "given": "I'm ____ an email to my boss.",
+    "answers": [
+     "writing"
+    ],
+    "why": "تُحذف e قبل ing."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "غيّر on Fridays إلى right now وما يلزم",
+    "given": "My dad washes the car on Fridays.",
+    "answers": [
+     "My dad is washing the car right now.",
+     "My dad's washing the car right now."
+    ],
+    "why": "حدث الآن."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يعمل اليوم؟",
+    "given": "",
+    "answers": [
+     "Is he working today?"
+    ],
+    "why": "حالة مؤقتة اليوم."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We are usually going to bed at ten.",
+    "answers": [
+     "We usually go to bed at ten."
+    ],
+    "why": "كلمة usually تدل على عادة."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب الفعل run بالصيغة المناسبة",
+    "given": "Why are you ____? The bus isn't here yet.",
+    "answers": [
+     "running"
+    ],
+    "why": "يتكرر حرف n."
+   }
+  ]
+ },
+ "log": []
+}

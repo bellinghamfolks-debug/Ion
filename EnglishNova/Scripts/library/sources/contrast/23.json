@@ -7,9 +7,9 @@
   "englishWay": "نستخدم very قبل الصفة لتقويتها دون أن تعني وجود مشكلة، بينما تعني too أن الصفة زادت عن الحد المطلوب لدرجة تمنع حدوث شيء آخر. أما enough فتأتي بعد الصفة لتدل على الكفاية، وتأتي قبل الأسماء.",
   "mistakes": [
    {
-    "wrong": "I cannot drink this tea because it is very hot.",
-    "right": "I cannot drink this tea because it's too hot.",
-    "whyAr": "نستخدم too عندما تمنعك شدة الصفة من القيام بشيء ما، مثل سخونة الشاي الزائدة التي تمنع شربه."
+    "wrong": "This tea is very hot to drink.",
+    "right": "This tea is too hot to drink.",
+    "whyAr": "عندما تمنعك شدة الصفة من فعل شيء تأتي too قبلها، ثم to مع الفعل."
    },
    {
     "wrong": "He is enough tall to reach the top shelf.",
@@ -22,9 +22,9 @@
     "whyAr": "تأتي كلمة enough قبل الأسماء وليس بعدها، لذلك نقول enough milk."
    },
    {
-    "wrong": "Thank you for the meal, it was too good!",
-    "right": "Thank you for the meal, it was very good!",
-    "whyAr": "تحمل كلمة too معنى سلبياً يشير إلى زيادة غير مرغوبة، لذا لا نستخدمها للمدح، بل نستخدم very."
+    "wrong": "I'm too happy to see you!",
+    "right": "I'm very happy to see you!",
+    "whyAr": "للتعبير عن السعادة نستخدم very. أما too فتوحي بأن الأمر زاد عن الحد حتى منع شيئًا."
    }
   ],
   "examples": [

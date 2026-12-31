@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "A job message",
+  "titleAr": "رسالة عن وظيفة",
+  "goalAr": "تعبر عن اهتمامك بعمل في خمس جمل",
+  "plan": [
+   "أي وظيفة وأين رأيت الإعلان",
+   "خبرتان أو صفتان مع دليل",
+   "متى تبدأ وكيف يتواصلون معك"
+  ],
+  "phrases": [
+   {
+    "en": "I saw your ad",
+    "ar": "رأيت إعلانكم"
+   },
+   {
+    "en": "I have worked",
+    "ar": "عملت"
+   },
+   {
+    "en": "I'm available",
+    "ar": "أنا متاح"
+   },
+   {
+    "en": "I look forward to",
+    "ar": "أتطلع إلى"
+   }
+  ],
+  "good": [
+   "Dear Manager, I saw your ad for a morning assistant in the window of your bakery. I have worked in my family's shop for two years, so I am used to getting up at four and talking to customers. I can count money quickly without a machine. I'm available from the first of June. You can reach me at 555-0142. I look forward to hearing from you. Lina Aziz"
+  ],
+  "weak": [
+   "I want job. I am good worker and I need money. I can do everything. Call me."
+  ],
+  "differences": [
+   "«I can do everything» لا يصدقها أحد. «two years» و«at four» يصدقهما صاحب المخبز.",
+   "اختر ما يحتاجه المخبز: الاستيقاظ المبكر والتعامل مع الزبائن.",
+   "بعد I look forward to يأتي الفعل بـ ing: hearing."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I look forward to meet you.",
+    "answers": [
+     "I look forward to meeting you."
+    ],
+    "why": "بعد to هنا ing."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها أقوى برقم: ثلاث سنوات في مكتبة",
+    "given": "I have experience.",
+    "answers": [
+     "I have worked in a library for three years.",
+     "I have three years of experience in a library.",
+     "I worked in a library for three years.",
+     "I've worked in a library for three years."
+    ],
+    "why": "الرقم يقنع."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنا متاح في المساء.",
+    "given": "",
+    "answers": [
+     "I'm available in the evening.",
+     "I am available in the evening.",
+     "I'm available in the evenings.",
+     "I am available in the evenings."
+    ],
+    "why": "in مع أوقات اليوم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف الجر",
+    "given": "I'm writing about your ad ____ a driver.",
+    "answers": [
+     "for"
+    ],
+    "why": "إعلان عن وظيفة: ad for."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I am work in a shop since two years.",
+    "answers": [
+     "I have worked in a shop for two years.",
+     "I've worked in a shop for two years.",
+     "I have been working in a shop for two years.",
+     "I've been working in a shop for two years."
+    ],
+    "why": "بدأ في الماضي ومستمر."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 40-120",
+    "ar": "من 40 إلى 120 كلمة"
+   },
+   {
+    "test": "has ad / job / position",
+    "ar": "ذكرت أي وظيفة"
+   },
+   {
+    "test": "has worked / experience / years",
+    "ar": "دليل على خبرتك"
+   },
+   {
+    "test": "has available / start",
+    "ar": "متى تستطيع أن تبدأ"
+   },
+   {
+    "test": "none everything / need money",
+    "ar": "لا مبالغة ولا كلام عن حاجتك"
+   }
+  ],
+  "task": "قرأت إعلانًا: مخبز يطلب موظفًا للعمل صباحًا. اكتب رسالة قصيرة: من أنت، ولماذا تناسبك الوظيفة، ومتى تستطيع أن تبدأ."
+ },
+ "log": []
+}

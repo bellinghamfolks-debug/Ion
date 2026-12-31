@@ -81,13 +81,13 @@
    {
     "q": "Which sentence avoids repeating the same idea?",
     "choices": [
-     "The free gift surprised us.",
+     "The gift surprised us.",
      "The free gift that cost nothing surprised us.",
      "The gift, which was free, cost us nothing at all.",
      "We were surprised by the unexpected surprise."
     ],
-    "answer": "The free gift surprised us.",
-    "why": "كلمة free تكفي، والبقية تكرر المعنى."
+    "answer": "The gift surprised us.",
+    "why": "الجملة تذكر الهدية وأثرها مرة واحدة دون تكرار وصف المجانية أو المفاجأة."
    },
    {
     "q": "Where should the period go? \"The rain stopped we went outside\"",

@@ -90,8 +90,8 @@
    {
     "speaker": "Waleed",
     "voice": "us-male",
-    "text": "Yes to both. Start by turning your screen off for five minutes. You'll find half the problems yourself.",
-    "ar": "نعم للأمرين. ابدئي بإطفاء شاشتك خمس دقائق، وستجدين نصف المشكلات بنفسك."
+    "text": "Yes to both. Start by turning on the screen reader and closing your eyes for five minutes. You'll find half the problems yourself.",
+    "ar": "نعم للأمرين. ابدئي بتشغيل قارئ الشاشة وإغماض عينيك خمس دقائق، وستجدين نصف المشكلات بنفسك."
    }
   ],
   "quiz": [
@@ -133,7 +133,7 @@
      "change the green color"
     ],
     "answer": "use the app without seeing the screen",
-    "why": "إطفاء الشاشة يجعلها تكتشف نصف المشكلات بنفسها."
+    "why": "تجربة التطبيق بقارئ الشاشة دون النظر تكشف لها نصف المشكلات."
    }
   ],
   "words": [
@@ -201,8 +201,8 @@
     "ar": "نعم للأمرين."
    },
    {
-    "en": "turning your screen off",
-    "ar": "إطفاء شاشتك"
+    "en": "turning on the screen reader",
+    "ar": "تشغيل قارئ الشاشة"
    }
   ],
   "roleplay": "You use a screen reader and an app has buttons without names; explain the problem and the fix to the tutor, who is the developer."

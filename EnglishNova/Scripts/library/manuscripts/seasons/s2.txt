@@ -104,7 +104,7 @@ Mrs. Reed: "Good evening, Wexley Bay. This is Nora, and you are not alone." | «
 Lina: Who is she talking to? | مع من تتحدث؟
 ?What happens when Lina asks about the red lamp?|A plate breaks.|A light goes on.|The phone rings.|سقط الطبق من يد السيدة ريد وانكسر.
 ?Why does Ben think they should be careful?|This is Mrs. Reed's real life.|The lighthouse is dangerous.|Ellen made a mistake in the last tape.|قال إن اللغز لعبة أما هذه فحياتها.
-?What does Lina hear at midnight?|Mrs. Reed speaking to listeners|Ben knocking at the door|the bell of the old school on the hill|كانت تقول «مساء الخير يا وكسلي باي» كأنها على الراديو.
+?What does Lina hear at midnight?|Mrs. Reed practicing a radio greeting|Ben knocking at the door|the bell of the old school on the hill|كانت تقول «مساء الخير يا وكسلي باي» كأنها على الراديو.
 +dishes|أطباق
 +plate|طبق
 +lost|خسر
@@ -166,7 +166,7 @@ Ben: Tapes. Old radio tapes. There must be forty of them. | أشرطة. أشرط
 +shelves|رفوف
 +heavy|ثقيل
 +walking stick|عكاز
-@s2-7|Tape Thirty-Nine|الشريط التاسع والثلاثون
+@s2-7|The Box of Tapes|صندوق الأشرطة
 =Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf
 Narrator: Ben has an old tape machine. It takes him two days to repair it. | عند بن مسجل قديم. يستغرق إصلاحه يومين.
 Omar: Forty tapes, and every tape has a number. | أربعون شريطًا، ولكل شريط رقم.
@@ -182,7 +182,7 @@ Lina: And tape forty? | والشريط الأربعون؟
 Mrs. Reed: The tenth of February. The night of the storm. | العاشر من فبراير. ليلة العاصفة.
 Narrator: At the end of the tape, there is another voice, very quiet. | في آخر الشريط صوت آخر خافت جدًا.
 Ben: Wait. That's Ellen! Turn it up! | مهلًا. هذه إلين! ارفعوا الصوت!
-Lina: She says, "Nora, it wasn't you. I can prove it. Find forty." | تقول: «نورا، لم يكن الذنب ذنبك. أستطيع إثبات ذلك. اعثري على الأربعين».
+Lina: She says, "Nora, it wasn't you. I can prove it. Find forty." |تقول «نورا، لم يكن الذنب ذنبك. أستطيع إثبات ذلك. ابحثي عن الشريط رقم أربعين».
 Narrator: Mrs. Reed puts her hands over her face. | تغطي السيدة ريد وجهها بيديها.
 Mrs. Reed: She knew. All these years, and she knew. | كانت تعرف. كل هذه السنين وكانت تعرف.
 Omar: Then we'll find it. We have one line left. | سنعثر عليه إذن. بقي لدينا سطر واحد.

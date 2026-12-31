@@ -1,0 +1,126 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "An opinion essay with a real thesis",
+  "titleAr": "مقال رأي بأطروحة حقيقية",
+  "goalAr": "تكتب جملة رأي يمكن الاختلاف معها وتدافع عنها",
+  "plan": [
+   "أطروحة محددة: مَن، ومتى، وبأي شرط",
+   "أقوى حجتين، لكل منهما دليل",
+   "اعتراض جاد وردك",
+   "ماذا يترتب على رأيك"
+  ],
+  "phrases": [
+   {
+    "en": "The case for",
+    "ar": "الحجة المؤيدة لـ"
+   },
+   {
+    "en": "It is often assumed that",
+    "ar": "يُفترض غالبًا أن"
+   },
+   {
+    "en": "Admittedly",
+    "ar": "صحيح أن"
+   },
+   {
+    "en": "What matters is",
+    "ar": "المهم هو"
+   }
+  ],
+  "good": [
+   "The case for a four-day week is usually made in the name of happiness. I would rather make it in the name of honesty: many offices already do four days of work and spread it over five.",
+   "It is often assumed that fewer hours mean less output. That is true of a bakery, where every hour produces bread. It is far less true of a design office, where the last meeting on Thursday exists mainly to plan the first meeting on Sunday. When time is short, people cancel what they never needed.",
+   "Admittedly, nurses, drivers, and shop assistants cannot squeeze their work into four days, and a reform that rewards only those with desks would deepen an existing unfairness. For them, the same principle should mean more staff, not longer shifts.",
+   "What matters is not the number four. It is the question that the number forces every manager to answer: which part of this week would nobody miss?"
+  ],
+  "weak": [
+   "Nowadays many people talk about working four days. This has advantages and disadvantages. On the one hand people can rest. On the other hand companies can lose money. In my opinion both sides are right and it depends on the situation of each person."
+  ],
+  "differences": [
+   "«both sides are right» ليست أطروحة. لا أحد يمكنه أن يخالفها، فلا يبقى ما يُناقش.",
+   "الجيد يضيّق الرأي: يصدق على المكتب ولا يصدق على المخبز.",
+   "الاعتراض يغيّر الرأي قليلًا «more staff, not longer shifts»، وهذا دليل على جديته.",
+   "الخاتمة سؤال جديد نشأ من المقال، لا تلخيص له."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى أطروحة محددة بهذا الشرط: للأطفال دون الثانية عشرة",
+    "given": "Social media can be bad.",
+    "answers": [
+     "Social media should be banned for children under twelve.",
+     "Children under twelve should not use social media.",
+     "Social media is bad for children under twelve.",
+     "Social media should be banned for children under 12.",
+     "Children under 12 should not use social media."
+    ],
+    "why": "رأي يمكن الاختلاف معه."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Admittedly",
+    "given": "The new system is expensive. It saves time.",
+    "answers": [
+     "Admittedly, the new system is expensive, but it saves time.",
+     "Admittedly, the new system is expensive. However, it saves time."
+    ],
+    "why": "اعتراف ثم رد."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ It is often assumed that",
+    "given": "Older workers learn slowly.",
+    "answers": [
+     "It is often assumed that older workers learn slowly."
+    ],
+    "why": "تعرض الفكرة لكي تناقشها."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "In my opinion, both sides are right and it is depend.",
+    "answers": [
+     "In my opinion, it depends.",
+     "In my opinion, both sides are right, and it depends.",
+     "In my opinion, both sides are right and it depends."
+    ],
+    "why": "depend فعل بلا is."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "What ____ is not the price but the quality.",
+    "answers": [
+     "matters",
+     "counts"
+    ],
+    "why": "إبراز الفكرة."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 130-260",
+    "ar": "من 130 إلى 260 كلمة"
+   },
+   {
+    "test": "has admittedly / it is true that / of course / critics",
+    "ar": "اعتراض جاد"
+   },
+   {
+    "test": "none nowadays / advantages and disadvantages / it depends on / both sides",
+    "ar": "لا حياد فارغ"
+   },
+   {
+    "test": "paragraphs 3",
+    "ar": "ثلاث فقرات على الأقل"
+   },
+   {
+    "test": "self",
+    "ar": "يستطيع عاقل أن يخالف جملتي الأولى"
+   }
+  ],
+  "task": "«ينبغي أن يكون العمل أربعة أيام في الأسبوع». أتوافق؟ اكتب مقالًا برأي محدد، لا رأيًا يرضي الجميع."
+ },
+ "log": []
+}

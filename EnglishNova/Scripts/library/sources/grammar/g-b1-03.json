@@ -1,0 +1,250 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Just, already, yet, still",
+  "titleAr": "للتو، سبق أن، بعد، ما زال",
+  "explain": [
+   "هذه الكلمات الأربع تصف الحدث بالنسبة إلى الآن: just حدث قبل لحظات، وalready أسرع مما توقعت، وyet لم يحدث إلى الآن، وstill مستمر.",
+   "موضعها مهم: just وalready قبل التصريف الثالث، وyet في آخر الجملة. ويقبل الأمريكيون الماضي البسيط معها أيضًا: I just ate."
+  ],
+  "forms": [
+   {
+    "form": "have just + التصريف الثالث",
+    "when": "للتو"
+   },
+   {
+    "form": "have already + التصريف الثالث",
+    "when": "سبق وانتهى"
+   },
+   {
+    "form": "haven't … yet",
+    "when": "ليس بعد"
+   },
+   {
+    "form": "still + فعل / still haven't",
+    "when": "ما زال / لم … حتى الآن"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I've just spoken to her.",
+    "ar": "تكلمت معها للتو."
+   },
+   {
+    "en": "We've already paid.",
+    "ar": "لقد دفعنا."
+   },
+   {
+    "en": "The mail hasn't come yet.",
+    "ar": "لم يأتِ البريد بعد."
+   },
+   {
+    "en": "Have you finished yet?",
+    "ar": "هل انتهيت؟"
+   },
+   {
+    "en": "She's still asleep.",
+    "ar": "ما زالت نائمة."
+   },
+   {
+    "en": "They still haven't answered.",
+    "ar": "لم يردوا حتى الآن."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I still didn't finish.",
+    "right": "I still haven't finished.",
+    "whyAr": "الانتظار مستمر إلى الآن."
+   },
+   {
+    "wrong": "He hasn't already arrived.",
+    "right": "He hasn't arrived yet.",
+    "whyAr": "مع النفي نستعمل yet."
+   },
+   {
+    "wrong": "I have finished yet.",
+    "right": "I've already finished.",
+    "whyAr": "في الإثبات already."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"Don't forget to lock the door.\" \"I've ____ done it.\"",
+    "choices": [
+     "already",
+     "yet",
+     "still"
+    ],
+    "answer": "already",
+    "why": "انتهى قبل التنبيه."
+   },
+   {
+    "q": "The baby has ____ fallen asleep, so please be quiet.",
+    "choices": [
+     "just",
+     "yet",
+     "ever"
+    ],
+    "answer": "just",
+    "why": "قبل لحظات."
+   },
+   {
+    "q": "It's midnight and he ____ hasn't called.",
+    "choices": [
+     "still",
+     "already",
+     "yet"
+    ],
+    "answer": "still",
+    "why": "انتظار مستمر."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "أضف already في مكانها",
+    "given": "I've seen this episode.",
+    "answers": [
+     "I've already seen this episode.",
+     "I have already seen this episode.",
+     "I've seen this episode already."
+    ],
+    "why": "بين have والتصريف الثالث، ويجوز في الآخر."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي بـ yet",
+    "given": "They've opened the gate.",
+    "answers": [
+     "They haven't opened the gate yet.",
+     "They have not opened the gate yet."
+    ],
+    "why": "yet في آخر الجملة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: وصلنا للتو.",
+    "given": "",
+    "answers": [
+     "We've just arrived.",
+     "We have just arrived.",
+     "We just arrived."
+    ],
+    "why": "حدث قبل لحظات."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل أكلت بعد؟",
+    "given": "",
+    "answers": [
+     "Have you eaten yet?",
+     "Did you eat yet?"
+    ],
+    "why": "سؤال بـ yet."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I didn't still decide.",
+    "answers": [
+     "I still haven't decided.",
+     "I haven't decided yet."
+    ],
+    "why": "لم يحدث إلى الآن."
+   },
+   {
+    "kind": "say",
+    "ask": "عرض عليك زميل القهوة، لكنك شربتها. اعتذر وقل إنك شربت واحدة",
+    "given": "",
+    "answers": [
+     "No, thanks. I've already had one.",
+     "No thanks, I've already had one.",
+     "I've already had one, thanks.",
+     "Thanks, but I've already had one."
+    ],
+    "why": "already مع have had."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Don't come in ____. I'm not dressed.",
+    "answers": [
+     "yet"
+    ],
+    "why": "ليس بعد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Are you ____ living in the same house?",
+    "answers": [
+     "still"
+    ],
+    "why": "استمرار."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She has left just.",
+    "answers": [
+     "She has just left.",
+     "She's just left."
+    ],
+    "why": "just قبل التصريف الثالث."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ما زلت أتعلم.",
+    "given": "",
+    "answers": [
+     "I'm still learning.",
+     "I am still learning."
+    ],
+    "why": "still بعد am."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "أضف just في مكانها",
+    "given": "The plane has landed.",
+    "answers": [
+     "The plane has just landed."
+    ],
+    "why": "قبل التصريف الثالث."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "Have you already not finished?",
+    "answers": [
+     "Haven't you finished yet?",
+     "Have you not finished yet?"
+    ],
+    "why": "سؤال منفي مع yet."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "\"Do you want to see the menu?\" \"No, we've ____ ordered.\"",
+    "answers": [
+     "already"
+    ],
+    "why": "انتهى الطلب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم يبدأ الاجتماع بعد.",
+    "given": "",
+    "answers": [
+     "The meeting hasn't started yet.",
+     "The meeting has not started yet.",
+     "The meeting hasn't begun yet."
+    ],
+    "why": "yet في الآخر."
+   }
+  ]
+ },
+ "log": []
+}

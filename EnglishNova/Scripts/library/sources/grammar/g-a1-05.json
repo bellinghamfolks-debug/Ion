@@ -1,0 +1,244 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Every day: the present simple",
+  "titleAr": "كل يوم: المضارع البسيط",
+  "explain": [
+   "نستعمل المضارع البسيط للعادات والحقائق: ما تفعله كل يوم، أو ما هو صحيح دائمًا.",
+   "الفعل لا يتغير إلا مع he وshe وit، فيأخذ s. هذا الحرف صغير لكن غيابه من أكثر أخطاء العرب شيوعًا."
+  ],
+  "forms": [
+   {
+    "form": "I, you, we, they work",
+    "when": "الفعل كما هو"
+   },
+   {
+    "form": "he, she, it works",
+    "when": "أضف s"
+   },
+   {
+    "form": "goes, watches, washes",
+    "when": "أضف es بعد o وch وsh وss وx"
+   },
+   {
+    "form": "studies, tries",
+    "when": "بعد حرف ساكن تتحول y إلى ies"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I wake up at six.",
+    "ar": "أستيقظ في السادسة."
+   },
+   {
+    "en": "My sister works in a bank.",
+    "ar": "أختي تعمل في بنك."
+   },
+   {
+    "en": "The bus comes every ten minutes.",
+    "ar": "تأتي الحافلة كل عشر دقائق."
+   },
+   {
+    "en": "He watches football on Fridays.",
+    "ar": "يشاهد كرة القدم أيام الجمعة."
+   },
+   {
+    "en": "They live near the sea.",
+    "ar": "يعيشون قرب البحر."
+   },
+   {
+    "en": "Water boils at 100 degrees.",
+    "ar": "يغلي الماء عند مئة درجة."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He live in Doha.",
+    "right": "He lives in Doha.",
+    "whyAr": "مع he يأخذ الفعل s."
+   },
+   {
+    "wrong": "I am go to work by bus.",
+    "right": "I go to work by bus.",
+    "whyAr": "لا نضع am قبل فعل في المضارع البسيط."
+   },
+   {
+    "wrong": "She study English.",
+    "right": "She studies English.",
+    "whyAr": "تتحول y إلى ies."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My father ____ tea after lunch.",
+    "choices": [
+     "drinks",
+     "drink",
+     "is drink"
+    ],
+    "answer": "drinks",
+    "why": "الأب مفرد غائب."
+   },
+   {
+    "q": "Ali and Huda ____ in the same office.",
+    "choices": [
+     "work",
+     "works",
+     "are work"
+    ],
+    "answer": "work",
+    "why": "شخصان، أي they."
+   },
+   {
+    "q": "Which one is a habit?",
+    "choices": [
+     "She goes to the gym on Mondays.",
+     "She is at the gym.",
+     "Go to the gym!"
+    ],
+    "answer": "She goes to the gym on Mondays.",
+    "why": "كل يوم اثنين يعني عادة."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: أشرب القهوة كل صباح.",
+    "given": "",
+    "answers": [
+     "I drink coffee every morning."
+    ],
+    "why": "عادة متكررة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أخي يعمل في مطعم.",
+    "given": "",
+    "answers": [
+     "My brother works in a restaurant.",
+     "My brother works at a restaurant."
+    ],
+    "why": "لا ننسَ s."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر I إلى She وما يلزم",
+    "given": "I go to school by bus.",
+    "answers": [
+     "She goes to school by bus."
+    ],
+    "why": "فعل go يصبح goes."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر They إلى He وما يلزم",
+    "given": "They have a big garden.",
+    "answers": [
+     "He has a big garden."
+    ],
+    "why": "فعل have يصبح has."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My mother cook very well.",
+    "answers": [
+     "My mother cooks very well."
+    ],
+    "why": "الأم مفرد غائب."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب الفعل teach بالصيغة المناسبة",
+    "given": "Mr. Hill ____ math at our school.",
+    "answers": [
+     "teaches"
+    ],
+    "why": "بعد ch نضيف es."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We are live in Muscat.",
+    "answers": [
+     "We live in Muscat."
+    ],
+    "why": "احذف are."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: القطار يغادر في التاسعة.",
+    "given": "",
+    "answers": [
+     "The train leaves at nine.",
+     "The train leaves at 9."
+    ],
+    "why": "الجداول الثابتة بالمضارع البسيط."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب الفعل carry بالصيغة المناسبة",
+    "given": "He ____ his bag on his back.",
+    "answers": [
+     "carries"
+    ],
+    "why": "تتحول y إلى ies."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك زميل: What time do you start work? قل إنك تبدأ في الثامنة",
+    "given": "",
+    "answers": [
+     "I start at eight.",
+     "I start work at eight.",
+     "At eight.",
+     "I start at 8.",
+     "I start work at 8."
+    ],
+    "why": "نستعمل at مع الساعة."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "غيّر We إلى My uncle وما يلزم",
+    "given": "We play chess on Sundays.",
+    "answers": [
+     "My uncle plays chess on Sundays."
+    ],
+    "why": "الفاعل مفرد غائب."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The shop open at nine.",
+    "answers": [
+     "The shop opens at nine."
+    ],
+    "why": "المتجر it، فيأخذ الفعل s."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هي تقرأ قبل النوم.",
+    "given": "",
+    "answers": [
+     "She reads before bed.",
+     "She reads before sleep.",
+     "She reads before she sleeps.",
+     "She reads before going to bed."
+    ],
+    "why": "لا ننسَ s."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب الفعل wash بالصيغة المناسبة",
+    "given": "Dad ____ the car every Saturday.",
+    "answers": [
+     "washes"
+    ],
+    "why": "بعد sh نضيف es."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "A report with recommendations",
+  "titleAr": "تقرير بتوصيات",
+  "goalAr": "تكتب تقريرًا يُقرأ من عناوينه",
+  "plan": [
+   "الغرض ومصدر المعلومات",
+   "نتائج مرتبة من الأهم",
+   "توصية مقابل كل نتيجة",
+   "لغة محايدة بلا I قدر الإمكان"
+  ],
+  "phrases": [
+   {
+    "en": "The purpose of this report",
+    "ar": "الغرض من هذا التقرير"
+   },
+   {
+    "en": "It was found that",
+    "ar": "تبيّن أن"
+   },
+   {
+    "en": "The majority of",
+    "ar": "أغلبية"
+   },
+   {
+    "en": "It is recommended that",
+    "ar": "يُوصى بأن"
+   }
+  ],
+  "good": [
+   "Purpose",
+   "The purpose of this report is to explain the fall in membership since January and to suggest ways of reversing it. It is based on a survey of 120 former members and on entry records.",
+   "Findings",
+   "It was found that price was not the main reason. The majority of those who left mentioned crowding between six and eight in the evening, when waiting times reached twenty minutes. A smaller group had stopped after an injury and had not been contacted by the club.",
+   "Recommendations",
+   "It is recommended that a cheaper off-peak membership be offered, so that some members move to quieter hours. It is also recommended that a trainer phone anyone who has been absent for three weeks. Both measures can begin next month without new equipment."
+  ],
+  "weak": [
+   "I think members left because the club is not good. Many people told me it is crowded. Also some people had injuries. The club should be better and should do something about the crowding and be nice to the members."
+  ],
+  "differences": [
+   "«should do something» لا يمكن تنفيذها يوم الأحد. «a trainer phone anyone absent for three weeks» يمكن.",
+   "مصدر المعلومات، 120 عضوًا وسجلات الدخول، يجعل النتائج موثوقة.",
+   "لكل نتيجة توصية تقابلها، بالترتيب نفسه."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى صيغة تقرير وابدأ بـ It was found that",
+    "given": "Most customers prefer cash.",
+    "answers": [
+     "It was found that most customers prefer cash.",
+     "It was found that most customers preferred cash."
+    ],
+    "why": "لغة محايدة."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى توصية وابدأ بـ It is recommended that",
+    "given": "You should install a second door.",
+    "answers": [
+     "It is recommended that a second door be installed.",
+     "It is recommended that a second door is installed."
+    ],
+    "why": "be في الأسلوب الرسمي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The majority of the members was unhappy.",
+    "answers": [
+     "The majority of the members were unhappy."
+    ],
+    "why": "المقصود الأعضاء، وهم جمع."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها قابلة للتنفيذ: مرتين في الأسبوع",
+    "given": "The pool should be cleaner.",
+    "answers": [
+     "The pool should be cleaned twice a week.",
+     "The pool should be cleaned two times a week."
+    ],
+    "why": "فعل ومقدار."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "This report is ____ on interviews with staff.",
+    "answers": [
+     "based"
+    ],
+    "why": "مصدر المعلومات: based on."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 100-230",
+    "ar": "من 100 إلى 230 كلمة"
+   },
+   {
+    "test": "has purpose / aim",
+    "ar": "قسم الغرض"
+   },
+   {
+    "test": "has findings / it was found / results",
+    "ar": "قسم النتائج"
+   },
+   {
+    "test": "has recommended / recommendations / recommendation",
+    "ar": "قسم التوصيات"
+   },
+   {
+    "test": "none i think / not good / nice",
+    "ar": "لغة محايدة ومحددة"
+   }
+  ],
+  "task": "طلب منك مدير النادي تقريرًا عن سبب تراجع عدد الأعضاء. اكتبه بأقسام: الغرض، النتائج، التوصيات."
+ },
+ "log": []
+}

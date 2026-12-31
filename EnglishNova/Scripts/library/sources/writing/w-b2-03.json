@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Describing figures",
+  "titleAr": "وصف الأرقام",
+  "goalAr": "تختار من الأرقام ما يستحق وتقارن",
+  "plan": [
+   "الصورة العامة في جملة",
+   "أهم تغير ومقداره",
+   "ما الذي بقي ثابتًا",
+   "تفسير بلغة حذرة"
+  ],
+  "phrases": [
+   {
+    "en": "Overall",
+    "ar": "عمومًا"
+   },
+   {
+    "en": "more than doubled",
+    "ar": "تضاعف وزاد"
+   },
+   {
+    "en": "remained stable",
+    "ar": "بقي مستقرًا"
+   },
+   {
+    "en": "This may be due to",
+    "ar": "قد يعود ذلك إلى"
+   }
+  ],
+  "good": [
+   "Overall, visits to the library rose sharply in the middle of the year and then returned almost to where they had started.",
+   "Between January and March the figure remained stable at around 400 a month. By May it had more than doubled, to 900, and it stayed close to that level in July. In September, however, it fell by almost half, to 450.",
+   "This may be due to the air-conditioned hall that opened in April, since the busiest months were also the hottest. If that is right, many of the new visitors came for the cool air rather than the books. A short survey next summer would show whether they borrowed anything while they were there."
+  ],
+  "weak": [
+   "In January there were 400 visitors. In March there were 420 visitors. In May there were 900 visitors. In July there were 880 visitors. In September there were 450 visitors. The library is successful because of the hall."
+  ],
+  "differences": [
+   "الضعيف يقرأ الجدول رقمًا رقمًا. القارئ يستطيع أن يفعل ذلك وحده.",
+   "الجيد يجمع الأرقام في ثلاث حركات: ثبات، ارتفاع، هبوط.",
+   "because of the hall حكم قاطع بلا دليل. may be due to أدق، ومعها طريقة للتأكد."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "صفها بـ doubled",
+    "given": "Sales went from 50 to 100.",
+    "answers": [
+     "Sales doubled."
+    ],
+    "why": "فعل واحد يكفي."
+   },
+   {
+    "kind": "re",
+    "ask": "خففها بـ may be due to",
+    "given": "The fall is because of the weather.",
+    "answers": [
+     "The fall may be due to the weather."
+    ],
+    "why": "تفسير لا حقيقة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The number of accidents have fell.",
+    "answers": [
+     "The number of accidents has fallen."
+    ],
+    "why": "the number مفرد، وfall ثم fallen."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف الجر",
+    "given": "Prices rose ____ ten percent in one year.",
+    "answers": [
+     "by"
+    ],
+    "why": "مقدار التغير بـ by."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: بقي العدد مستقرًا.",
+    "given": "",
+    "answers": [
+     "The number remained stable.",
+     "The figure remained stable.",
+     "The number stayed stable.",
+     "The number remained steady."
+    ],
+    "why": "لا تغير."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 80-190",
+    "ar": "من 80 إلى 190 كلمة"
+   },
+   {
+    "test": "has overall / in general",
+    "ar": "الصورة العامة أولًا"
+   },
+   {
+    "test": "has rose / fell / doubled / increased / dropped / halved",
+    "ar": "أفعال التغير"
+   },
+   {
+    "test": "has may / might / could / suggests / possibly",
+    "ar": "تفسير حذر"
+   },
+   {
+    "test": "self",
+    "ar": "لم أذكر كل رقم، بل اخترت"
+   }
+  ],
+  "task": "عدد زوار مكتبة: يناير 400، مارس 420، مايو 900، يوليو 880، سبتمبر 450. افتُتحت قاعة مكيفة في أبريل. صف الأرقام وفسرها بحذر."
+ },
+ "log": []
+}

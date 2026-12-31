@@ -1,0 +1,249 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "My, your, his, her",
+  "titleAr": "لي ولك وله ولها",
+  "explain": [
+   "كلمة الملكية تأتي قبل الاسم ولا تتغير مع المفرد والجمع: my key, my keys.",
+   "انظر إلى المالك لا إلى الشيء: سيارة الرجل his car، وسيارة المرأة her car. ومع أسماء الأشخاص نضيف 's: Huda's car."
+  ],
+  "forms": [
+   {
+    "form": "my, your, our, their",
+    "when": "المتكلم والمخاطب والجمع"
+   },
+   {
+    "form": "his / her / its",
+    "when": "رجل، امرأة، شيء أو حيوان"
+   },
+   {
+    "form": "Ali's phone",
+    "when": "بعد اسم الشخص"
+   },
+   {
+    "form": "mine, yours, hers",
+    "when": "دون اسم بعدها: It's mine."
+   }
+  ],
+  "examples": [
+   {
+    "en": "Our house is small.",
+    "ar": "بيتنا صغير."
+   },
+   {
+    "en": "What's your name?",
+    "ar": "ما اسمك؟"
+   },
+   {
+    "en": "Maryam and her brother are here.",
+    "ar": "مريم وأخوها هنا."
+   },
+   {
+    "en": "The dog is eating its dinner.",
+    "ar": "الكلب يأكل عشاءه."
+   },
+   {
+    "en": "This is my uncle's shop.",
+    "ar": "هذا متجر عمي."
+   },
+   {
+    "en": "That coat isn't mine.",
+    "ar": "ذلك المعطف ليس لي."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Sara loves his mother.",
+    "right": "Sara loves her mother.",
+    "whyAr": "المالك سارة، فنقول her."
+   },
+   {
+    "wrong": "The car of Ali is new.",
+    "right": "Ali's car is new.",
+    "whyAr": "مع الأشخاص نستعمل 's."
+   },
+   {
+    "wrong": "It's you're bag.",
+    "right": "It's your bag.",
+    "whyAr": "you're تعني you are."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Tom is with ____ wife.",
+    "choices": [
+     "his",
+     "her",
+     "he's"
+    ],
+    "answer": "his",
+    "why": "المالك توم."
+   },
+   {
+    "q": "We love ____ new neighbors.",
+    "choices": [
+     "our",
+     "us",
+     "we"
+    ],
+    "answer": "our",
+    "why": "قبل الاسم نستعمل our."
+   },
+   {
+    "q": "Is this pen ____?",
+    "choices": [
+     "yours",
+     "your",
+     "you"
+    ],
+    "answer": "yours",
+    "why": "لا اسم بعد الكلمة."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: اسمها ليلى.",
+    "given": "",
+    "answers": [
+     "Her name is Layla.",
+     "Her name's Layla.",
+     "Her name is Laila.",
+     "Her name's Laila."
+    ],
+    "why": "المالكة امرأة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هذا هاتف أبي.",
+    "given": "",
+    "answers": [
+     "This is my father's phone.",
+     "This is my dad's phone."
+    ],
+    "why": "بعد الشخص 's."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر Sami إلى Mona وما يلزم",
+    "given": "Sami is with his friends.",
+    "answers": [
+     "Mona is with her friends."
+    ],
+    "why": "تتبع الكلمة المالك."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "They are in they're room.",
+    "answers": [
+     "They are in their room.",
+     "They're in their room."
+    ],
+    "why": "الكلمتان تُنطقان بالطريقة نفسها، والكتابة مختلفة."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بكلمة mine",
+    "given": "This is my seat.",
+    "answers": [
+     "This seat is mine."
+    ],
+    "why": "كلمة mine بلا اسم بعدها."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "What is the name of you?",
+    "answers": [
+     "What is your name?",
+     "What's your name?"
+    ],
+    "why": "نضع your قبل الاسم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The company changed ____ logo.",
+    "answers": [
+     "its"
+    ],
+    "why": "المالك شيء، ولا فاصلة عليا في its."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أطفالنا في المدرسة.",
+    "given": "",
+    "answers": [
+     "Our children are at school.",
+     "Our kids are at school.",
+     "Our children are in school.",
+     "Our kids are in school."
+    ],
+    "why": "كلمة our لا تتغير."
+   },
+   {
+    "kind": "say",
+    "ask": "وجدت حقيبة في الصف. اسأل زميلك هل هي له",
+    "given": "",
+    "answers": [
+     "Is this bag yours?",
+     "Is this your bag?",
+     "Is it yours?",
+     "Is this yours?"
+    ],
+    "why": "yours بلا اسم، وyour قبل الاسم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: الأخت لها ابن",
+    "given": "My sister and ____ son live in London.",
+    "answers": [
+     "her"
+    ],
+    "why": "المالكة أختي."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This is the house of my friend Omar.",
+    "answers": [
+     "This is my friend Omar's house."
+    ],
+    "why": "نلحق 's بآخر اسم الشخص."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أمه طبيبة.",
+    "given": "",
+    "answers": [
+     "His mother is a doctor.",
+     "His mom is a doctor.",
+     "His mother's a doctor."
+    ],
+    "why": "المالك رجل."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بكلمة hers",
+    "given": "This is her umbrella.",
+    "answers": [
+     "This umbrella is hers."
+    ],
+    "why": "بلا اسم بعد hers، ولا فاصلة عليا."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "You left ____ glasses on the table.",
+    "answers": [
+     "your"
+    ],
+    "why": "قبل الاسم."
+   }
+  ]
+ },
+ "log": []
+}

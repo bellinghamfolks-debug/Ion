@@ -1,0 +1,256 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Will: decisions, promises, offers",
+  "titleAr": "سوف: will",
+  "explain": [
+   "نستعمل will لقرار تتخذه لحظة الكلام، ولوعد أو عرض مساعدة، ولتوقع عام تبدأه غالبًا بـ I think.",
+   "الفرق بسيط: خطة سبق أن قررتها going to، وقرار ولد الآن will. يرن الهاتف فتقول I'll get it."
+  ],
+  "forms": [
+   {
+    "form": "I'll + فعل",
+    "when": "قرار أو وعد أو عرض"
+   },
+   {
+    "form": "won't + فعل",
+    "when": "نفي، أو رفض"
+   },
+   {
+    "form": "I think it'll…",
+    "when": "توقع"
+   },
+   {
+    "form": "Will you…?",
+    "when": "سؤال أو طلب"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'll carry that for you.",
+    "ar": "سأحمل هذا عنك."
+   },
+   {
+    "en": "Don't worry, I won't tell anyone.",
+    "ar": "لا تقلق، لن أخبر أحدًا."
+   },
+   {
+    "en": "I think she'll like it.",
+    "ar": "أظن أنه سيعجبها."
+   },
+   {
+    "en": "Will you marry me?",
+    "ar": "هل تتزوجينني؟"
+   },
+   {
+    "en": "The door won't open.",
+    "ar": "الباب لا يريد أن ينفتح."
+   },
+   {
+    "en": "We'll be there by six.",
+    "ar": "سنكون هناك بحلول السادسة."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I will to help you.",
+    "right": "I will help you.",
+    "whyAr": "لا to بعد will."
+   },
+   {
+    "wrong": "She wills come.",
+    "right": "She will come.",
+    "whyAr": "كلمة will لا تأخذ s."
+   },
+   {
+    "wrong": "The phone rings: \"I answer it!\"",
+    "right": "The phone rings: \"I'll answer it!\"",
+    "whyAr": "قرار لحظي يحتاج إلى will."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"We have no milk.\" \"OK, I ____ some.\"",
+    "choices": [
+     "'ll buy",
+     "buy",
+     "bought"
+    ],
+    "answer": "'ll buy",
+    "why": "قرار لحظة الكلام."
+   },
+   {
+    "q": "I promise I ____ late again.",
+    "choices": [
+     "won't be",
+     "don't be",
+     "will be not"
+    ],
+    "answer": "won't be",
+    "why": "وعد بعدم الفعل."
+   },
+   {
+    "q": "The car ____ start. What can we do?",
+    "choices": [
+     "won't",
+     "isn't",
+     "wasn't"
+    ],
+    "answer": "won't",
+    "why": "رفض أو تعطل."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: سأتصل بك لاحقًا.",
+    "given": "",
+    "answers": [
+     "I'll call you later.",
+     "I will call you later."
+    ],
+    "why": "وعد."
+   },
+   {
+    "kind": "say",
+    "ask": "جارتك تحمل حقائب ثقيلة. اعرض أن تساعدها",
+    "given": "",
+    "answers": [
+     "I'll help you.",
+     "I'll carry that for you.",
+     "I'll carry those for you.",
+     "I'll carry them for you.",
+     "I'll help you with those.",
+     "I'll help you with that."
+    ],
+    "why": "عرض مساعدة بـ I'll."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He will comes tomorrow.",
+    "answers": [
+     "He will come tomorrow.",
+     "He'll come tomorrow."
+    ],
+    "why": "الفعل بلا s بعد will."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "They will agree.",
+    "answers": [
+     "They won't agree.",
+     "They will not agree."
+    ],
+    "why": "نفي will هو won't."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أظن أنه سينجح.",
+    "given": "",
+    "answers": [
+     "I think he will succeed.",
+     "I think he'll succeed.",
+     "I think he will pass.",
+     "I think he'll pass."
+    ],
+    "why": "توقع بعد I think."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I'm sorry. It ____ happen again.",
+    "answers": [
+     "won't"
+    ],
+    "why": "وعد بعدم التكرار."
+   },
+   {
+    "kind": "say",
+    "ask": "في المطعم قررت الآن أن تطلب السمك. قلها للنادل",
+    "given": "",
+    "answers": [
+     "I'll have the fish, please.",
+     "I'll have the fish.",
+     "I'll take the fish, please.",
+     "I'll take the fish."
+    ],
+    "why": "نستعمل I'll have عند الطلب."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "You will be at home tonight.",
+    "answers": [
+     "Will you be at home tonight?"
+    ],
+    "why": "يتقدم will."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I think it will rains.",
+    "answers": [
+     "I think it will rain.",
+     "I think it'll rain."
+    ],
+    "why": "الفعل في أصله."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لن أنسى هذا اليوم.",
+    "given": "",
+    "answers": [
+     "I won't forget this day.",
+     "I will not forget this day.",
+     "I'll never forget this day.",
+     "I will never forget this day."
+    ],
+    "why": "نفي في المستقبل."
+   }
+  ],
+  "later": [
+   {
+    "kind": "say",
+    "ask": "نسي صديقك محفظته. اعرض أن تدفع أنت",
+    "given": "",
+    "answers": [
+     "I'll pay.",
+     "I'll pay for you.",
+     "I'll pay this time.",
+     "Don't worry, I'll pay."
+    ],
+    "why": "عرض لحظة الكلام."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She won't to eat.",
+    "answers": [
+     "She won't eat."
+    ],
+    "why": "لا to بعد won't."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل ستكون هناك؟",
+    "given": "",
+    "answers": [
+     "Will you be there?"
+    ],
+    "why": "سؤال بـ will."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة مختصرة",
+    "given": "Leave the dishes. ____ wash them.",
+    "answers": [
+     "I'll"
+    ],
+    "why": "عرض مساعدة."
+   }
+  ]
+ },
+ "log": []
+}

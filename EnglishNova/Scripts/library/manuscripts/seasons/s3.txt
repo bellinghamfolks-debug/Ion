@@ -2,7 +2,7 @@
 =Narrator:n, Lina:yf, Omar:ym, Ben:ukm, Mrs. Reed:ukf
 Narrator: The old music room has egg boxes on every wall and a blanket over the window. | غُطيت جدران غرفة الموسيقى القديمة بعلب البيض، وعُلّقت بطانية على النافذة.
 Omar: I have eaten ninety eggs for this project. I never want to see another one. | أكلت تسعين بيضة من أجل هذا المشروع. لا أريد أن أرى بيضة أخرى أبدًا.
-Lina: They keep the echo out. Clap your hands, and you'll notice the difference. | إنها تمنع الصدى. صفق بيديك وستلاحظ الفرق.
+Lina: They soften the echo. Clap your hands, and you'll notice the difference. | إنها تخفف الصدى. صفق بيديك وستلاحظ الفرق.
 Ben: The transmitter is ready, though it's older than both of you together. | جهاز الإرسال جاهز، وإن كان عمره أكبر من عمريكما معًا.
 Mrs. Reed: And we're allowed to do this? I don't want any trouble. | وهل يُسمح لنا بهذا؟ لا أريد أي مشكلات.
 Lina: The council gave us permission for six months, one hour a week. | منحنا المجلس إذنًا لستة أشهر، ساعة كل أسبوع.
@@ -21,7 +21,7 @@ Ben: Somebody forgot to press this button. It was me. | نسي أحدهم أن �
 Mrs. Reed: So the first show was only for us? | إذن كانت الحلقة الأولى لنا وحدنا؟
 Lina: Then it was a rehearsal, and a very good one. We'll do it again next week. | كانت تدريبًا إذن، وتدريبًا جيدًا جدًا. سنعيدها الأسبوع القادم.
 Mrs. Reed: Next time, I want a red lamp on this wall. I need to know when they can hear me. | في المرة القادمة أريد مصباحًا أحمر على هذا الجدار. أحتاج إلى أن أعرف متى يسمعونني.
-?What are the egg boxes for?|to stop the echo|to keep the room warm|to block the light|قالت لينا إنها تمنع الصدى.
+?What are the egg boxes for?|to reduce the echo|to keep the room warm|to block the light|قالت لينا إنهم وضعوها لتخفيف الصدى.
 ?How often may they broadcast?|once a week|every evening|five hours a day|أعطاهم المجلس ساعة واحدة كل أسبوع.
 ?Why did nobody call?|The show was never sent out.|The songs were too long.|The town was asleep.|نسي بن أن يضغط زر الإرسال.
 +echo|صدى
@@ -77,7 +77,7 @@ Mrs. Reed: They said I hadn't. The whole town told me there had been no warning 
 Lina: But you remember reading it. | لكنك تتذكرين أنك قرأته.
 Mrs. Reed: I did remember. Then so many people said it that I stopped trusting my own memory. | كنت أتذكر. ثم قاله كثيرون حتى لم أعد أثق بذاكرتي.
 Ben: What did Mr. Crane say? | ماذا قال السيد كرين؟
-Mrs. Reed: He told everyone that I had forgotten. He closed the station the next day. | قال للجميع إنني نسيت. وأغلق المحطة في اليوم التالي.
+Mrs. Reed: He let everyone think I'd forgotten. He closed the station the next day. | ترك الجميع يظنون أنني نسيت. وأغلق المحطة في اليوم التالي.
 Narrator: For a while, there is only the sound of rain on the roof. | لا يُسمع لبعض الوقت سوى المطر على السقف.
 Lina: Mrs. Reed, Ellen's message said, "Ask Nora about the red lamp." Think about that night. Was it on? | سيدة ريد، قالت رسالة إلين: «اسألوا نورا عن المصباح الأحمر». فكري في تلك الليلة. هل كان مضاءً؟
 Mrs. Reed: The lamp? I was reading. I didn't... | المصباح؟ كنت أقرأ. لم...
@@ -125,7 +125,7 @@ Jack: I never blamed you, girl. I was angry that you stopped speaking. I missed 
 +guests|ضيوف
 +blamed|لام
 +carefully|بحذر
-@s3-5|Twenty Seconds|عشرون ثانية
+@s3-5|What Ben Saved|ما أنقذه بن
 =Narrator:n, Lina:yf, Ben:ukm, Omar:ym, Mrs. Reed:ukf
 Narrator: Ben has been working on tape forty for four months, one centimeter at a time. | يعمل بن على الشريط الأربعين منذ أربعة أشهر، سنتيمترًا بعد سنتيمتر.
 Ben: Most of it is lost. The rain got into the tower. But I've saved a piece. | معظمه ضاع. دخل المطر إلى البرج. لكني أنقذت قطعة.
@@ -235,7 +235,7 @@ Mrs. Reed: Some people won't speak to him, and I understand that. I took him som
 Omar: You've forgiven him? | هل سامحته؟
 Mrs. Reed: I'm not sure that's the word. But I don't want to carry him around with me anymore. | لست متأكدة من أن هذه هي الكلمة. لكني لم أعد أريد أن أحمله معي أينما ذهبت.
 Ben: I have something as well. A parcel came from Canada this morning, from Ellen's neighbor. | لديّ شيء أنا أيضًا. وصل هذا الصباح طرد من كندا من جارة إلين.
-Mrs. Reed: The letters. She kept my letters? | الرسائل. هل احتفظت برسائلي؟
+Mrs. Reed: The letters. She kept the ones I sent back? | الرسائل! هل احتفظت بالرسائل التي أعدتُها إليها؟
 Ben: All four, still closed. Would you like to be alone when you read them? | الأربع كلها، وما زالت مغلقة. هل تودين أن تكوني وحدك حين تقرئينها؟
 Mrs. Reed: No. I've been alone with this for long enough. Lina, read me the first one, please. | لا. بقيت وحدي مع هذا الأمر بما يكفي. لينا، اقرئي لي الأولى من فضلك.
 Narrator: They read until the sun goes down. Sometimes they laugh. | يقرؤون حتى تغيب الشمس. ويضحكون أحيانًا.

@@ -1,0 +1,241 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Am, is, are",
+  "titleAr": "أكون: am وis وare",
+  "explain": [
+   "كل جملة إنجليزية تحتاج إلى فعل، حتى الجملة التي تخلو من الفعل في العربية. «أنا متعب» تصبح I am tired.",
+   "اختر الصيغة حسب الفاعل، ثم اختصرها عند الكلام: I'm وyou're وshe's."
+  ],
+  "forms": [
+   {
+    "form": "I am / I'm",
+    "when": "مع المتكلم وحده"
+   },
+   {
+    "form": "he, she, it is / he's",
+    "when": "مع المفرد الغائب، ومع أي اسم مفرد مثل my car"
+   },
+   {
+    "form": "we, you, they are / they're",
+    "when": "مع الجمع والمخاطب"
+   },
+   {
+    "form": "I'm not / she isn't / they aren't",
+    "when": "للنفي"
+   }
+  ],
+  "examples": [
+   {
+    "en": "My brother is at the airport.",
+    "ar": "أخي في المطار."
+   },
+   {
+    "en": "These bags are heavy.",
+    "ar": "هذه الحقائب ثقيلة."
+   },
+   {
+    "en": "I'm not hungry, thanks.",
+    "ar": "لست جائعًا، شكرًا."
+   },
+   {
+    "en": "Are you from Salalah?",
+    "ar": "هل أنت من صلالة؟"
+   },
+   {
+    "en": "The soup isn't hot.",
+    "ar": "الشوربة ليست ساخنة."
+   },
+   {
+    "en": "We're ready to go.",
+    "ar": "نحن مستعدون للذهاب."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "My father doctor.",
+    "right": "My father is a doctor.",
+    "whyAr": "لا جملة بلا فعل، والمهنة تأخذ a."
+   },
+   {
+    "wrong": "The children is outside.",
+    "right": "The children are outside.",
+    "whyAr": "كلمة children جمع، فنستعمل are."
+   },
+   {
+    "wrong": "Is ready the taxi?",
+    "right": "Is the taxi ready?",
+    "whyAr": "في السؤال يأتي is ثم الفاعل ثم الصفة."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My keys ____ in the kitchen.",
+    "choices": [
+     "are",
+     "is",
+     "am"
+    ],
+    "answer": "are",
+    "why": "كلمة keys جمع."
+   },
+   {
+    "q": "Which question is right?",
+    "choices": [
+     "Is your sister at home?",
+     "Your sister is at home is?",
+     "At home your sister are?"
+    ],
+    "answer": "Is your sister at home?",
+    "why": "نقدم is على الفاعل."
+   },
+   {
+    "q": "I'm cold, but Sami ____ cold.",
+    "choices": [
+     "isn't",
+     "aren't",
+     "not"
+    ],
+    "answer": "isn't",
+    "why": "سامي مفرد، ونحتاج إلى الفعل مع النفي."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنا في الحافلة.",
+    "given": "",
+    "answers": [
+     "I'm on the bus."
+    ],
+    "why": "نقول on the bus لأنك تقف وتمشي داخلها."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أمي ليست غاضبة.",
+    "given": "",
+    "answers": [
+     "My mother isn't angry.",
+     "My mom isn't angry.",
+     "My mother is not angry."
+    ],
+    "why": "النفي يأتي بعد is مباشرة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The shops ____ open until ten.",
+    "answers": [
+     "are"
+    ],
+    "why": "كلمة shops جمع."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My phone it is broken.",
+    "answers": [
+     "My phone is broken."
+    ],
+    "why": "لا نكرر الفاعل بضمير بعده."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "The test is easy.",
+    "answers": [
+     "Is the test easy?"
+    ],
+    "why": "ينتقل is إلى أول السؤال."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "They are late.",
+    "answers": [
+     "They aren't late.",
+     "They're not late."
+    ],
+    "why": "صيغتان صحيحتان للنفي."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك موظف: Are you Mr. Nasser? أجب بنعم إجابة قصيرة",
+    "given": "",
+    "answers": [
+     "Yes, I am.",
+     "Yes I am."
+    ],
+    "why": "في الجواب القصير بنعم لا نختصر، فلا نقول Yes, I'm."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل الماء بارد؟",
+    "given": "",
+    "answers": [
+     "Is the water cold?"
+    ],
+    "why": "الصفة في آخر السؤال."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I from Jordan.",
+    "answers": [
+     "I'm from Jordan."
+    ],
+    "why": "نحتاج إلى am بعد I."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "You ____ my best friend.",
+    "answers": [
+     "are"
+    ],
+    "why": "مع you نستعمل are دائمًا، مفردًا وجمعًا."
+   }
+  ],
+  "later": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: القهوة ساخنة.",
+    "given": "",
+    "answers": [
+     "The coffee is hot.",
+     "Coffee is hot."
+    ],
+    "why": "لا جملة بلا فعل."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "Your parents are in Cairo.",
+    "answers": [
+     "Are your parents in Cairo?"
+    ],
+    "why": "ينتقل are إلى أول السؤال."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Where the bathroom?",
+    "answers": [
+     "Where is the bathroom?"
+    ],
+    "why": "كلمة السؤال تحتاج إلى فعل بعدها."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين، أو بكلمة مختصرة، لتنفي",
+    "given": "The door ____ locked. You can come in.",
+    "answers": [
+     "isn't",
+     "is not"
+    ],
+    "why": "المعنى يحتاج إلى النفي: ادخل، فالباب ليس مقفلًا."
+   }
+  ]
+ },
+ "log": []
+}

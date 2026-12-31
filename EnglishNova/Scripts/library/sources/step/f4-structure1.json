@@ -7,7 +7,7 @@
      "have lost",
      "am losing",
      "lose",
-     "had lose"
+     "will lose"
     ],
     "answer": "have lost",
     "why": "حدث ماضٍ أثره حاضر الآن، فنستعمل المضارع التام."
@@ -84,10 +84,10 @@
      "such",
      "so",
      "such a",
-     "very"
+     "many"
     ],
     "answer": "such",
-    "why": "كلمة furniture غير معدودة فتأتي such دون a."
+    "why": "تأتي such قبل صفة واسم غير معدود مثل furniture، ولا تلزمه أداة نكرة، أما many فللمعدود الجمع."
    },
    {
     "q": "Please turn ____ the music; the baby is asleep.",
@@ -156,7 +156,7 @@
     "why": "بين ثلاث نستعمل صيغة التفضيل المطلق."
    },
    {
-    "q": "You ____ hurry; we have plenty of time.",
+    "q": "There is no rush. You ____ hurry, but you can if you like.",
     "choices": [
      "don't have to",
      "must not",

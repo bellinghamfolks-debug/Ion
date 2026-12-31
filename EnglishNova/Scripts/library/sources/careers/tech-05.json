@@ -60,8 +60,8 @@
    {
     "speaker": "Hana",
     "voice": "young-female",
-    "text": "You lose the telephone, not the pictures. You buy a new one, type the password, and they come back.",
-    "ar": "تخسر الهاتف لا الصور. تشتري جهازًا جديدًا وتكتب كلمة المرور فتعود."
+    "text": "You lose the telephone, not the pictures. You buy a new one, type the password, and the pictures that were saved there come back.",
+    "ar": "تخسر الهاتف لا الصور. تشتري جهازًا جديدًا وتكتب كلمة المرور، فتعود الصور التي حُفظت هناك."
    },
    {
     "speaker": "Grandpa",

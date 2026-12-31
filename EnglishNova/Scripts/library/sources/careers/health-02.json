@@ -42,14 +42,14 @@
    {
     "speaker": "Dr. Shaw",
     "voice": "uk-female",
-    "text": "Do you have a temperature?",
-    "ar": "هل عندك حرارة؟"
+    "text": "Do you have a fever?",
+    "ar": "هل لديك حُمّى؟"
    },
    {
     "speaker": "Hassan",
     "voice": "young-male",
-    "text": "No. I checked it twice.",
-    "ar": "لا. قستها مرتين."
+    "text": "No. I took my temperature twice.",
+    "ar": "لا. قست حرارتي مرتين."
    },
    {
     "speaker": "Dr. Shaw",
@@ -189,8 +189,8 @@
     "ar": "هل يشتد في وقت معين من اليوم؟"
    },
    {
-    "en": "Do you have a temperature?",
-    "ar": "هل عندك حرارة؟"
+    "en": "Do you have a fever?",
+    "ar": "هل لديك حُمّى؟"
    },
    {
     "en": "Do you have any other symptoms?",

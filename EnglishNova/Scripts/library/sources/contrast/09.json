@@ -12,9 +12,9 @@
     "whyAr": "الحدث يقع في هذه اللحظة لوجود عبارة 'right now'، لذا يلزم استخدام المضارع المستمر بدلاً من البسيط."
    },
    {
-    "wrong": "My brother is playing tennis every Friday.",
-    "right": "My brother plays tennis every Friday.",
-    "whyAr": "تكرار الحدث كل يوم جمعة يجعله عادة، والعادات نستخدم معها المضارع البسيط لا المستمر."
+    "wrong": "Water is boiling at one hundred degrees Celsius.",
+    "right": "Water boils at one hundred degrees Celsius.",
+    "whyAr": "هذه حقيقة ثابتة لا حدث يجري الآن، فنستخدم المضارع البسيط."
    },
    {
     "wrong": "I am understanding your explanation very well.",

@@ -1,0 +1,233 @@
+@w-c1-01|C1|An argument that concedes|حجة تعترف قبل أن ترد|تبني حجة دقيقة تعترف بأقوى ما عند الخصم
+T: «ينبغي أن تكون المواصلات العامة مجانية». اكتب مقالًا يعترف بأقوى حجة مضادة ثم يبين لماذا تبقى فكرتك أرجح، أو العكس.
+O: افتح بالحجة التي تخالفك في أقوى صورها
+O: بيّن أين تصح وأين تتوقف
+O: قدّم حجتك على هذا الأساس
+O: اختم بما يلزم من يتبنى رأيك
+*The strongest objection|أقوى اعتراض
+*To the extent that|بقدر ما
+*It does not follow that|لا يلزم من ذلك أن
+*rather than|بدلًا من
+G: The strongest objection to free buses is not that they are expensive but that they may help the wrong people. In several cities that abolished fares, many of the new passengers turned out to be former pedestrians and cyclists, while drivers stayed in their cars. If the aim is cleaner air, that is a poor return.
+G: To the extent that free travel is sold as a climate policy, then, its critics are right. It does not follow that fares should stay. A fare is also a small, daily tax on looking for work, visiting a parent in the hospital, or attending an evening class, and it falls most heavily on those for whom the sum is not small. Nobody asks whether a pavement has persuaded drivers to walk; we provide it because a city in which people cannot move is not one.
+G: The honest case for free buses is therefore about access rather than air. Those who accept it must accept its price as well: fares cannot be replaced by good intentions, and a free bus that comes once an hour is worth less than a cheap one that comes every six minutes. Frequency first, then, and the ticket machines after.
+B: Public transport should be free because it is good for the environment and helps the poor. Some people say it is expensive, but this is not true because the government has a lot of money. Free transport has many benefits, so all countries should apply it immediately.
+D: الضعيف يختار أضعف اعتراض ثم يرده بادعاء. الجيد يختار أقوى اعتراض ويسلّم بجزء منه.
+D: بعد التسليم تغير أساس الحجة: من البيئة إلى الوصول. هكذا تنمو الحجة ولا تتكرر.
+D: القياس على الرصيف يجعل فكرة مجردة مألوفة.
+D: الخاتمة تضع شرطًا على صاحب الرأي نفسه، وهذا ما يكسبه الثقة.
+>re|سلّم بجزء وقيّده بـ To the extent that|Critics are right if the plan is about saving money.|To the extent that the plan is about saving money, critics are right. / To the extent that the plan is about saving money, its critics are right.|تسليم محدود.
+>re|ارفض النتيجة بـ It does not follow that|The method is old. So it is useless.|The method is old. It does not follow that it is useless.|المقدمة صحيحة والنتيجة لا تلزم.
+>re|أبرز البديل بـ not … but|The real problem is trust, not money.|The problem is not money but trust. / The real problem is not money but trust. / The real problem is not money, but trust.|نفي ثم إثبات.
+>fix|صحح الجملة|The strongest objection for this plan is its cost.|The strongest objection to this plan is its cost.|يأتي to بعد objection.
+>fill|أكمل بكلمة واحدة|The case is about fairness ____ than speed.|rather|تفضيل أمر على آخر: rather than.
+K: words 160-320|من 160 إلى 320 كلمة
+K: has objection / critics / opponents / it is true that|أقوى ما عند الطرف الآخر
+K: has it does not follow / nevertheless / even so / yet / but|بينت حدود الاعتراض
+K: none this is not true / all countries / immediately / many benefits|لا قطع بلا دليل
+K: self|يعترف خصمي بأنني عرضت حجته بأمانة
+@w-c1-02|C1|Two sources, one conversation|مصدران في حوار|تجعل المصادر تتحاور بدل أن تلخص كلًا على حدة
+T: مصدر يقول إن العمل من البيت يزيد الإنتاج، وآخر يقول إنه يضعف تدريب الموظفين الجدد. اكتب فقرتين أو ثلاثًا تجمعهما في نتيجة.
+O: ما الذي يقيسه كل مصدر؟
+O: أين يتفقان وأين يفترقان
+O: ما الذي يفسر الفرق
+O: نتيجتك أنت
+*appear to contradict|يبدو أنهما يتعارضان
+*On closer inspection|عند التدقيق
+*whereas|بينما
+*Taken together|إذا أُخذا معًا
+G: At first sight the two studies appear to contradict each other. Marsh reports that employees at a travel company completed thirteen percent more calls after moving home, whereas Oduya finds that new engineers who rarely shared a room with their seniors received far less feedback on their work.
+G: On closer inspection, they are measuring different things at different moments. Marsh counts what experienced people produce this month; Oduya asks who will be experienced in three years. A company could easily see both effects at once: a rise in output today, paid for by a shortage of judgment later, which no monthly figure would reveal.
+G: Taken together, the findings suggest that the useful question is not where people work but who needs whom. Two veterans with a clear task lose little by being apart. A beginner loses the overheard phone call, the raised eyebrow, the question too small for an email. If that is so, a single rule for the whole office, in either direction, is likely to fail half of it.
+B: Marsh says that working from home increases productivity by thirteen percent. Oduya says that working from home is bad for new employees. So some people agree and some people disagree. In my opinion working from home has good sides and bad sides.
+D: الضعيف وضع المصدرين جنبًا إلى جنب ولم يجعل أحدهما يفسر الآخر.
+D: السؤال الذي حل التناقض: ماذا يقيس كل منهما ومتى؟
+D: suggest وis likely to تحفظان الفرق بين ما قالته الدراسات وما استنتجه الكاتب.
+D: ثلاث صور صغيرة، the overheard phone call، تشرح معنى feedback أفضل من تعريفه.
+>re|قابل بينهما بـ whereas|Lee praises the plan. Novak calls it reckless.|Lee praises the plan, whereas Novak calls it reckless. / Whereas Lee praises the plan, Novak calls it reckless.|مقابلة في جملة.
+>re|ابدأها بـ Taken together|The two reports suggest that prices will rise.|Taken together, the two reports suggest that prices will rise. / Taken together, the reports suggest that prices will rise.|تركيب المصادر.
+>fix|صحح الجملة|On the closer inspection, the figures don't match.|On closer inspection, the figures don't match.|on closer inspection بلا the.
+>re|أظهر أن الاستنتاج استنتاجك: خففه بـ is likely to|One rule will fail.|One rule is likely to fail.|استنتاج لا نقل.
+>fill|أكمل بكلمة واحدة|The two accounts appear to ____ each other: one says he left, the other says he stayed.|contradict|تعارض ظاهر.
+K: words 140-300|من 140 إلى 300 كلمة
+K: has whereas / while / by contrast / on the other hand|قابلت بين المصدرين
+K: has taken together / both / together / combined|جمعتهما في نتيجة
+K: has suggest / suggests / likely / may / appear / appears|لغة حذرة
+K: none good sides / some people agree|لا جمع بلا تفسير
+@w-c1-03|C1|The executive summary|الملخص التنفيذي|تكتب صفحة تغني صاحب القرار عن التقرير
+T: لديك تقرير من ثلاثين صفحة عن نقل مخزن الشركة. اكتب ملخصه لمديرة ستقرأ هذه الصفحة وحدها.
+O: القرار المطلوب أولًا
+O: السبب في ثلاثة أرقام على الأكثر
+O: المخاطرة وكيف تُحتوى
+O: ما يحدث إذا لم يُتخذ القرار
+*We recommend|نوصي بـ
+*The decision is needed by|يلزم القرار قبل
+*The main risk|الخطر الأساسي
+*If we do nothing|إذا لم نفعل شيئًا
+G: We recommend moving the warehouse from Dock Road to the Eastgate site in February. The decision is needed by 15 October, when the owner's offer expires.
+G: Eastgate would cost 240,000 a year, which is 30,000 more than we pay now. In return, average delivery time to our ten largest customers would fall from two days to one, and we would stop renting the second store, which costs 55,000. The move would therefore pay for itself within the first year.
+G: The main risk is February itself. Orders are low that month, but a strike or heavy snow could leave us working from two half-empty buildings. We propose keeping Dock Road until the end of March; the extra rent, 17,500, is included in the figures above.
+G: If we do nothing, the Dock Road lease renews automatically for five years.
+G: Full costs are in section 4, and the four sites we rejected are described in section 6.
+B: This report talks about the warehouse. First, it gives an introduction about the history of the company. Then it discusses the locations. After that it presents the costs. Finally there is a conclusion. The topic is very important and there are many factors that must be considered.
+D: الضعيف يصف التقرير، والجيد يغني عنه.
+D: القرار وموعده في السطرين الأولين، فلو توقفت المديرة هناك لعرفت ما يلزم.
+D: كل رقم في الجيد يقارَن بغيره، فله معنى.
+D: ثمن عدم القرار مكتوب صراحة: خمس سنوات.
+>re|حوّل وصف التقرير إلى نتيجته: تكلفة الموقع الجديد أقل بالعُشر|This section discusses the cost of the new site.|The new site costs ten percent less. / The new site would cost ten percent less. / The new site is ten percent cheaper. / The new site would be ten percent cheaper. / The new site costs 10 percent less.|النتيجة لا الموضوع.
+>re|ابدأها بـ If we do nothing|Our license will end in June.|If we do nothing, our license will end in June. / If we do nothing, our license will expire in June.|ثمن الانتظار.
+>fix|صحح الجملة|The decision is needed until Friday.|The decision is needed by Friday.|by لآخر موعد.
+>re|أعطِ الرقم معنى بالمقارنة: كنا ندفع 40,000|The rent is 50,000.|The rent is 50,000, which is 10,000 more than we pay now. / The rent is 50,000, 10,000 more than we pay now. / The rent is 50,000, which is 10,000 more than before. / The rent is 50,000, up from 40,000. / The rent is 50,000, compared with 40,000 now.|رقم بلا مقارنة لا يقول شيئًا.
+>fill|أكمل بكلمة واحدة|The move would pay ____ itself in a year.|for|يغطي تكلفته: pay for itself.
+K: words 120-260|من 120 إلى 260 كلمة
+K: has recommend / propose|التوصية في البداية
+K: has risk / risks|ذكرت الخطر
+K: has if we do nothing / otherwise / without|ثمن عدم القرار
+K: none this report / introduction / many factors / very important|لا وصف للتقرير
+@w-c1-04|C1|A critical review|مراجعة نقدية|تقيّم دراسة أو حجة في منهجها لا في رأيها
+T: قرأت دراسة تقول إن من يشربون القهوة أكثر إنتاجًا، وعدد المشاركين أربعون موظفًا في شركة واحدة. اكتب نقدًا منصفًا.
+O: ماذا تدّعي وكيف توصلت إليه
+O: ما الذي أحسنته
+O: أين القفزة بين الدليل والنتيجة
+O: ما الذي يقنعك
+*The authors claim that|يدّعي المؤلفون أن
+*To their credit|يُحسب لهم
+*A more serious problem|مشكلة أخطر
+*a causal link|علاقة سببية
+G: The authors claim that coffee makes office workers more productive, on the grounds that those who drank three cups a day finished more tasks than those who drank none. The claim is modest, the writing is clear, and the headline that newspapers gave it is not the authors' fault.
+G: To their credit, they counted tasks rather than asking people how productive they felt. The sample, however, consists of forty employees of a single company, and we are not told what they do. A programmer who closes ten small tickets has not necessarily achieved more than one who solves a single hard problem.
+G: A more serious problem is the direction of the arrow. People with a heavy workload may drink coffee because they have a great deal to finish. The study shows that two things occur together; it does not establish a causal link, and the word "makes" in the conclusion quietly assumes one.
+G: I would be more persuaded by a simple exchange: give half of the drinkers decaffeinated coffee for a month without telling them, and count again.
+B: This study is not good because the sample is small. I drink coffee and I am not productive, so the result is wrong. The authors should do more research. In general the study is weak and I don't agree with it.
+D: «I drink coffee and I am not productive» حالة واحدة لا تنقض دراسة ولا تثبتها.
+D: الجيد يفرق بين مشكلتين: صغر العينة، وأخطر منها السببية.
+D: كلمة واحدة في الخاتمة «makes» كشفت القفزة. النقد الجيد قراءة قريبة.
+D: الجيد لا يكتفي بطلب more research، بل يصف التجربة التي تحسم.
+>re|انقل الادعاء دون أن تتبناه: The authors claim|Naps cure stress.|The authors claim that naps cure stress. / The authors claim naps cure stress.|مسافة بينك وبين الادعاء.
+>re|حوّلها من سببية إلى تزامن بـ are associated with|Long commutes cause divorce.|Long commutes are associated with divorce.|الدليل يثبت التزامن فقط.
+>fix|صحح الجملة|The sample is consists of students.|The sample consists of students.|consist فعل بلا is.
+>fill|أكمل بكلمة واحدة|To their ____, the authors published all of their data.|credit|إنصاف قبل النقد.
+>re|حدد البحث المطلوب: مقارنة مع مدن أصغر|More research is needed.|The results should be compared with those from smaller cities. / The study should be repeated in smaller cities. / The results should be compared with smaller cities. / Future research should include smaller cities. / A comparison with smaller cities is needed.|طلب محدد.
+K: words 150-300|من 150 إلى 300 كلمة
+K: has claim / claims / argue / argues / conclude / conclusion|عرضت الادعاء
+K: has to their credit / strength / rightly / carefully|أنصفت
+K: has sample / causal / evidence / measure / method|ناقشت المنهج
+K: none i drink / not good / is wrong / don't agree|لا حكم من تجربة شخصية
+@w-c1-05|C1|A reflective essay|مقال تأملي|تستخرج معنى من تجربة دون وعظ
+T: اكتب عن خطأ علّمك شيئًا لم تتوقعه. الدرس يجب ألا يكون واضحًا من البداية.
+O: التجربة بتفاصيل حسية
+O: ما ظننته حينها
+O: كيف تغير فهمك بعد زمن
+O: اترك للقارئ مساحة
+*At the time|في ذلك الوقت
+*Looking back|حين أنظر إلى الوراء
+*What I had taken for|ما حسبته
+*It has occurred to me|خطر لي
+G: For six years I corrected my father's English. He would say "I am agree," and I would say "I agree," and he would nod and thank me, and the next day he would be agree again. At the time I thought he was stubborn, and I thought I was being patient.
+G: He ran a small repair shop, and one afternoon I waited there for a lift home. A woman was shouting about a radio. My father listened until she had finished, and then he said, "You are right, and I am agree, and tomorrow it will sing." She laughed. She stayed for tea. She came back for eleven years.
+G: Looking back, I don't think he had failed to learn the verb. What I had taken for deafness was closer to a decision: the sentence worked, and he had other things to repair. It has occurred to me since that in six years I had never once told him what his English could do.
+G: I teach now. I still correct "I am agree." But I have learned to wait until the radio is singing.
+B: Last year I made a mistake in my work. I was very sad. But I learned that we should learn from our mistakes, because mistakes are the way to success. Everybody makes mistakes and we should never give up. This experience made me a stronger person.
+D: في الضعيف لا نعرف ما الخطأ أصلًا. والدرس حكمة على جدار.
+D: الجيد يعرض شخصًا كنا سنوافقه، ثم يغير رأينا فيه مع رأيه في نفسه.
+D: جملة الأب الخاطئة عادت في الخاتمة بمعنى جديد.
+D: لا توجد كلمة lesson في الجيد، ومع ذلك يعرف كل قارئ ما الدرس.
+>re|استبدل الحكمة العامة بلحظة: لم أرفع الهاتف ثلاثة أيام|I learned that friendship is important.|I didn't pick up the phone for three days. / I did not pick up the phone for three days. / For three days I didn't pick up the phone. / For three days, I didn't pick up the phone. / I didn't answer the phone for three days.|لحظة بدل حكمة.
+>re|ابدأها بـ What I had taken for|I thought it was anger. It was fear.|What I had taken for anger was fear.|فهم يتغير.
+>fix|صحح الجملة وأبقِ بدايتها|Looking back, it was obvious the mistake.|Looking back, I see that the mistake was obvious. / Looking back, I can see that the mistake was obvious. / Looking back, I think the mistake was obvious. / Looking back, I realize the mistake was obvious. / Looking back, I realize that the mistake was obvious.|فاعل looking هو أنا.
+>fill|أكمل بصيغة occur|It ____ to me that nobody had asked her.|occurred / has occurred|خطر لي.
+>re|احذف الوعظ من آخرها|I gave the coat back, because we must always be honest.|I gave the coat back.|الفعل يكفي.
+K: words 150-320|من 150 إلى 320 كلمة
+K: has at the time / then / that day / one afternoon / one day / one night|ما ظننته حينها
+K: has looking back / since / now|فهمك اليوم
+K: none lesson / never give up / success / stronger person / learn from our mistakes|لا حكم محفوظة
+K: self|خاتمتي لا تشرح نفسها
+@w-c1-06|C1|A speech to be heard|كلمة تُسمع لا تُقرأ|تكتب للأذن: جمل قصيرة وتكرار مقصود
+T: زميلة تتقاعد بعد ثلاثين سنة. اكتب كلمة من دقيقتين تلقيها أمام الجميع.
+O: قصة واحدة عنها
+O: عبارة تتكرر ثلاث مرات
+O: خاتمة ينهض عليها الناس
+O: اقرأها بصوت عالٍ وقِس الوقت
+*Some of you will remember|سيتذكر بعضكم
+*more or less|تقريبًا
+*And yet|ومع ذلك
+*Please join me|شاركوني
+G: Good evening. Some of you will remember the flood of 2009. The phones were dead, the lights were off, and forty people were standing on the stairs waiting for somebody to say something.
+G: Ingrid said, "Has everybody eaten?"
+G: Not "Who is in charge?" Not "Where are the files?" Has everybody eaten. By midnight there was soup, there was a list of names, and there was a plan, in that order.
+G: I have worked with clever people. I have worked with brave people. In thirty years I have worked with only one person who counts the bowls first. And yet if you ask her what she did here, she will tell you that she kept the diary.
+G: So, Ingrid, on Monday the diary will be somebody else's problem. We will manage. We will be on time, more or less. But I promise you this: when the lights go out, and they will, one of us is going to stand on those stairs and ask the right question.
+G: Please join me in thanking her.
+B: Ladies and gentlemen, it is my great honor and privilege to stand here before you today on this special occasion in order to say a few words about our dear colleague Ingrid, who has been working in our company for a period of thirty years, during which she demonstrated dedication, commitment, professionalism, and loyalty.
+D: الضعيف جملة واحدة من خمسين كلمة. الأذن لا تستطيع أن ترجع إلى أولها.
+D: أربعة أسماء مجردة في آخره لا تُرى. وعاء الحساء يُرى.
+D: سؤال «Has everybody eaten?» يفتتح القصة ويعود في الخاتمة: the right question.
+D: التكرار مقصود: I have worked with… ثلاث مرات، والثالثة تكسر النمط.
+>re|قطّعها إلى جملتين قصيرتين للأذن|When the train stopped in the middle of the desert, nobody spoke for a long time.|The train stopped in the middle of the desert. Nobody spoke for a long time.|جمل تُحفظ عند السماع.
+>re|استبدل الصفة بمشهد: بقي حتى الفجر يصلح الباب|He was very dedicated.|He stayed until dawn fixing the door. / He stayed until dawn to fix the door. / He stayed until dawn repairing the door. / He stayed until dawn to repair the door.|مشهد بدل صفة.
+>re|ابنِ ثلاثية تكسر الثالثة نمطها: أضف جملة ثالثة عن الاستماع وابدأ بـ Few people|Many people talk. Some people shout.|Many people talk. Some people shout. Few people listen.|إيقاع ثلاثي.
+>fix|صحح الجملة|Please join me to thank him.|Please join me in thanking him.|join me in ثم ing.
+>fill|أكمل بكلمة واحدة|She had no title. And ____, everyone asked her first.|yet|وقفة ثم مفارقة.
+K: words 130-280|من 130 إلى 280 كلمة
+K: sentences 10|عشر جمل قصيرة على الأقل
+K: none great honor / dedication / commitment / professionalism / ladies and gentlemen|لا قوالب خطابية
+K: has thank / thanking / raise / join me|خاتمة تدعو الناس إلى شيء
+K: self|قرأتها بصوت عالٍ وضبطت وقتها
+@w-c1-07|C1|A policy memo|مذكرة سياسات|تعرض خيارات بإنصاف ثم توصي بأحدها
+T: بلدية صغيرة لديها ميزانية لمشروع واحد: إنارة الحديقة، أو رصيف آمن للمدرسة، أو مكتبة متنقلة. اكتب مذكرة للمجلس.
+O: المشكلة التي يُراد حلها
+O: معيار الاختيار قبل الخيارات
+O: كل خيار: ما له وما عليه
+O: التوصية وما الذي يغيرها
+*The question before|السؤال المطروح على
+*We judged each option by|حكمنا على كل خيار بـ
+*On balance|بعد الموازنة
+*This advice would change if|تتغير هذه النصيحة إذا
+G: The question before the council is how to spend 90,000 on one project this year. We judged each option by three tests: how many people it would serve, how soon, and what happens if it is postponed.
+G: Lighting the park would please the largest number of residents and could be finished by June. It could also wait: the park is used in daylight, and no accidents have been recorded there.
+G: A mobile library would reach the four villages that have none. Its benefit is real but slow, and the running costs, which the grant does not cover, would begin in the second year.
+G: A pavement along School Road would serve only 300 children and their parents. It is, however, the one project whose delay carries a danger. Two children were hit there last winter, and the new housing will bring more traffic by autumn.
+G: On balance we recommend the pavement. It scores lowest on numbers and highest on urgency, and we believe urgency should decide. This advice would change if the developer of the new housing agreed to build the pavement, a possibility the council should raise with them before it votes.
+B: There are three projects. The park lighting is nice. The library is good for culture. The pavement is important for children. All projects are important for the city. We think the council should choose the best project for the people.
+D: الضعيف أعاد السؤال إلى المجلس: «choose the best project».
+D: المعايير الثلاثة ذُكرت قبل الخيارات، فلا تبدو التوصية ميلًا شخصيًا.
+D: الجيد يعترف بأن الخيار الموصى به يخدم أقل عدد.
+D: الجملة الأخيرة تقول ما الذي يغير النصيحة، وهذا يفيد المجلس أكثر من الثقة الزائدة.
+>re|اذكر المعيار أولًا وابدأ بـ We judged each option by|We chose the cheapest one.|We judged each option by cost. / We judged each option by its cost. / We judged each option by price.|المعيار قبل القرار.
+>re|أضف شرط التغيير بـ This advice would change if|If prices fall, we would say something else.|This advice would change if prices fell.|شرط بصيغة الماضي.
+>fix|صحح الجملة|In balance, we prefer the second option.|On balance, we prefer the second option.|التعبير الثابت on balance.
+>re|اعترف بعيب خيارك ثم دافع عنه بـ however|It serves only fifty people. It is urgent.|It serves only fifty people. It is, however, urgent. / It serves only fifty people. However, it is urgent.|إنصاف ثم ترجيح.
+>fill|أكمل بكلمة واحدة|The grant does not ____ the running costs.|cover / include|ما لا تشمله الميزانية.
+K: words 170-330|من 170 إلى 330 كلمة
+K: has judged / criteria / criterion / tests / measured|معيار معلن
+K: has on balance / we recommend / our recommendation|توصية واضحة
+K: has would change if / unless / provided|ما الذي يغير النصيحة
+K: none is nice / all projects are / best project|لا هروب من الاختيار
+@w-c1-08|C1|Editing for voice|تحرير الأسلوب|تجعل النص صوتك لا صوت القوالب
+T: اكتب نصًا من مئة وخمسين كلمة عن شيء تعرفه أكثر من غيرك. ثم حرره: احذف كل عبارة سمعتها من قبل.
+O: مسودة سريعة
+O: ضع علامة على كل عبارة جاهزة
+O: استبدلها بشيء رأيته أو سمعته أنت
+O: نوّع طول الجمل
+*Nobody tells you|لا يخبرك أحد
+*as if|كأن
+*the kind of|من ذلك النوع الذي
+*more or less|تقريبًا
+G: Nobody tells you that an olive tree is noisy. On a dry afternoon in October it clicks, as if someone inside were typing. My uncle, who has eleven hundred of them, says it is only the leaves letting go of the heat. He says "only" about most things.
+G: You do not pick olives; you comb them. The wooden rake moves down the branch, and they fall on the net with the sound of slow rain. By noon your neck hurts. By three you have stopped noticing your neck. Someone always brings the kind of tea that can hold a spoon upright.
+G: At the press, strangers ask what you got, and there is only one polite answer, whatever the year was like: "Less than last time, thank God, and better." I have heard it in good years and in terrible ones. It took me a long time to realize that it is not information. It is more or less a handshake.
+B: Olive trees are a symbol of peace and they play an important role in our culture. Since the dawn of time, people have picked olives. It is a labor of love and family members come together to make unforgettable memories. At the end of the day, hard work pays off.
+D: ست عبارات جاهزة في الضعيف: play an important role، since the dawn of time، a labor of love وغيرها. لا يبقى شيء إن حُذفت.
+D: الجيد يبدأ بصوت لا يعرفه إلا من جلس تحت الشجرة.
+D: جملة من خمس كلمات بعد جملة طويلة: By noon your neck hurts.
+D: «He says only about most things» تعرّفنا بالعم أكثر من صفحة صفات.
+>re|استبدل العبارة الجاهزة بفعل بسيط|Music plays an important role in my life.|I listen to music every day. / I play music every day. / I listen to music all day. / I listen to music every morning.|قل ما تفعله أنت.
+>re|احذف العبارة الجاهزة|At the end of the day, the shop has to make money.|The shop has to make money.|العبارة لا تضيف شيئًا.
+>re|شبّه بـ as if، والفعل بعدها were|The house was silent. It seemed to be listening.|The house was silent, as if it were listening. / The house was silent, as if it was listening.|تشبيه خاص.
+>re|قصّر الجملة الأخيرة لتقع بثقل: كلمتان|He knocked for ten minutes, and after all of that knocking there was nobody who answered him.|He knocked for ten minutes. Nobody answered.|تنويع طول الجمل.
+>fill|أكمل بكلمة واحدة|She is the ____ of person who reads the instructions twice.|kind / sort / type|وصف بعادة صغيرة.
+K: words 130-280|من 130 إلى 280 كلمة
+K: none dawn of time / important role / at the end of the day / hard work pays off / unforgettable|لا عبارات جاهزة
+K: sentences 8|ثماني جمل على الأقل بأطوال مختلفة
+K: self|في النص تفصيل لا يعرفه إلا من عاشه
+K: self|قرأته بصوت عالٍ فسمعت صوتي

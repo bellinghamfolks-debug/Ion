@@ -84,17 +84,17 @@
   ],
   "quiz": [
    {
-    "q": "What is Eric going to cook?",
+    "q": "One boy is going to make a cake. What is the other one going to cook?",
     "choices": [
      "fish",
-     "cake",
+     "chicken",
      "rice"
     ],
     "answer": "fish",
     "why": "قال I'm going to cook the fish."
    },
    {
-    "q": "What does Max say about the fish?",
+    "q": "What does one of the boys say about the fish?",
     "choices": [
      "It is thirsty.",
      "It is for the cat.",

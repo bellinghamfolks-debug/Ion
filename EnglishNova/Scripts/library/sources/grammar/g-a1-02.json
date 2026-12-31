@@ -1,0 +1,234 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "A, an, or nothing",
+  "titleAr": "متى نضع a أو an؟",
+  "explain": [
+   "الاسم المفرد الذي يُعد لا يقف وحده في الإنجليزية. ضع قبله a أو an إذا كان واحدًا غير محدد: a chair.",
+   "اختر an إذا بدأت الكلمة بصوت متحرك، لا بحرف متحرك. لذلك نقول an hour لأن h لا تُنطق، ونقول a university لأنها تبدأ بصوت الياء."
+  ],
+  "forms": [
+   {
+    "form": "a + صوت ساكن",
+    "when": "a door, a university"
+   },
+   {
+    "form": "an + صوت متحرك",
+    "when": "an egg, an hour"
+   },
+   {
+    "form": "بلا أداة",
+    "when": "مع الجمع غير المحدد وما لا يُعد: eggs, water"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I need a pen.",
+    "ar": "أحتاج إلى قلم."
+   },
+   {
+    "en": "She has an old car.",
+    "ar": "عندها سيارة قديمة."
+   },
+   {
+    "en": "He's an engineer.",
+    "ar": "هو مهندس."
+   },
+   {
+    "en": "We wait for an hour.",
+    "ar": "ننتظر ساعة."
+   },
+   {
+    "en": "I drink tea in the morning.",
+    "ar": "أشرب الشاي صباحًا."
+   },
+   {
+    "en": "They sell shoes.",
+    "ar": "يبيعون الأحذية."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He is teacher.",
+    "right": "He is a teacher.",
+    "whyAr": "المهنة اسم مفرد يُعد، فتحتاج إلى a."
+   },
+   {
+    "wrong": "It takes a hour.",
+    "right": "It takes an hour.",
+    "whyAr": "حرف h في hour صامت، فالكلمة تبدأ بصوت متحرك."
+   },
+   {
+    "wrong": "I want a water, please.",
+    "right": "I want water, please.",
+    "whyAr": "الماء لا يُعد هنا. وعند طلب زجاجة نقول a bottle of water."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "She works in ____ office near the bank.",
+    "choices": [
+     "an",
+     "a",
+     "no word"
+    ],
+    "answer": "an",
+    "why": "كلمة office تبدأ بصوت متحرك."
+   },
+   {
+    "q": "He wants to go to ____ university in Canada.",
+    "choices": [
+     "a",
+     "an",
+     "no word"
+    ],
+    "answer": "a",
+    "why": "تبدأ بصوت الياء رغم حرف u."
+   },
+   {
+    "q": "We eat ____ rice every day.",
+    "choices": [
+     "no word",
+     "a",
+     "an"
+    ],
+    "answer": "no word",
+    "why": "الأرز لا يُعد."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: عندي سؤال.",
+    "given": "",
+    "answers": [
+     "I have a question.",
+     "I've got a question."
+    ],
+    "why": "كلمة question مفرد يُعد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أختي ممرضة.",
+    "given": "",
+    "answers": [
+     "My sister is a nurse."
+    ],
+    "why": "المهنة تأخذ a."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This is a apple.",
+    "answers": [
+     "This is an apple."
+    ],
+    "why": "تبدأ apple بصوت متحرك."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بأداة",
+    "given": "I have ____ idea!",
+    "answers": [
+     "an"
+    ],
+    "why": "تبدأ idea بصوت متحرك."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I eat a bread for breakfast.",
+    "answers": [
+     "I eat bread for breakfast."
+    ],
+    "why": "الخبز لا يُعد في الإنجليزية."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المفرد وابدأ بـ It's",
+    "given": "They're old houses.",
+    "answers": [
+     "It's an old house."
+    ],
+    "why": "نختار an بسبب old، فهي الكلمة التالية مباشرة."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى الجمع وابدأ بـ They're",
+    "given": "It's a new phone.",
+    "answers": [
+     "They're new phones."
+    ],
+    "why": "لا أداة مع الجمع غير المحدد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بأداة",
+    "given": "There is ____ hotel next to the station.",
+    "answers": [
+     "a"
+    ],
+    "why": "حرف h في hotel منطوق."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك طبيب: What do you do? قل إنك طالب",
+    "given": "",
+    "answers": [
+     "I'm a student.",
+     "I am a student."
+    ],
+    "why": "لا ننسَ a قبل المهنة أو الدراسة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أحتاج إلى مظلة.",
+    "given": "",
+    "answers": [
+     "I need an umbrella."
+    ],
+    "why": "تبدأ umbrella بصوت متحرك."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بأداة",
+    "given": "He is ____ honest man.",
+    "answers": [
+     "an"
+    ],
+    "why": "حرف h في honest صامت."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My uncle is pilot.",
+    "answers": [
+     "My uncle is a pilot."
+    ],
+    "why": "المهنة المفردة تحتاج إلى a."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل عندك سيارة؟",
+    "given": "",
+    "answers": [
+     "Do you have a car?",
+     "Have you got a car?"
+    ],
+    "why": "اسم مفرد يُعد وغير محدد."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المفرد وابدأ بـ It's",
+    "given": "They're empty bottles.",
+    "answers": [
+     "It's an empty bottle."
+    ],
+    "why": "تبدأ empty بصوت متحرك."
+   }
+  ]
+ },
+ "log": []
+}

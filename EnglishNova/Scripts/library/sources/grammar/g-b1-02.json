@@ -1,0 +1,256 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "For, since, how long",
+  "titleAr": "منذ: for وsince",
+  "explain": [
+   "شيء بدأ في الماضي وما زال مستمرًا؟ الإنجليزية تستعمل المضارع التام، والعربية تستعمل المضارع: «أعيش هنا منذ خمس سنوات» I've lived here for five years.",
+   "for مع المدة كلها، وsince مع نقطة البداية. ولإبراز الاستمرار مع أفعال النشاط نقول have been + ing."
+  ],
+  "forms": [
+   {
+    "form": "for + مدة",
+    "when": "for two hours, for ages"
+   },
+   {
+    "form": "since + بداية",
+    "when": "since Monday, since I was a child"
+   },
+   {
+    "form": "have been + ing",
+    "when": "I've been waiting"
+   },
+   {
+    "form": "How long have you…?",
+    "when": "منذ متى؟"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I've known him since school.",
+    "ar": "أعرفه منذ المدرسة."
+   },
+   {
+    "en": "She's had that car for ten years.",
+    "ar": "عندها تلك السيارة منذ عشر سنوات."
+   },
+   {
+    "en": "We've been driving since five.",
+    "ar": "نقود منذ الخامسة."
+   },
+   {
+    "en": "How long have you worked here?",
+    "ar": "منذ متى تعمل هنا؟"
+   },
+   {
+    "en": "It hasn't rained for months.",
+    "ar": "لم تمطر منذ شهور."
+   },
+   {
+    "en": "He's been ill since Tuesday.",
+    "ar": "هو مريض منذ الثلاثاء."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I am here since two days.",
+    "right": "I've been here for two days.",
+    "whyAr": "بدأ في الماضي ومستمر، والمدة مع for."
+   },
+   {
+    "wrong": "I know her since 2012.",
+    "right": "I've known her since 2012.",
+    "whyAr": "الفعل know لا يأخذ ing، لكنه يحتاج إلى have."
+   },
+   {
+    "wrong": "She lives here for five years. She still lives here.",
+    "right": "She's lived here for five years.",
+    "whyAr": "ما زالت تعيش، فنستعمل المضارع التام."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "He's worked there ____ he left college.",
+    "choices": [
+     "since",
+     "for",
+     "from"
+    ],
+    "answer": "since",
+    "why": "نقطة بداية."
+   },
+   {
+    "q": "We've been friends ____ a long time.",
+    "choices": [
+     "for",
+     "since",
+     "during"
+    ],
+    "answer": "for",
+    "why": "مدة."
+   },
+   {
+    "q": "How long ____ your phone?",
+    "choices": [
+     "have you had",
+     "do you have",
+     "are you having"
+    ],
+    "answer": "have you had",
+    "why": "بدأ في الماضي ومستمر."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: أعمل هنا منذ ثلاث سنوات.",
+    "given": "",
+    "answers": [
+     "I've worked here for three years.",
+     "I have worked here for three years.",
+     "I've been working here for three years.",
+     "I have been working here for three years."
+    ],
+    "why": "المدة مع for."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: منذ متى تدرس الإنجليزية؟",
+    "given": "",
+    "answers": [
+     "How long have you studied English?",
+     "How long have you been studying English?",
+     "How long have you been learning English?"
+    ],
+    "why": "سؤال عن مدة مستمرة."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ since",
+    "given": "I've been awake for four hours. It's ten now.",
+    "answers": [
+     "I've been awake since six.",
+     "I've been awake since six o'clock.",
+     "I have been awake since six.",
+     "I've been awake since 6."
+    ],
+    "why": "عشرة ناقص أربع ساعات."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمع الجملتين بـ for",
+    "given": "I bought this phone two years ago. I still have it.",
+    "answers": [
+     "I've had this phone for two years.",
+     "I have had this phone for two years."
+    ],
+    "why": "have تصريفه الثالث had."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I am waiting for you since an hour.",
+    "answers": [
+     "I've been waiting for you for an hour.",
+     "I have been waiting for you for an hour."
+    ],
+    "why": "الساعة مدة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: for أو since",
+    "given": "The road has been closed ____ last night.",
+    "answers": [
+     "since"
+    ],
+    "why": "نقطة بداية."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "They are married since 1999.",
+    "answers": [
+     "They've been married since 1999.",
+     "They have been married since 1999."
+    ],
+    "why": "حالة مستمرة."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك طبيب: How long have you had this pain? قل منذ أسبوع",
+    "given": "",
+    "answers": [
+     "For a week.",
+     "I've had it for a week.",
+     "For one week.",
+     "I have had it for a week."
+    ],
+    "why": "مدة مع for."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين",
+    "given": "She ____ sleeping since noon. Let her rest.",
+    "answers": [
+     "has been"
+    ],
+    "why": "مضارع تام مستمر."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أره منذ العيد.",
+    "given": "",
+    "answers": [
+     "I haven't seen him since Eid.",
+     "I have not seen him since Eid."
+    ],
+    "why": "نقطة بداية."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "اجمع الجملتين بـ since",
+    "given": "He started smoking in 2005. He still smokes.",
+    "answers": [
+     "He's smoked since 2005.",
+     "He has smoked since 2005.",
+     "He's been smoking since 2005.",
+     "He has been smoking since 2005."
+    ],
+    "why": "بداية محددة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We know each other for a long time.",
+    "answers": [
+     "We've known each other for a long time.",
+     "We have known each other for a long time."
+    ],
+    "why": "ما زلنا نعرف بعضنا."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: for أو since",
+    "given": "I haven't eaten ____ breakfast.",
+    "answers": [
+     "since"
+    ],
+    "why": "نقطة بداية."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: الأطفال يلعبون منذ ساعتين.",
+    "given": "",
+    "answers": [
+     "The children have been playing for two hours.",
+     "The kids have been playing for two hours.",
+     "The children have played for two hours."
+    ],
+    "why": "نشاط مستمر."
+   }
+  ]
+ },
+ "log": []
+}

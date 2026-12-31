@@ -163,7 +163,7 @@
       "why": "الحافلة لمن تذكرته إلى ميلتون فقط."
      },
      {
-      "q": "What is free of charge?",
+      "q": "What can passengers get for free in the waiting room?",
       "choices": [
        "hot drinks",
        "sandwiches",
@@ -391,8 +391,8 @@
      {
       "speaker": "Speaker",
       "voice": "uk-male",
-      "text": "How do you know it's done? Knock on the bottom. If it sounds hollow, take it out.",
-      "ar": "كيف تعرف أنه نضج؟ اطرق أسفله. إن بدا الصوت أجوف فأخرجه."
+      "text": "After you bake the loaf, tap the bottom. A hollow sound is a sign it's done.",
+      "ar": "بعد خَبز الرغيف، انقر أسفله. الصوت الأجوف علامة على نضجه."
      }
     ],
     "quiz": [

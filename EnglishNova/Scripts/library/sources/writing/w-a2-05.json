@@ -1,0 +1,120 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "How to make something",
+  "titleAr": "طريقة عمل شيء",
+  "goalAr": "تكتب تعليمات بخطوات دقيقة",
+  "plan": [
+   "ماذا يحتاج",
+   "كل خطوة فعل أمر واحد",
+   "علامة يعرف بها أن الخطوة نجحت"
+  ],
+  "phrases": [
+   {
+    "en": "You need",
+    "ar": "تحتاج إلى"
+   },
+   {
+    "en": "First",
+    "ar": "أولًا"
+   },
+   {
+    "en": "Meanwhile",
+    "ar": "في أثناء ذلك"
+   },
+   {
+    "en": "Don't",
+    "ar": "لا"
+   }
+  ],
+  "good": [
+   "You need two eggs, one tomato, and a little oil. First, cut the tomato into small pieces and cook it slowly. Meanwhile, beat the eggs with some salt. When the tomato smells sweet and looks soft, pour the eggs in. Don't stir for one minute. Then fold everything gently and turn off the heat. The eggs should still be a little wet, because they keep cooking on the plate."
+  ],
+  "weak": [
+   "Bring eggs and tomato and oil and salt and cook them. You must cook good. Not too much and not too little. Then eat."
+  ],
+  "differences": [
+   "«Not too much» لا يخبر أحدًا متى يتوقف. «smells sweet and looks soft» علامة واضحة، والرائحة تفيد من لا يرى.",
+   "فعل دقيق لكل خطوة: cut, beat, pour, stir, fold.",
+   "الجيد يشرح السبب في النهاية، فيتعلم القارئ لا ينفذ فقط."
+  ],
+  "produce": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بفعل الأمر من pour",
+    "given": "____ the milk into the bowl slowly.",
+    "answers": [
+     "Pour"
+    ],
+    "why": "تبدأ الخطوة بأصل الفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا تفتح الفرن.",
+    "given": "",
+    "answers": [
+     "Don't open the oven.",
+     "Do not open the oven."
+    ],
+    "why": "نهي."
+   },
+   {
+    "kind": "re",
+    "ask": "أضف علامة النضج واربطها بـ until",
+    "given": "Cook the onions. They should be golden.",
+    "answers": [
+     "Cook the onions until they are golden.",
+     "Cook the onions until they're golden.",
+     "Cook the onions until golden."
+    ],
+    "why": "until تحدد متى تتوقف."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "First you cutting the bread.",
+    "answers": [
+     "First, cut the bread.",
+     "First cut the bread.",
+     "First, you cut the bread.",
+     "First you cut the bread."
+    ],
+    "why": "أصل الفعل في التعليمات."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: اتركه يبرد عشر دقائق.",
+    "given": "",
+    "answers": [
+     "Let it cool for ten minutes.",
+     "Leave it to cool for ten minutes."
+    ],
+    "why": "بعد let الفعل في أصله."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 40-120",
+    "ar": "من 40 إلى 120 كلمة"
+   },
+   {
+    "test": "has first / then / next / after that",
+    "ar": "رتبت الخطوات"
+   },
+   {
+    "test": "has until / when / for one minute / minutes",
+    "ar": "ذكرت متى تنتهي الخطوة"
+   },
+   {
+    "test": "none good",
+    "ar": "لم تكتب cook good أو ما يشبهها"
+   },
+   {
+    "test": "self",
+    "ar": "يستطيع مبتدئ أن ينجح من المرة الأولى"
+   }
+  ],
+  "task": "اشرح لشخص كيف يحضّر شيئًا تتقنه: قهوة أو طبقًا أو ربطة شعر. لا يزيد الشرح على ثماني خطوات."
+ },
+ "log": []
+}

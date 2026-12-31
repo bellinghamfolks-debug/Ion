@@ -1,0 +1,129 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "A fair summary",
+  "titleAr": "تلخيص أمين",
+  "goalAr": "تلخص نصًا بكلماتك دون رأيك",
+  "plan": [
+   "المصدر والفكرة الرئيسية في الجملة الأولى",
+   "نقطتان تدعمانها",
+   "الخاتمة أو النتيجة",
+   "راجع: هل تسلل رأيي؟"
+  ],
+  "phrases": [
+   {
+    "en": "The article explains",
+    "ar": "تشرح المقالة"
+   },
+   {
+    "en": "According to the writer",
+    "ar": "وفقًا للكاتب"
+   },
+   {
+    "en": "The writer gives the example of",
+    "ar": "يضرب الكاتب مثالًا بـ"
+   },
+   {
+    "en": "concludes that",
+    "ar": "يخلص إلى أن"
+   }
+  ],
+  "good": [
+   "The article explains why many cities are planting trees along their busiest streets. According to the writer, a row of trees can lower the temperature of a pavement by several degrees, and drivers also tend to slow down when a street looks narrower. The writer gives the example of a neighborhood where residents chose the trees themselves and watered them in the first summer. Most of those trees survived, while half of the ones planted by the city did not. The article concludes that people look after what they have helped to choose."
+  ],
+  "weak": [
+   "The article is about trees. I like trees very much and I think cities need them. Trees are important for our life. The article was interesting and I learned many things from it."
+  ],
+  "differences": [
+   "بعد قراءة الضعيف لا نعرف ماذا قالت المقالة، بل نعرف أن الكاتب يحب الأشجار.",
+   "عبارات مثل According to the writer تنسب الفكرة إلى صاحبها.",
+   "المثال محفوظ في جملتين لأنه يحمل الفكرة، والتفاصيل الأخرى حُذفت."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "انسبها إلى الكاتبة وابدأ بـ According to",
+    "given": "Cities are getting louder. (the writer)",
+    "answers": [
+     "According to the writer, cities are getting louder."
+    ],
+    "why": "تنسب الفكرة ولا تتبناها."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف الرأي وأبقِ المعلومة",
+    "given": "The amazing report says that rents rose by five percent.",
+    "answers": [
+     "The report says that rents rose by five percent.",
+     "The report says rents rose by five percent."
+    ],
+    "why": "amazing رأيك أنت."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The article is talking about that people sleep less.",
+    "answers": [
+     "The article says that people sleep less.",
+     "The article explains that people sleep less.",
+     "The article says people sleep less.",
+     "The article is about people sleeping less."
+    ],
+    "why": "say that أو about مع ing."
+   },
+   {
+    "kind": "re",
+    "ask": "قلها بكلماتك في أقل من ثماني كلمات",
+    "given": "A large number of the people who were interviewed did not have access to a car.",
+    "answers": [
+     "Many of the people interviewed had no car.",
+     "Many people interviewed did not have a car.",
+     "Many of the people interviewed didn't have a car.",
+     "Many interviewees did not have a car.",
+     "Many interviewees had no car."
+    ],
+    "why": "الإيجاز بلا تغيير المعنى."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The study ____ that naps improve memory.",
+    "answers": [
+     "concludes",
+     "suggests",
+     "shows",
+     "finds",
+     "found",
+     "concluded",
+     "suggested",
+     "showed"
+    ],
+    "why": "فعل ينقل النتيجة."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 60-150",
+    "ar": "من 60 إلى 150 كلمة"
+   },
+   {
+    "test": "has the article / the writer / the author / the report / according to",
+    "ar": "نسبت الأفكار إلى مصدرها"
+   },
+   {
+    "test": "none i think / i like / interesting / important",
+    "ar": "لا رأي لك"
+   },
+   {
+    "test": "has concludes / in conclusion / ends / result",
+    "ar": "ذكرت النتيجة"
+   },
+   {
+    "test": "self",
+    "ar": "يفهم الفكرة من لم يقرأ الأصل"
+   }
+  ],
+  "task": "اختر مقالة قرأتها هنا أو خبرًا سمعته، ولخصه في خمس جمل. لا تضف رأيك ولا تنسخ جملًا."
+ },
+ "log": []
+}

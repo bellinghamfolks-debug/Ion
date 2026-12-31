@@ -36,7 +36,7 @@
    {
     "speaker": "Dan",
     "voice": "us-male",
-    "text": "Yes, a small one.",
+    "text": "Yes, a mild one.",
     "ar": "نعم، صداع خفيف."
    },
    {
@@ -116,7 +116,7 @@
     "why": "قالت إنها تريد أن تعطيه الشيء المناسب."
    },
    {
-    "q": "How often does the paper say?",
+    "q": "How often should Dan take the medicine, according to the leaflet?",
     "choices": [
      "two times a day",
      "once a day",

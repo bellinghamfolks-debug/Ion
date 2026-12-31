@@ -509,7 +509,7 @@
      {
       "speaker": "Narrator",
       "voice": "narrator",
-      "text": "It is very quiet. The bread is growing on the table. It can't wait.",
+      "text": "It is very quiet. The dough is rising on the table. It can't wait.",
       "ar": "يسود صمت شديد. العجين ينتفخ على الطاولة ولا يستطيع الانتظار."
      },
      {
@@ -755,8 +755,8 @@
      {
       "speaker": "Adam",
       "voice": "us-male",
-      "text": "I've wanted to meet you for twenty-five years.",
-      "ar": "أريد أن ألقاك منذ خمس وعشرين سنة."
+      "text": "I'm Adam. I've wanted to meet you for twenty-five years.",
+      "ar": "أنا آدم. أتمنى لقاءك منذ خمس وعشرين سنة."
      },
      {
       "speaker": "Mr. Rossi",
@@ -803,8 +803,8 @@
      {
       "speaker": "Narrator",
       "voice": "narrator",
-      "text": "The sun comes up over the roofs. It is Mr. Rossi's first morning in twenty-five years.",
-      "ar": "تشرق الشمس فوق السطوح. إنه أول صباح للسيد روسي منذ خمس وعشرين سنة."
+      "text": "The sun comes up over the roofs. It is Mr. Rossi's first morning outside in twenty-five years.",
+      "ar": "تشرق الشمس فوق السطوح. إنه أول صباح يقضيه السيد روسي في الخارج منذ خمس وعشرين سنة."
      },
      {
       "speaker": "Boy",

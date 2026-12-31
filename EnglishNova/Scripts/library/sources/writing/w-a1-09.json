@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "My favorite meal",
+  "titleAr": "وجبتي المفضلة",
+  "goalAr": "تصف طعامًا بمكوناته وسبب حبك له",
+  "plan": [
+   "اسم الوجبة وشرح قصير لمن لا يعرفها",
+   "ثلاثة مكونات",
+   "سبب واحد بـ because"
+  ],
+  "phrases": [
+   {
+    "en": "It is made with",
+    "ar": "يُحضّر بـ"
+   },
+   {
+    "en": "We eat it",
+    "ar": "نأكلها"
+   },
+   {
+    "en": "because",
+    "ar": "لأن"
+   },
+   {
+    "en": "My favorite",
+    "ar": "المفضل عندي"
+   }
+  ],
+  "good": [
+   "My favorite meal is kabsa. It is rice with chicken, and it is made with onions, tomatoes, and black lemon. We eat it on Fridays from one big plate. I love it because everyone sits together and nobody looks at a phone."
+  ],
+  "weak": [
+   "I like kabsa. It is good food. Kabsa is very very good. I eat kabsa. Everybody like it."
+  ],
+  "differences": [
+   "من لا يعرف الكبسة عرف من الجملة الثانية ما هي.",
+   "السبب في النموذج الجيد عن الناس لا عن الطعم وحده، ولذلك لا يُنسى.",
+   "النموذج الضعيف يعيد كلمة kabsa وgood ولا يضيف معلومة."
+  ],
+  "produce": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I don't eat fish ____ I don't like the smell.",
+    "answers": [
+     "because"
+    ],
+    "why": "سبب."
+   },
+   {
+    "kind": "pt",
+    "ask": "أضف الفواصل",
+    "given": "I need eggs milk and bread.",
+    "answers": [
+     "I need eggs, milk, and bread.",
+     "I need eggs, milk and bread."
+    ],
+    "why": "فاصلة بين عناصر القائمة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Everybody like my mother's soup.",
+    "answers": [
+     "Everybody likes my mother's soup."
+    ],
+    "why": "everybody مفرد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: نأكلها في رمضان.",
+    "given": "",
+    "answers": [
+     "We eat it in Ramadan.",
+     "We eat it during Ramadan."
+    ],
+    "why": "in مع الشهر."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ because",
+    "given": "I drink tea at night. It helps me relax.",
+    "answers": [
+     "I drink tea at night because it helps me relax."
+    ],
+    "why": "سبب."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 25-75",
+    "ar": "من 25 إلى 75 كلمة"
+   },
+   {
+    "test": "has because",
+    "ar": "ذكرت سببًا بـ because"
+   },
+   {
+    "test": "none very very / good",
+    "ar": "لم تكتب good أو very very"
+   },
+   {
+    "test": "sentences 3",
+    "ar": "ثلاث جمل على الأقل"
+   },
+   {
+    "test": "self",
+    "ar": "سيفهم الوجبة شخص لم يذقها"
+   }
+  ],
+  "task": "اكتب عن وجبة تحبها: ما هي، ومم تتكون، ومتى تأكلها، ولماذا تحبها."
+ },
+ "log": []
+}

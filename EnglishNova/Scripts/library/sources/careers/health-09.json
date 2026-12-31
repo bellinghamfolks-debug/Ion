@@ -60,8 +60,8 @@
    {
     "speaker": "Sister Joy",
     "voice": "uk-female",
-    "text": "Someone should have, and I'm sorry. You've been imagining the worst for no reason.",
-    "ar": "كان ينبغي ذلك، وأنا آسفة. لقد كنت تتخيل الأسوأ بلا داعٍ."
+    "text": "Someone should have, and I'm sorry. Four hours is a long time to sit here imagining the worst.",
+    "ar": "كان ينبغي ذلك، وأنا آسفة. أربع ساعات وقت طويل تجلس فيه هنا وتتخيل الأسوأ."
    },
    {
     "speaker": "Daniel",
@@ -112,13 +112,13 @@
     "why": "رفضت أن تعده بما لا تعرفه واكتفت بما هو مؤكد."
    },
    {
-    "q": "Why did the operation take longer than expected?",
+    "q": "Why has the family been waiting longer than expected?",
     "choices": [
-     "It began later than planned.",
+     "The operation started late.",
      "It was more difficult than expected.",
      "The doctor was changed."
     ],
-    "answer": "It began later than planned.",
+    "answer": "The operation started late.",
     "why": "سبقتها حالة طارئة فتأخرت البداية."
    },
    {

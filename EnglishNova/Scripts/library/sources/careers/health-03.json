@@ -19,13 +19,13 @@
     "speaker": "Physio",
     "voice": "young-female",
     "text": "What kind of pain is it, sharp or dull?",
-    "ar": "ما نوع الألم، حاد أم خفيف مستمر؟"
+    "ar": "ما نوع الألم، حاد أم ثقيل؟"
    },
    {
     "speaker": "Mr. Diaz",
     "voice": "us-male",
     "text": "Dull most of the day. Sharp when I stand up.",
-    "ar": "خفيف مستمر معظم اليوم، وحاد عندما أقف."
+    "ar": "ثقيل معظم اليوم، وحاد عندما أقف."
    },
    {
     "speaker": "Physio",
@@ -103,7 +103,7 @@
      "all day long"
     ],
     "answer": "when he stands up",
-    "why": "قال إنه خفيف معظم اليوم وحاد عند الوقوف."
+    "why": "قال إنه ثقيل معظم اليوم وحاد عند الوقوف."
    },
    {
     "q": "How was the pain last night?",
@@ -126,13 +126,13 @@
     "why": "كان يرقص ليعلم حفيده فشعر بالحرج."
    },
    {
-    "q": "What does the physio ask him to do now?",
+    "q": "What does the therapist ask him to do at the end?",
     "choices": [
-     "bend slowly",
+     "bend and stop if it hurts",
      "walk to the door",
      "lift a chair"
     ],
-    "answer": "bend slowly",
+    "answer": "bend and stop if it hurts",
     "why": "تريد أن ترى إلى أي حد يمكنه الانحناء."
    }
   ],
@@ -151,7 +151,7 @@
    },
    {
     "en": "dull",
-    "ar": "خفيف مستمر"
+    "ar": "ثقيل غير حاد"
    },
    {
     "en": "scale",

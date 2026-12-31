@@ -7,7 +7,7 @@ Anselm: Plates, mostly. A test room is silent. A kitchen is a battle between a s
 Host: So how do you test someone? | كيف تختبر الشخص إذن؟
 Anselm: I ask for a recording of a voice that they miss. A grandson, very often. Then I find out which parts have disappeared. | أطلب تسجيلًا لصوت يشتاقون إليه. حفيد في الغالب. ثم أكتشف أي أجزاء منه اختفت.
 Host: Parts of a voice can disappear? | هل يمكن أن تختفي أجزاء من الصوت؟
-Anselm: The high, thin sounds go first: S, F, T. They carry very little energy and nearly all the meaning. | تذهب الأصوات الحادة الرفيعة أولًا: السين والفاء والتاء. طاقتها قليلة جدًا ومعظم المعنى فيها.
+Anselm: The high, thin sounds go first: S, F, T. They carry very little energy and a great deal of the meaning. | تذهب الأصوات الحادة الرفيعة أولًا: السين والفاء والتاء. طاقتها قليلة جدًا، ونصيبها من المعنى كبير.
 Host: Give me an example. | أعطني مثالًا.
 Anselm: A man told me that his daughter had grown cold. Before every visit he heard, "I can wait to see you." In fact she was saying, "I can't wait." | قال لي رجل إن ابنته صارت باردة معه. كان يسمعها قبل كل زيارة تقول: «أستطيع الانتظار حتى أراك». وكانت تقول في الواقع: «لا أطيق الانتظار».
 Host: That's heartbreaking. | هذا يفطر القلب.
@@ -161,7 +161,7 @@ Lukas: "It took you five months," she said. "I'd guessed three." | قالت: «�
 Lukas: The new label has both our names on it. Mine comes second. I asked for that. | على البطاقة الجديدة اسمانا معًا. واسمي هو الثاني. أنا طلبت ذلك.
 ?What had Lukas failed to say?|that another person had made part of it|that the violin wasn't for sale|that he had nearly broken the instrument|صنع هو الجسم وصنعت آنا العنق الذي يمنحه صوته.
 ?How did he feel when he was praised?|uneasy, as if the praise belonged to another|proud and completely satisfied|angry with the famous musician|شعر أنه أصغر كأنه يُدفع له بنقود شخص آخر.
-?Why had Ana written inside the violin?|Only its maker would ever read it there.|She wanted to raise its price.|She was testing a new kind of pencil on the wood.|لن يفتح الكمان وينظر في داخله إلا من يصلحه.
+?Why had Ana written inside the violin?|She wanted whoever opened it to know her part.|She wanted to raise its price.|She was testing a new kind of pencil on the wood.|كتبت أنها صنعت العنق ليعرف ذلك من يفتح الكمان، ولو سكت الجميع.
 +apprentice|متدرب
 +argument|خلاف
 +congratulated|هنأ
@@ -272,7 +272,7 @@ Vince: Seven years. | سبع سنوات.
 Hope: Then nobody in that room can stop you talking about it. Go on. I'll bring the water. | إذن لا يستطيع أحد في تلك القاعة أن يوقفك عن الحديث عنه. هيا. سأحضر الماء.
 Vince: Hope? If this goes well, I'm deleting the backup. | هوب؟ إن سار هذا جيدًا فسأحذف النسخة الاحتياطية.
 Hope: There's a backup? | هناك نسخة احتياطية؟
-?What does Hope ask Vince to do first?|identify his main message|repair the damaged file|ask the audience for a later start|سألته ماذا يحتاجون أن يتذكروا غدًا.
+?Once the laptop is put away, what does Hope ask Vince to do?|identify his main message|repair the damaged file|ask the audience for a later start|سألته ماذا يحتاجون أن يتذكروا غدًا.
 ?Why did Vince have forty slides?|They gave him a sense of security.|The audience had requested them.|Each one showed a different bridge.|اعترف أنها كانت تشعره بالأمان.
 ?What advice does she give about unexpected questions?|promise to send the answer later|invent a reasonable figure|move on to another subject|قالت إن «سأرسل إليكم ذلك» جواب كامل.
 +damaged|تالف

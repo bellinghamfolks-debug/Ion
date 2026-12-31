@@ -1,0 +1,243 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "My brother, who lives in Oslo, …",
+  "titleAr": "الجملة الموصولة الإضافية",
+  "explain": [
+   "حين تكون المعلومة إضافية يمكن حذفها دون أن يضيع المقصود، ضعها بين فاصلتين: My father, who is seventy, still works. بلا فاصلتين تكون المعلومة هي التي تحدد من تقصد.",
+   "في الجملة الإضافية لا نستعمل that ولا نحذف الضمير. ويمكن لـ which أن تعود على الجملة كلها: He was late, which annoyed everyone."
+  ],
+  "forms": [
+   {
+    "form": ", who … ,",
+    "when": "إضافة عن شخص"
+   },
+   {
+    "form": ", which … ,",
+    "when": "إضافة عن شيء، أو عن الجملة كلها"
+   },
+   {
+    "form": "some of whom / most of which",
+    "when": "بعضهم / معظمها"
+   },
+   {
+    "form": "the person to whom",
+    "when": "رسمية جدًا"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Ms. Lane, who taught me math, has retired.",
+    "ar": "السيدة لين، التي علمتني الرياضيات، تقاعدت."
+   },
+   {
+    "en": "The hotel, which was built in 1890, is closed.",
+    "ar": "الفندق، الذي بُني عام 1890، مغلق."
+   },
+   {
+    "en": "She passed, which surprised nobody.",
+    "ar": "نجحت، ولم يفاجئ ذلك أحدًا."
+   },
+   {
+    "en": "He has three sons, all of whom are doctors.",
+    "ar": "له ثلاثة أبناء، كلهم أطباء."
+   },
+   {
+    "en": "We visited Fez, where my mother was born.",
+    "ar": "زرنا فاس حيث ولدت أمي."
+   },
+   {
+    "en": "My sister who lives in Rome is older than the one here.",
+    "ar": "أختي التي تعيش في روما أكبر من أختي التي هنا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Cairo, that I love, is crowded.",
+    "right": "Cairo, which I love, is crowded.",
+    "whyAr": "لا that بين فاصلتين."
+   },
+   {
+    "wrong": "He never calls, what makes me sad.",
+    "right": "He never calls, which makes me sad.",
+    "whyAr": "نعود على الجملة كلها بـ which."
+   },
+   {
+    "wrong": "I have two cars, both of them are old.",
+    "right": "I have two cars, both of which are old.",
+    "whyAr": "لربط الجملتين نحتاج إلى which."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"My brother, who lives in Oslo, is a chef.\" How many brothers are suggested?",
+    "choices": [
+     "one",
+     "at least two",
+     "none"
+    ],
+    "answer": "one",
+    "why": "معلومة إضافية عن أخ معروف."
+   },
+   {
+    "q": "The train was canceled, ____ meant we had to drive.",
+    "choices": [
+     "which",
+     "that",
+     "what"
+    ],
+    "answer": "which",
+    "why": "تعود على الجملة كلها."
+   },
+   {
+    "q": "There were forty guests, most of ____ I didn't know.",
+    "choices": [
+     "whom",
+     "who",
+     "them"
+    ],
+    "answer": "whom",
+    "why": "بعد of نستعمل whom."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ who بين فاصلتين",
+    "given": "My aunt is a pilot. She lives next door.",
+    "answers": [
+     "My aunt, who lives next door, is a pilot.",
+     "My aunt, who is a pilot, lives next door."
+    ],
+    "why": "معلومة إضافية."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ which تعود على الجملة كلها",
+    "given": "He forgot my birthday. That hurt me.",
+    "answers": [
+     "He forgot my birthday, which hurt me."
+    ],
+    "why": "which بدل that."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ most of which",
+    "given": "We sell old books. Most of them are in Arabic.",
+    "answers": [
+     "We sell old books, most of which are in Arabic."
+    ],
+    "why": "of which للأشياء."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My boss, that is very strict, sent me home.",
+    "answers": [
+     "My boss, who is very strict, sent me home."
+    ],
+    "why": "لا that بين فاصلتين."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "She has five cousins, none of ____ speak Arabic.",
+    "answers": [
+     "whom"
+    ],
+    "why": "أشخاص بعد of."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ where بين فاصلتين",
+    "given": "Salalah is green in summer. We spend our holidays there.",
+    "answers": [
+     "Salalah, where we spend our holidays, is green in summer."
+    ],
+    "why": "مكان، ويختفي there."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: وصل متأخرًا، وهذا أغضب المدير.",
+    "given": "",
+    "answers": [
+     "He arrived late, which made the manager angry.",
+     "He arrived late, which angered the manager.",
+     "He came late, which made the manager angry.",
+     "He was late, which made the manager angry.",
+     "He arrived late, which made the boss angry."
+    ],
+    "why": "which تعود على الجملة كلها."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The museum which it opened last year is free.",
+    "answers": [
+     "The museum which opened last year is free.",
+     "The museum that opened last year is free.",
+     "The museum, which opened last year, is free."
+    ],
+    "why": "لا it مع which."
+   },
+   {
+    "kind": "pt",
+    "ask": "أضف الفاصلتين اللازمتين",
+    "given": "Dr. Salem who treated my father is moving to London.",
+    "answers": [
+     "Dr. Salem, who treated my father, is moving to London."
+    ],
+    "why": "الاسم يحدد الشخص، فالباقي إضافة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Mr. Yusuf, ____ son is in my class, is a judge.",
+    "answers": [
+     "whose"
+    ],
+    "why": "ملكية."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ which تعود على الجملة كلها",
+    "given": "The elevator was broken. That was a problem for my grandmother.",
+    "answers": [
+     "The elevator was broken, which was a problem for my grandmother."
+    ],
+    "why": "which بدل that."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I met her parents, both of them are teachers.",
+    "answers": [
+     "I met her parents, both of whom are teachers."
+    ],
+    "why": "whom بعد of."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ who بين فاصلتين",
+    "given": "Omar speaks Russian. He studied in Moscow.",
+    "answers": [
+     "Omar, who studied in Moscow, speaks Russian.",
+     "Omar, who speaks Russian, studied in Moscow."
+    ],
+    "why": "معلومة إضافية."
+   },
+   {
+    "kind": "pt",
+    "ask": "أضف الفاصلة اللازمة",
+    "given": "She said nothing which was strange.",
+    "answers": [
+     "She said nothing, which was strange."
+    ],
+    "why": "which هنا تعود على صمتها كله."
+   }
+  ]
+ },
+ "log": []
+}

@@ -40,7 +40,7 @@ Dean: I like "refused". It shows that we're on their side. | تعجبني كلم
 Priya: They have forty guests on the fifteenth, Dean. It's her parents' anniversary. | لديهم أربعون ضيفًا في الخامس عشر يا دين. إنها ذكرى زواج والديها.
 Dean: Then "sorry" isn't enough. What can we actually do for them? | إذن لا يكفي أن نقول «آسفون». ماذا نستطيع أن نفعل لهم فعلًا؟
 Priya: We could lend them the stove from our showroom. | يمكننا أن نعيرهم موقد صالة العرض.
-Dean: And I could put in the sink by the fourteenth, if I work on Sunday. | ويمكنني تركيب المغسلة قبل الرابع عشر إن عملت يوم الأحد.
+Dean: And I could put in the sink by the fourteenth, if I work on Sunday. | ويمكنني تركيب المغسلة بحلول الرابع عشر إن عملت يوم الأحد.
 Priya: I'll dial. Who's going to talk? | سأتصل. من سيتكلم؟
 Dean: You are. When I'm nervous, I make jokes about wood. | أنتِ. حين أتوتر ألقي نكاتًا عن الخشب.
 ?What should they say first?|that the work will be late|that the wood is expensive|that they are very busy|قال دين إن الناس لا يسمعون شيئًا قبل الخبر السيئ.
@@ -94,7 +94,7 @@ Dave: I never notice anything when there's cake. Let me look at the bill again. 
 Molly: Your part is seventy-one. | حصتك واحد وسبعون.
 Dave: Seventy-one? What did I drink? | واحد وسبعون؟ ماذا شربت؟
 Molly: Everything that was orange. | كل ما كان برتقالي اللون.
-Dave: Fair enough. I'll get seventy-five, and next time, Kofi, please just kick me under the table. | معكم حق. سأدفع خمسة وسبعين، وفي المرة القادمة يا كوفي اركلني تحت الطاولة ببساطة.
+Dave: Fair enough. I'll put in seventy-five. Next time, Kofi, just kick me under the table. | معكم حق. سأدفع خمسة وسبعين، وفي المرة القادمة يا كوفي اركلني تحت الطاولة ببساطة.
 Kofi: I did. Twice. | فعلت. مرتين.
 Molly: That was me, actually. | تلك كنت أنا في الواقع.
 ?Why is equal sharing unfair here?|Dave ate far more.|The food was cold.|Molly paid last time.|أكل ديف شريحة لحم وثلاث حلويات وأكل كوفي سلطة.
@@ -195,7 +195,7 @@ Nadine: I'm happy for you. I'm also furious, but I'm happy. | أنا سعيدة 
 Paolo: You've got questions. I can see them on your face. | لديك أسئلة. أراها على وجهك.
 Nadine: Have you got a job there? | هل لديك عمل هناك؟
 Paolo: Not yet. I've got savings for five months and a cousin with a sofa. | ليس بعد. لدي مدخرات تكفي خمسة أشهر وابن عم لديه أريكة.
-Nadine: What will you do if you don't find anything by August? | ماذا ستفعل إن لم تجد شيئًا قبل أغسطس؟
+Nadine: What will you do if you don't find anything by August? | ماذا ستفعل إن لم تجد شيئًا بحلول أغسطس؟
 Paolo: Then I'll come home with a good winter coat. | سأعود إلى الوطن بمعطف شتوي جيد.
 Nadine: Aren't you scared? | ألست خائفًا؟
 Paolo: Terrified. But I'm more scared of being fifty and still wondering. | مرعوب. لكني أخاف أكثر من أن أبلغ الخمسين وأنا ما زلت أتساءل.

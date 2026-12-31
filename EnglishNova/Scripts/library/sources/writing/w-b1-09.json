@@ -1,0 +1,121 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "A life in one page",
+  "titleAr": "سيرة في صفحة",
+  "goalAr": "تكتب سيرة تختار فيها ولا تسرد كل شيء",
+  "plan": [
+   "مشهد أو حقيقة تفتح بها",
+   "ثلاث محطات بالترتيب",
+   "ماذا بقي منه"
+  ],
+  "phrases": [
+   {
+    "en": "was born in",
+    "ar": "وُلد في"
+   },
+   {
+    "en": "At the age of",
+    "ar": "في سن"
+   },
+   {
+    "en": "went on to",
+    "ar": "انتقل بعد ذلك إلى"
+   },
+   {
+    "en": "is remembered for",
+    "ar": "يُذكر بـ"
+   }
+  ],
+  "good": [
+   "My great-aunt Zahra was born in a village without a school. At the age of nine she began to learn letters from the labels on her father's medicine boxes, and by twelve she was reading the newspaper aloud to the neighbors.",
+   "She married young and moved to the port, where she sold thread. When the other women asked her to write their letters, she agreed on one condition: they had to sit beside her and learn one new word each time. Some of them went on to open shops of their own.",
+   "She never had a certificate. She is remembered for a green notebook with four hundred names in it, and next to every name, the first word that person learned."
+  ],
+  "weak": [
+   "Zahra was born in 1931. She was a good woman. She got married in 1949. She had five children. She sold thread. She died in 2004. Everyone loved her. She was very kind and very strong."
+  ],
+  "differences": [
+   "الضعيف قائمة تواريخ، والقارئ لا يرى الإنسان.",
+   "الجيد يختار ثلاث محطات تدور حول فكرة واحدة: حبها للقراءة.",
+   "الخاتمة شيء ملموس، الدفتر الأخضر، بدل «Everyone loved her»."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ At the age of",
+    "given": "She left home when she was sixteen.",
+    "answers": [
+     "At the age of sixteen, she left home.",
+     "At the age of sixteen she left home."
+    ],
+    "why": "محطة في الحياة."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل المدح بفعل: كان يصلح دراجات الجيران مجانًا",
+    "given": "He was generous.",
+    "answers": [
+     "He repaired the neighbors' bikes for free.",
+     "He fixed his neighbors' bikes for free.",
+     "He fixed the neighbors' bikes for free.",
+     "He used to fix the neighbors' bikes for free.",
+     "He repaired his neighbors' bikes for free."
+    ],
+    "why": "الفعل يثبت الصفة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He born in Aleppo in 1950.",
+    "answers": [
+     "He was born in Aleppo in 1950."
+    ],
+    "why": "الولادة بـ was born."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "After college she went ____ to become a judge.",
+    "answers": [
+     "on"
+    ],
+    "why": "went on to بمعنى ثم صار."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يُذكر بصبره.",
+    "given": "",
+    "answers": [
+     "He is remembered for his patience.",
+     "He's remembered for his patience."
+    ],
+    "why": "يأتي for بعد remembered."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 90-200",
+    "ar": "من 90 إلى 200 كلمة"
+   },
+   {
+    "test": "has born / grew up",
+    "ar": "البداية"
+   },
+   {
+    "test": "has at the age of / by / when",
+    "ar": "انتقلت بين المحطات"
+   },
+   {
+    "test": "none everyone loved / good woman / good man / very kind",
+    "ar": "أفعال بدل المديح"
+   },
+   {
+    "test": "self",
+    "ar": "كل محطة تدل على الفكرة نفسها"
+   }
+  ],
+  "task": "اكتب سيرة قصيرة لشخص من عائلتك أو مدينتك. اختر ثلاث محطات تدل على شخصيته."
+ },
+ "log": []
+}

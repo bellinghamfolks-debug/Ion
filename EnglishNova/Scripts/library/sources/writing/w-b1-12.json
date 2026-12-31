@@ -1,0 +1,118 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "A magazine article",
+  "titleAr": "مقال لمجلة",
+  "goalAr": "تفتتح بما يشد القارئ وتخاطبه مباشرة",
+  "plan": [
+   "عنوان",
+   "سؤال أو مشهد في السطر الأول",
+   "ماذا حدث حين جربت",
+   "دعوة أخيرة"
+  ],
+  "phrases": [
+   {
+    "en": "When was the last time",
+    "ar": "متى كانت آخر مرة"
+   },
+   {
+    "en": "The first ten minutes",
+    "ar": "الدقائق العشر الأولى"
+   },
+   {
+    "en": "To my surprise",
+    "ar": "لدهشتي"
+   },
+   {
+    "en": "Why not",
+    "ar": "لمَ لا"
+   }
+  ],
+  "good": [
+   "One Hour Without a Phone",
+   "When was the last time you waited for something and simply waited? Last Saturday I left my phone in a kitchen drawer and went to the barber.",
+   "The first ten minutes were uncomfortable. My hand kept going to my pocket like a dog to an empty bowl. Then I started to listen. The barber was explaining to a boy why his grandfather had closed the family's cinema. To my surprise, he knew mine.",
+   "I didn't become a wiser person. I missed two calls and an offer on tires. But I came home with a story, and I can't say that about most hours of my week. Why not try it on Saturday? Choose a drawer. Close it. Go out."
+  ],
+  "weak": [
+   "Phones are very important in our life nowadays. Everybody uses phones. But phones have advantages and disadvantages. In this article I will talk about one hour without phone. It is good to leave your phone sometimes."
+  ],
+  "differences": [
+   "«nowadays» و«advantages and disadvantages» افتتاح محفوظ يجعل القارئ يقلب الصفحة.",
+   "الجيد يبدأ بسؤال للقارئ ثم قصة شخصية.",
+   "الجمل القصيرة في آخره Choose. Close. Go out. لها إيقاع دعوة.",
+   "السخرية من النفس «I didn't become a wiser person» تكسب ثقة القارئ."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال يخاطب القارئ وابدأ بـ When was the last time",
+    "given": "People don't write letters anymore.",
+    "answers": [
+     "When was the last time you wrote a letter?"
+    ],
+    "why": "سؤال يشرك القارئ."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى دعوة بـ Why not",
+    "given": "You should walk to work.",
+    "answers": [
+     "Why not walk to work?"
+    ],
+    "why": "دعوة لا موعظة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "In my surprise, the shop was open.",
+    "answers": [
+     "To my surprise, the shop was open."
+    ],
+    "why": "التعبير الثابت to my surprise."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة think",
+    "given": "I kept ____ about her question.",
+    "answers": [
+     "thinking"
+    ],
+    "why": "keep ثم ing."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف الكلام المحفوظ واكتب المعلومة وحدها",
+    "given": "Nowadays, as we all know, many families eat dinner in front of a screen.",
+    "answers": [
+     "Many families eat dinner in front of a screen."
+    ],
+    "why": "القارئ يعرف أننا في هذه الأيام."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 90-200",
+    "ar": "من 90 إلى 200 كلمة"
+   },
+   {
+    "test": "has you / your",
+    "ar": "خاطبت القارئ"
+   },
+   {
+    "test": "none nowadays / advantages / in this article / in our life",
+    "ar": "لا افتتاح محفوظ"
+   },
+   {
+    "test": "sentences 7",
+    "ar": "جمل متنوعة، سبع على الأقل"
+   },
+   {
+    "test": "self",
+    "ar": "أول سطر يجعل القارئ يريد الثاني"
+   }
+  ],
+  "task": "اكتب مقالًا قصيرًا لمجلة الحي بعنوان «ساعة بلا هاتف». خاطب القارئ واجعله يجرب."
+ },
+ "log": []
+}

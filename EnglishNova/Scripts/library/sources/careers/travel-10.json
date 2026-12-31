@@ -84,8 +84,8 @@
    {
     "speaker": "Guide",
     "voice": "uk-male",
-    "text": "Only that he made the same mark on the bridge, so he must have stayed for years.",
-    "ar": "لا نعرف إلا أنه وضع العلامة نفسها على الجسر، فلا بد أنه بقي سنوات."
+    "text": "Only that he made the same mark on the bridge, which was built ten years later, so he must have stayed for years.",
+    "ar": "لا نعرف إلا أنه وضع العلامة نفسها على الجسر الذي بُني بعد عشر سنوات، فلا بد أنه بقي سنوات."
    },
    {
     "speaker": "Bruce",
@@ -134,12 +134,12 @@
    {
     "q": "What suggests that the mason stayed a long time?",
     "choices": [
-     "His mark is also on the bridge.",
+     "His mark is on a bridge built ten years later.",
      "The guide has found his name in a book.",
      "The wall took twenty years."
     ],
-    "answer": "His mark is also on the bridge.",
-    "why": "وجود العلامة نفسها على الجسر يدل على سنوات من العمل."
+    "answer": "His mark is on a bridge built ten years later.",
+    "why": "علامته نفسها على جسر بُني بعد عشر سنوات، وهذا يدل على سنوات من العمل."
    }
   ],
   "words": [

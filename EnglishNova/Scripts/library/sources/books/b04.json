@@ -191,8 +191,8 @@
      {
       "speaker": "Noah",
       "voice": "young-male",
-      "text": "But they're from 1958! Maybe she's still waiting for them.",
-      "ar": "لكنها من عام 1958! ربما ما زالت تنتظرها."
+      "text": "But the first one's from 1958! Maybe she's still waiting for them.",
+      "ar": "لكن أول رسالة تعود إلى عام 1958! ربما ما زالت تنتظرها."
      },
      {
       "speaker": "Narrator",
@@ -629,8 +629,8 @@
      {
       "speaker": "Noah",
       "voice": "young-male",
-      "text": "Edward's. He wrote these in the winter of 1958, and the boat couldn't come.",
-      "ar": "منارة إدوارد. كتب هذه في شتاء 1958 ولم يستطع القارب أن يأتي."
+      "text": "Edward's. He started writing to you in the winter of 1958, when the boat couldn't come.",
+      "ar": "منارة إدوارد. بدأ يكتب إليك في شتاء 1958 عندما تعذّر وصول القارب."
      },
      {
       "speaker": "Clara",

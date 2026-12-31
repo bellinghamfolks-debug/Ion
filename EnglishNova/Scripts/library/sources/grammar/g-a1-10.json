@@ -1,0 +1,249 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "Can and can't",
+  "titleAr": "أستطيع ولا أستطيع",
+  "explain": [
+   "بعد can يأتي الفعل كما هو، بلا to وبلا s، ومع كل الأشخاص: She can swim.",
+   "نستعملها للقدرة وللطلب وللإذن. عند السمع انتبه: can تُنطق خفيفة وسريعة، أما can't فتُنطق كاملة وواضحة."
+  ],
+  "forms": [
+   {
+    "form": "can + فعل",
+    "when": "قدرة"
+   },
+   {
+    "form": "can't + فعل",
+    "when": "عدم قدرة أو منع"
+   },
+   {
+    "form": "Can you…?",
+    "when": "طلب"
+   },
+   {
+    "form": "Can I…?",
+    "when": "استئذان"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I can read braille.",
+    "ar": "أستطيع قراءة برايل."
+   },
+   {
+    "en": "He can't hear you.",
+    "ar": "لا يستطيع أن يسمعك."
+   },
+   {
+    "en": "Can you help me?",
+    "ar": "هل يمكنك مساعدتي؟"
+   },
+   {
+    "en": "Can I sit here?",
+    "ar": "هل يمكنني الجلوس هنا؟"
+   },
+   {
+    "en": "You can't park here.",
+    "ar": "لا يمكنك إيقاف السيارة هنا."
+   },
+   {
+    "en": "How can I help?",
+    "ar": "كيف أساعد؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "She can to drive.",
+    "right": "She can drive.",
+    "whyAr": "لا نضع to بعد can."
+   },
+   {
+    "wrong": "He cans swim.",
+    "right": "He can swim.",
+    "whyAr": "كلمة can لا تأخذ s."
+   },
+   {
+    "wrong": "Do you can open it?",
+    "right": "Can you open it?",
+    "whyAr": "نقدم can بلا do."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My grandmother ____ five languages.",
+    "choices": [
+     "can speak",
+     "can speaks",
+     "can to speak"
+    ],
+    "answer": "can speak",
+    "why": "الفعل كما هو."
+   },
+   {
+    "q": "You want to pay by card. What do you ask?",
+    "choices": [
+     "Can I pay by card?",
+     "Do I pay can by card?",
+     "I can pay by card you?"
+    ],
+    "answer": "Can I pay by card?",
+    "why": "استئذان بـ Can I."
+   },
+   {
+    "q": "The shop is closed. We ____ buy milk now.",
+    "choices": [
+     "can't",
+     "can",
+     "don't can"
+    ],
+    "answer": "can't",
+    "why": "المتجر مغلق."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: أستطيع أن أسبح.",
+    "given": "",
+    "answers": [
+     "I can swim."
+    ],
+    "why": "بلا to."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يمكنك أن تكرر ذلك من فضلك؟",
+    "given": "",
+    "answers": [
+     "Can you repeat that, please?",
+     "Can you repeat that please?",
+     "Can you please repeat that?",
+     "Can you say that again, please?"
+    ],
+    "why": "جملة مفيدة في كل محادثة."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "He can play the guitar.",
+    "answers": [
+     "Can he play the guitar?"
+    ],
+    "why": "يتقدم can."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "I can find my glasses.",
+    "answers": [
+     "I can't find my glasses.",
+     "I cannot find my glasses."
+    ],
+    "why": "cannot كلمة واحدة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Can you to call me later?",
+    "answers": [
+     "Can you call me later?"
+    ],
+    "why": "احذف to."
+   },
+   {
+    "kind": "say",
+    "ask": "في المقهى، اطلب كوب ماء بـ Can I",
+    "given": "",
+    "answers": [
+     "Can I have a glass of water, please?",
+     "Can I have a glass of water?",
+     "Can I get a glass of water, please?",
+     "Can I have some water, please?",
+     "Can I have water, please?"
+    ],
+    "why": "طلب مهذب."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My sister cans cook.",
+    "answers": [
+     "My sister can cook."
+    ],
+    "why": "بلا s."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "It's too dark. I ____ see anything.",
+    "answers": [
+     "can't",
+     "cannot"
+    ],
+    "why": "عدم قدرة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا يمكنك التدخين هنا.",
+    "given": "",
+    "answers": [
+     "You can't smoke here.",
+     "You cannot smoke here."
+    ],
+    "why": "منع."
+   },
+   {
+    "kind": "say",
+    "ask": "تريد فتح النافذة. استأذن",
+    "given": "",
+    "answers": [
+     "Can I open the window?",
+     "Can I open the window, please?",
+     "Can I please open the window?"
+    ],
+    "why": "استئذان."
+   }
+  ],
+  "later": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل تستطيع أن تسمعني؟",
+    "given": "",
+    "answers": [
+     "Can you hear me?"
+    ],
+    "why": "سؤال شائع في المكالمات."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He can speaks French.",
+    "answers": [
+     "He can speak French."
+    ],
+    "why": "الفعل بلا s بعد can."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "We can leave early.",
+    "answers": [
+     "Can we leave early?"
+    ],
+    "why": "يتقدم can."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمتين",
+    "given": "Where ____ buy a ticket?",
+    "answers": [
+     "can I",
+     "can we",
+     "can you"
+    ],
+    "why": "بعد كلمة السؤال يأتي can ثم الفاعل."
+   }
+  ]
+ },
+ "log": []
+}

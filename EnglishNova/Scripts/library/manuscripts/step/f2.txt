@@ -14,7 +14,7 @@ P: If this were the whole story, the sea would become saltier every year. In fac
 ?Why does the sea not become saltier each year?|Salt is also being removed.|Rivers have stopped carrying any minerals.|Rain has become cleaner.|Volcanoes have become quiet.|ما يُزال من الملح يساوي تقريبًا ما يصل.
 ?What can be inferred from the third paragraph?|Rain that comes from the sea is not salty.|The sea will soon be empty.|Clouds are made mostly of salt.|The sun makes rivers salty.|البخار ماء بلا ملح، لذلك يكون المطر عذبًا.
 ?How is the passage organized?|a puzzle followed by an explanation|a story told from the end to the beginning|two opinions that disagree|a list of instructions|يبدأ بسؤال محيّر ثم يشرحه خطوة خطوة.
-@f2-reading2|The Silent Football
+@f2-reading2|A Game You Can Hear
 P: A football match for blind players sounds different from any other. The crowd, which would normally shout from beginning to end, sits in silence. It may cheer only when a goal is scored. The reason is simple: the players find the ball by listening to it. Inside the ball there are small pieces of metal that rattle whenever it moves.
 P: Each team has four outfield players and a goalkeeper. The outfield players wear covers over their eyes, so that those who can see some light have no advantage. The goalkeeper can see, but must stay inside a small area. There are low boards along both sides of the field. They keep the ball in play, and players use the sound that returns from them to judge their position.
 P: Voices are as important as feet. A guide behind the opponents' goal calls out directions and distances to the attackers. A defender who moves toward the player with the ball must say "voy", a Spanish word meaning "I'm going". If he stays quiet, the referee stops the game, because two people running silently toward each other could be badly hurt.
@@ -80,7 +80,7 @@ P: There is a limit to such loyalty. If the difference in price grows too wide, 
 @f2-structure2
 ?____ I known you were coming, I would have baked a cake.|Had|If|Have|Should|حُذفت if فانقلب الترتيب وبدأت الجملة بـ Had.
 ?The new bridge, ____ took six years to build, opens today.|which|that|where|it|جملة معترضة بين فاصلتين عن شيء، فنستعمل which.
-?I regret ____ you that your application was not successful.|to inform|informing|inform|to informing|التعبير الرسمي regret to inform لإبلاغ خبر سيئ الآن.
+?Dear Ms. Adams, I regret ____ you that your application was not successful.|to inform|informing|inform|to informing|التعبير الرسمي regret to inform لإبلاغ خبر سيئ الآن.
 ?No sooner had we sat down ____ the music began.|than|when|that|as|التركيب الصحيح No sooner ... than.
 ?She insisted ____ for everyone's lunch.|on paying|to pay|paying|for paying|الفعل insist يتبعه on ثم فعل مع ing.
 ?He speaks as if he ____ everything, but he doesn't.|knew|know|has known|knowing|بعد as if لأمر غير حقيقي نستعمل صيغة الماضي.
@@ -92,7 +92,7 @@ P: There is a limit to such loyalty. If the difference in price grows too wide, 
 ?He is said ____ the richest man in the region.|to be|being|that he is|be|بعد is said يأتي to مع الفعل.
 ?The sooner you start, the ____ you will finish.|sooner|soonest|soon|more soon|التركيب the مع المقارنة مكررًا مرتين.
 ?Only after the guests had left ____ the broken window.|did we notice|we noticed|we did notice|noticed we|بعد Only after في أول الجملة ينقلب الترتيب في الجملة الرئيسية.
-?I'd rather you ____ smoke in the car.|didn't|don't|not|won't|بعد would rather مع فاعل آخر نستعمل صيغة الماضي.
+?I'd rather you ____ smoke in the car.|didn't|don't|not|won't|مع فاعل مختلف يُستعمل الماضي للتفضيل الحاضر في هذا التركيب القياسي، وهنا النفي بـ didn't.
 @f2-listening
 #At the Lost Property Office
 =Clerk:ukf, Student:ym
@@ -162,6 +162,6 @@ Speaker: And if you still forget? Say so. "Tell me your name again" is a complim
 ?Which sentence has the correct word order?|I have never seen such a clean kitchen.|I never have seen a such clean kitchen.|Never I have seen such a clean kitchen.|I have seen never such clean a kitchen.|تأتي never بين المساعد والفعل، وsuch قبل a.
 ?Which sentence is a complete sentence?|The shop near my house sells fresh bread.|Because the shop near my house.|Selling fresh bread near my house.|The shop that sells fresh bread near my house.|وحدها فيها فاعل وفعل ومعنى تام.
 ?Which is the best order? 1. As a result, she missed the bus. 2. Rana woke up late. 3. She had to take a taxi.|2, 1, 3|1, 2, 3|3, 2, 1|2, 3, 1|تأخرت في النوم، ففاتتها الحافلة، فركبت سيارة أجرة.
-?Which sentence avoids repeating the same idea?|The free gift surprised us.|The free gift that cost nothing surprised us.|The gift, which was free, cost us nothing at all.|We were surprised by the unexpected surprise.|كلمة free تكفي، والبقية تكرر المعنى.
+?Which sentence avoids repeating the same idea?|The gift surprised us.|The free gift that cost nothing surprised us.|The gift, which was free, cost us nothing at all.|We were surprised by the unexpected surprise.|الجملة تذكر الهدية وأثرها مرة واحدة دون تكرار وصف المجانية أو المفاجأة.
 ?Where should the period go? "The rain stopped we went outside"|after "stopped"|after "rain"|after "we"|after "went"|تنتهي الجملة الأولى عند stopped وتبدأ بعدها جملة جديدة.
 ?Which sentence is the most polite way to refuse an invitation?|Thank you for asking me, but I'm afraid I can't come.|No, I don't want to.|I can't. Ask someone else.|Maybe, but probably not, I don't know.|الشكر ثم اعتذار واضح هو الأكثر لباقة.

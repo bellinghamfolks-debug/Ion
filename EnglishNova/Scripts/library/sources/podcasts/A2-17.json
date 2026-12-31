@@ -72,8 +72,8 @@
    {
     "speaker": "Ruth",
     "voice": "uk-female",
-    "text": "Wait. I'll take the one from the lamp. I never use the lamp.",
-    "ar": "انتظر. سآخذ سلك المصباح. أنا لا أستعمل المصباح أبدًا."
+    "text": "Wait. There's a spare one in the drawer, still in its bag. I'll try it now.",
+    "ar": "انتظر. في الدرج سلك احتياطي ما زال في كيسه. سأجربه الآن."
    },
    {
     "speaker": "Support",
@@ -123,7 +123,7 @@
      "a phone call to a friend"
     ],
     "answer": "a different cable",
-    "why": "أخذت سلك المصباح فتوقفت الطقطقة."
+    "why": "جربت السلك الاحتياطي فتوقفت الطقطقة."
    }
   ],
   "words": [

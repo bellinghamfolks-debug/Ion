@@ -49,13 +49,13 @@
     "speaker": "Kate",
     "voice": "uk-female",
     "text": "The bathroom takes an hour. The dishes take twenty minutes.",
-    "ar": "الحمام يستغرق ساعة. والأطباق عشرين دقيقة."
+    "ar": "يستغرق تنظيف الحمام ساعة، ويستغرق غسل الأطباق عشرين دقيقة."
    },
    {
     "speaker": "Rob",
     "voice": "us-male",
     "text": "And the trash takes two minutes. Oh.",
-    "ar": "والقمامة دقيقتين. آه."
+    "ar": "وإخراج القمامة يستغرق دقيقتين. آه."
    },
    {
     "speaker": "Amy",
@@ -96,14 +96,14 @@
   ],
   "quiz": [
    {
-    "q": "Who cleans the bathroom?",
+    "q": "Which chore does someone say she does every week?",
     "choices": [
-     "Kate",
-     "Rob",
-     "Amy"
+     "cleaning the bathroom",
+     "washing the dishes",
+     "taking out the trash"
     ],
-    "answer": "Kate",
-    "why": "قالت كيت إنها تنظفه كل أسبوع."
+    "answer": "cleaning the bathroom",
+    "why": "تقول المتحدثة إنها تنظّف الحمام كل أسبوع بلا استثناء."
    },
    {
     "q": "How often has Rob taken out the trash?",

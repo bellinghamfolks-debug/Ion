@@ -98,11 +98,11 @@
    {
     "q": "Why can't Karl eat the main dish?",
     "choices": [
-     "It is bad for him.",
+     "He's allergic to it.",
      "It is too salty.",
      "It is still cold."
     ],
-    "answer": "It is bad for him.",
+    "answer": "He's allergic to it.",
     "why": "لديه حساسية من السمك."
    },
    {

@@ -109,20 +109,20 @@
     "q": "What is actually making the banging sound?",
     "choices": [
      "A heavy wooden door closing",
-     "Bakers hitting dough on a table",
+     "A baker slapping dough against a table",
      "Bags of flour falling on the floor"
     ],
-    "answer": "Bakers hitting dough on a table",
+    "answer": "A baker slapping dough against a table",
     "why": "الصوت ناتج عن ضرب الخباز للعجين الرطب بقوة على الطاولة الخشبية."
    },
    {
     "q": "Why is there no smell of bread yet?",
     "choices": [
-     "The dough is still cold",
+     "The dough is not in the oven yet",
      "The five ovens are turned off",
      "The kitchen window is wide open"
     ],
-    "answer": "The dough is still cold",
+    "answer": "The dough is not in the oven yet",
     "why": "أوضح يوسف أن العجين ما زال بارداً ولم يدخل الأفران بعد."
    }
   ],

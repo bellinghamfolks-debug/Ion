@@ -1,0 +1,123 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "A small story",
+  "titleAr": "قصة قصيرة",
+  "goalAr": "تحكي حدثًا له بداية ومشكلة ونهاية",
+  "plan": [
+   "أين كنت وماذا كنت تفعل، بالماضي المستمر",
+   "Suddenly ثم ماذا حدث",
+   "ماذا فعلت",
+   "آخر جملة مفاجأة أو ابتسامة"
+  ],
+  "phrases": [
+   {
+    "en": "was walking",
+    "ar": "كنت أمشي"
+   },
+   {
+    "en": "Suddenly",
+    "ar": "فجأة"
+   },
+   {
+    "en": "when",
+    "ar": "حين"
+   },
+   {
+    "en": "Finally",
+    "ar": "أخيرًا"
+   }
+  ],
+  "good": [
+   "I was walking home with a bag of eggs when it started to rain. I ran under a small roof. Suddenly a boy on a bicycle stopped, gave me his umbrella, and rode away without a word. I shouted \"Thank you!\" but he was too fast. The next day I stood in the same place with the umbrella. Finally he came. He laughed and said, \"Keep it. I found it yesterday.\""
+  ],
+  "weak": [
+   "One day I walk in street and it is rain. A boy give me umbrella. I say thank you. He go. I am happy. The end."
+  ],
+  "differences": [
+   "الماضي في القصة كلها: started, ran, stopped, gave.",
+   "الحوار القصير بين علامتي تنصيص يُسمعنا صوت الولد.",
+   "الخاتمة تغير فهمنا للقصة. «I am happy. The end.» لا تضيف شيئًا."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ when",
+    "given": "I was reading. The lights went out.",
+    "answers": [
+     "I was reading when the lights went out.",
+     "When the lights went out, I was reading."
+    ],
+    "why": "خلفية ثم حدث."
+   },
+   {
+    "kind": "pt",
+    "ask": "أضف الفاصلة وعلامتي التنصيص والنقطة",
+    "given": "She said I'm lost",
+    "answers": [
+     "She said, \"I'm lost.\""
+    ],
+    "why": "فاصلة قبل الكلام والنقطة داخل العلامتين."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Suddenly the door was open and a man enter.",
+    "answers": [
+     "Suddenly the door opened and a man entered.",
+     "Suddenly, the door opened and a man entered.",
+     "Suddenly the door opened, and a man entered.",
+     "Suddenly the door opened and a man came in."
+    ],
+    "why": "حدثان متتابعان بالماضي البسيط."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة ride",
+    "given": "The girl got on her bike and ____ away.",
+    "answers": [
+     "rode"
+    ],
+    "why": "rode ماضي ride."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أخيرًا وصلت الحافلة.",
+    "given": "",
+    "answers": [
+     "Finally, the bus came.",
+     "Finally the bus came.",
+     "Finally, the bus arrived.",
+     "Finally the bus arrived.",
+     "The bus finally came.",
+     "The bus finally arrived."
+    ],
+    "why": "ماضٍ بسيط."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 45-130",
+    "ar": "من 45 إلى 130 كلمة"
+   },
+   {
+    "test": "has was / were",
+    "ar": "رسمت الخلفية بـ was أو were"
+   },
+   {
+    "test": "has suddenly / when / then",
+    "ar": "فيها لحظة تغير"
+   },
+   {
+    "test": "none the end / is / give / say",
+    "ar": "لا مضارع ولا the end"
+   },
+   {
+    "test": "self",
+    "ar": "الجملة الأخيرة تستحق الانتظار"
+   }
+  ],
+  "task": "احكِ موقفًا صغيرًا حدث لك في الطريق أو في السوق. اجعل فيه مشكلة وحلًا."
+ },
+ "log": []
+}

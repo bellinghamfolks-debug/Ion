@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "A message to change a time",
+  "titleAr": "رسالة لتغيير الموعد",
+  "goalAr": "تعتذر وتقترح وقتًا آخر في أربع جمل",
+  "plan": [
+   "Hi مع الاسم ثم الاعتذار",
+   "سبب قصير في جملة",
+   "اقتراح محدد باليوم والساعة",
+   "سؤال في النهاية"
+  ],
+  "phrases": [
+   {
+    "en": "I'm sorry",
+    "ar": "أنا آسف"
+   },
+   {
+    "en": "I can't come",
+    "ar": "لا أستطيع المجيء"
+   },
+   {
+    "en": "Can we meet",
+    "ar": "هل يمكن أن نلتقي"
+   },
+   {
+    "en": "Is that OK",
+    "ar": "هل هذا مناسب"
+   }
+  ],
+  "good": [
+   "Hi Karim, I'm sorry, but I can't come at six today. My son is sick. Can we meet tomorrow at the same time? Is that OK with you?"
+  ],
+  "weak": [
+   "Hi Karim. No come today. Sorry. Another day."
+  ],
+  "differences": [
+   "الجيد يقترح وقتًا محددًا، فيكفي كريمًا أن يقول نعم.",
+   "«No come» ليست إنجليزية. النفي بـ I can't.",
+   "السؤال في الآخر يترك القرار للطرف الآخر، وهذا لطف."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I no can come today.",
+    "answers": [
+     "I can't come today.",
+     "I cannot come today."
+    ],
+    "why": "النفي بـ can't."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "We can meet on Sunday.",
+    "answers": [
+     "Can we meet on Sunday?"
+    ],
+    "why": "يتقدم can."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل يمكن أن نلتقي غدًا في الرابعة؟",
+    "given": "",
+    "answers": [
+     "Can we meet tomorrow at four?",
+     "Can we meet at four tomorrow?",
+     "Can we meet tomorrow at four o'clock?",
+     "Could we meet tomorrow at four?"
+    ],
+    "why": "اليوم والساعة."
+   },
+   {
+    "kind": "say",
+    "ask": "رد على كريم بأن الوقت يناسبك وتمنَّ الشفاء لابنه",
+    "given": "",
+    "answers": [
+     "That's fine. I hope he feels better soon.",
+     "That's OK. I hope he feels better soon.",
+     "That's fine. I hope your son feels better soon.",
+     "OK. I hope your son feels better soon.",
+     "That works for me. I hope he feels better soon."
+    ],
+    "why": "موافقة ثم اهتمام بالسبب."
+   },
+   {
+    "kind": "pt",
+    "ask": "أضف الفاصلة وعلامة الاستفهام",
+    "given": "Hi Mona can we talk tonight",
+    "answers": [
+     "Hi Mona, can we talk tonight?"
+    ],
+    "why": "فاصلة بعد الاسم في النداء."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 15-50",
+    "ar": "من 15 إلى 50 كلمة"
+   },
+   {
+    "test": "has sorry",
+    "ar": "فيها اعتذار"
+   },
+   {
+    "test": "has can we / could we / how about",
+    "ar": "فيها اقتراح"
+   },
+   {
+    "test": "has tomorrow / on sunday / on monday / on tuesday / on wednesday / on thursday / on friday / on saturday / next",
+    "ar": "حددت يومًا بديلًا"
+   },
+   {
+    "test": "self",
+    "ar": "سألته إن كان الوقت يناسبه"
+   }
+  ],
+  "task": "اتفقت مع صديقك على اللقاء اليوم في السادسة، ولن تستطيع. اكتب له رسالة: اعتذر، واذكر السبب، واقترح وقتًا آخر، واسأله إن كان يناسبه."
+ },
+ "log": []
+}

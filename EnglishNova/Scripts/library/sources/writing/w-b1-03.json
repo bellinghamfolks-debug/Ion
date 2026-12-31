@@ -1,0 +1,122 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "A story with a before",
+  "titleAr": "قصة لها ما قبلها",
+  "goalAr": "ترجع بالزمن داخل القصة بـ had",
+  "plan": [
+   "ابدأ من منتصف الأحداث",
+   "ارجع بـ had لتشرح السبب",
+   "عد إلى القصة وأكملها",
+   "خاتمة قصيرة"
+  ],
+  "phrases": [
+   {
+    "en": "had already left",
+    "ar": "كان قد غادر"
+   },
+   {
+    "en": "I realized that",
+    "ar": "أدركت أن"
+   },
+   {
+    "en": "By the time",
+    "ar": "حين"
+   },
+   {
+    "en": "after all",
+    "ar": "في النهاية رغم كل شيء"
+   }
+  ],
+  "good": [
+   "The taxi stopped in front of a dark building, and I realized that something was wrong. My cousin's wedding was supposed to be here. I had bought a suit, wrapped a gift, and practiced a short speech in the shower. By the time I found the invitation in my pocket, the taxi had already left.",
+   "I read the date twice. The wedding had been the night before. For a minute I just stood there in my new shoes. Then a guard came out and asked if I was looking for the leftovers. The kitchen had kept some food for the staff. So I gave my speech after all, to four waiters and a cook, and they clapped very politely."
+  ],
+  "weak": [
+   "My cousin had a wedding. I bought a suit and I wrapped a gift and I took a taxi. I arrived and there was nobody. The wedding was yesterday. I was sad. I went home."
+  ],
+  "differences": [
+   "الجيد يبدأ من لحظة التوتر، ثم يرجع بـ had ليشرح. الضعيف يسرد بالترتيب فيموت التشويق.",
+   "The wedding had been the night before: في القصة لا نقول yesterday بل the night before.",
+   "«in my new shoes» تفصيل صغير يحمل الشعور بدل «I was sad»."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ By the time واستعمل had",
+    "given": "I arrived. The guests went home before that.",
+    "answers": [
+     "By the time I arrived, the guests had gone home.",
+     "By the time I arrived, the guests had already gone home."
+    ],
+    "why": "الأسبق بـ had."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة كما تُكتب في قصة ماضية",
+    "given": "I was tired because I didn't sleep the night before.",
+    "answers": [
+     "I was tired because I hadn't slept the night before.",
+     "I was tired because I had not slept the night before."
+    ],
+    "why": "قلة النوم أسبق."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة forget",
+    "given": "He reached the door and realized he ____ his keys.",
+    "answers": [
+     "had forgotten"
+    ],
+    "why": "النسيان أسبق."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ليتني قرأت البطاقة.",
+    "given": "",
+    "answers": [
+     "If only I had read the card.",
+     "If only I had read the card!",
+     "I wish I had read the card.",
+     "If only I'd read the card."
+    ],
+    "why": "ندم."
+   },
+   {
+    "kind": "re",
+    "ask": "غيّر yesterday وtoday كما تناسب قصة ماضية",
+    "given": "The shop was closed yesterday, but it is open today.",
+    "answers": [
+     "The shop had been closed the day before, but it was open that day.",
+     "The shop had been closed the day before, but that day it was open.",
+     "The shop had been closed the previous day, but it was open that day."
+    ],
+    "why": "تتحول كلمات الوقت مع القصة."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 90-200",
+    "ar": "من 90 إلى 200 كلمة"
+   },
+   {
+    "test": "has had",
+    "ar": "رجعت بالزمن بـ had"
+   },
+   {
+    "test": "has by the time / when / as soon as / before",
+    "ar": "ربطت الأحداث"
+   },
+   {
+    "test": "none yesterday / i was sad / i was happy",
+    "ar": "أظهرت الشعور بدل أن تسميه"
+   },
+   {
+    "test": "self",
+    "ar": "لا تبدأ القصة من لحظة الاستيقاظ"
+   }
+  ],
+  "task": "احكِ عن يوم سار فيه كل شيء بعكس ما خططت. ارجع مرة واحدة على الأقل إلى ما وقع قبل ذلك."
+ },
+ "log": []
+}

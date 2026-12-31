@@ -174,7 +174,7 @@
       "speaker": "Oduya",
       "voice": "uk-male",
       "text": "In my first winter, I smelled oranges for a week. There wasn't an orange within two thousand kilometers.",
-      "ar": "في شتائي الأول شممت البرتقال أسبوعًا كاملًا. لم تكن هناك برتقالة على بعد ألفي كيلومتر."
+      "ar": "في أول شتاء لي شممت رائحة البرتقال أسبوعًا كاملًا، ولم تكن هناك برتقالة واحدة في نطاق ألفي كيلومتر."
      },
      {
       "speaker": "Ingrid",
@@ -581,8 +581,8 @@
      {
       "speaker": "Ingrid",
       "voice": "uk-female",
-      "text": "And then his radio went dead, in the middle of a word.",
-      "ar": "ثم انقطع جهازه في منتصف كلمة."
+      "text": "And then his radio went dead, before I could answer.",
+      "ar": "ثم انقطع جهازه قبل أن أتمكن من الرد."
      },
      {
       "speaker": "Oduya",
@@ -594,7 +594,7 @@
       "speaker": "Ingrid",
       "voice": "uk-female",
       "text": "His own. In blowing snow, headlights shine back at you. He was chasing himself.",
-      "ar": "ضوءه هو. في الثلج المتطاير ينعكس ضوء المصابيح عليك. كان يطارد نفسه."
+      "ar": "ضوؤه هو. حين تتطاير الثلوج ينعكس ضوء المصابيح نحوك. كان يطارد نفسه."
      },
      {
       "speaker": "Oduya",
@@ -633,7 +633,7 @@
       "why": "أدارت الهوائي ببطء ودونت قوة الإشارة."
      },
      {
-      "q": "What was the light that Marsh saw?",
+      "q": "What does Ingrid think caused the light Marsh saw?",
       "choices": [
        "a reflection of his own headlights",
        "a lamp at the second depot",
@@ -749,8 +749,8 @@
      {
       "speaker": "Ingrid",
       "voice": "uk-female",
-      "text": "He knew that their radio was too weak to reach us from the mountains. The cold must have stopped it in March, and something started it again in June.",
-      "ar": "كان يعرف أن جهازهم أضعف من أن يصل إلينا من الجبال. لا بد أن البرد أوقفه في مارس ثم أعاد شيء ما تشغيله في يونيو."
+      "text": "He knew their radio was too weak to reach us from the mountains. Maybe the playback motor froze in March while the recorder kept running. Something got the motor going again in June.",
+      "ar": "عرف أن جهازهم أضعف من أن يصل إلينا من الجبال. ربما تجمّد محرك التشغيل في مارس فيما استمر التسجيل، ثم عاد المحرك للعمل في يونيو."
      },
      {
       "speaker": "Marsh",

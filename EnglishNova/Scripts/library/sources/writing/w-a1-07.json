@@ -1,0 +1,117 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "My weekend",
+  "titleAr": "عطلتي الأسبوعية",
+  "goalAr": "تكتب عن حدث مضى بالأفعال الماضية",
+  "plan": [
+   "أين كنت ومع من",
+   "ثلاثة أفعال ماضية",
+   "جملة أخيرة عن شعورك"
+  ],
+  "phrases": [
+   {
+    "en": "Last weekend",
+    "ar": "العطلة الماضية"
+   },
+   {
+    "en": "I went to",
+    "ar": "ذهبت إلى"
+   },
+   {
+    "en": "We ate",
+    "ar": "أكلنا"
+   },
+   {
+    "en": "It was",
+    "ar": "كان"
+   }
+  ],
+  "good": [
+   "Last weekend I went to my uncle's farm with my cousins. We picked oranges and played football between the trees. My aunt cooked fish, and we ate outside. It was cold, but nobody wanted to go home."
+  ],
+  "weak": [
+   "Last weekend I go to farm with cousins. We pick orange and play and eat. It is nice."
+  ],
+  "differences": [
+   "الحدث مضى، فالأفعال went وpicked وate، لا go وpick وeat.",
+   "جمع oranges وفاعل محدد My aunt cooked يجعلان المشهد واضحًا.",
+   "الخاتمة «nobody wanted to go home» تقول إنه كان يومًا سعيدًا دون كلمة nice."
+  ],
+  "produce": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة see",
+    "given": "We ____ a fox near the river.",
+    "answers": [
+     "saw"
+    ],
+    "why": "saw ماضي see."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها إلى الماضي",
+    "given": "I eat with my friends and we play cards.",
+    "answers": [
+     "I ate with my friends and we played cards.",
+     "I ate with my friends, and we played cards."
+    ],
+    "why": "الفعلان معًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Last Friday I go to the beach.",
+    "answers": [
+     "Last Friday I went to the beach.",
+     "Last Friday, I went to the beach."
+    ],
+    "why": "وقت مضى."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كان الجو حارًا.",
+    "given": "",
+    "answers": [
+     "It was hot."
+    ],
+    "why": "was مع الطقس."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أخرج.",
+    "given": "",
+    "answers": [
+     "I didn't go out.",
+     "I did not go out.",
+     "I stayed in."
+    ],
+    "why": "didn't وأصل الفعل."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 25-70",
+    "ar": "من 25 إلى 70 كلمة"
+   },
+   {
+    "test": "has went / was / were / had / saw / ate",
+    "ar": "الأفعال في الماضي"
+   },
+   {
+    "test": "none nice / is",
+    "ar": "لم يتسرب المضارع إلى القصة"
+   },
+   {
+    "test": "sentences 3",
+    "ar": "ثلاث جمل على الأقل"
+   },
+   {
+    "test": "self",
+    "ar": "الجملة الأخيرة تقول كيف كان اليوم"
+   }
+  ],
+  "task": "اكتب ماذا فعلت في عطلة نهاية الأسبوع الماضية."
+ },
+ "log": []
+}

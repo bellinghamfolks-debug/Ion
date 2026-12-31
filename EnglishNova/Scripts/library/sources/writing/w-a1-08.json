@@ -1,0 +1,115 @@
+{
+ "doc": {
+  "level": "A1",
+  "title": "A polite request to a shop",
+  "titleAr": "سؤال لمتجر",
+  "goalAr": "تسأل عن منتج بجملة تحية وسؤالين",
+  "plan": [
+   "Hello ثم قل ماذا رأيت",
+   "سؤالان، كل واحد في جملة",
+   "شكر في الآخر"
+  ],
+  "phrases": [
+   {
+    "en": "Hello",
+    "ar": "مرحبًا"
+   },
+   {
+    "en": "Do you have",
+    "ar": "هل عندكم"
+   },
+   {
+    "en": "How long",
+    "ar": "كم من الوقت"
+   },
+   {
+    "en": "Thank you",
+    "ar": "شكرًا"
+   }
+  ],
+  "good": [
+   "Hello, I like the travel bag on your website. Do you have it in black? How long does delivery to Kuwait take? Thank you, Abeer"
+  ],
+  "weak": [
+   "hello i want bag black how much days please fast"
+  ],
+  "differences": [
+   "يعرف المتجر أي حقيبة: the travel bag on your website.",
+   "سؤالان كاملان بعلامتي استفهام أسهل في الرد من كلمات متتابعة.",
+   "كلمة fast وحدها تبدو أمرًا، أما Thank you فتكفي."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "رتب الكلمات سؤالًا",
+    "given": "you / have / it / in / do / blue",
+    "answers": [
+     "Do you have it in blue?"
+    ],
+    "why": "do ثم الفاعل."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "How much days does it take?",
+    "answers": [
+     "How many days does it take?"
+    ],
+    "why": "الأيام تُعدّ."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هل عندكم مقاس أكبر؟",
+    "given": "",
+    "answers": [
+     "Do you have a bigger size?",
+     "Do you have a larger size?",
+     "Do you have this in a bigger size?"
+    ],
+    "why": "اسم مفرد مع a."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "How ____ does the shirt cost?",
+    "answers": [
+     "much"
+    ],
+    "why": "السعر."
+   },
+   {
+    "kind": "pt",
+    "ask": "أصلح الحروف الكبيرة والعلامات",
+    "given": "hello do you ship to qatar",
+    "answers": [
+     "Hello, do you ship to Qatar?"
+    ],
+    "why": "اسم البلد بحرف كبير."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 15-50",
+    "ar": "من 15 إلى 50 كلمة"
+   },
+   {
+    "test": "has do you / does / how long / can you",
+    "ar": "فيها سؤال كامل"
+   },
+   {
+    "test": "has thank you / thanks",
+    "ar": "ختمت بالشكر"
+   },
+   {
+    "test": "capitals",
+    "ar": "كل جملة تبدأ بحرف كبير"
+   },
+   {
+    "test": "self",
+    "ar": "يستطيع المتجر أن يجيب دون أن يسألك أي حقيبة تقصد"
+   }
+  ],
+  "task": "رأيت حقيبة في متجر على الإنترنت. اكتب للمتجر رسالة تسأل فيها عن شيئين: هل اللون الأسود متوفر، وكم يستغرق التوصيل."
+ },
+ "log": []
+}

@@ -42,8 +42,8 @@
    {
     "speaker": "Grandma",
     "voice": "uk-female",
-    "text": "I'm pressing. What do I say?",
-    "ar": "أنا أضغط. ماذا أقول؟"
+    "text": "I'm pressing. What do I say? What do I say?",
+    "ar": "أنا أضغط. ماذا أقول؟ ماذا أقول؟"
    },
    {
     "speaker": "Luke",

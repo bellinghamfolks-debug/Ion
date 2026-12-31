@@ -31,8 +31,8 @@
     {
      "speaker": "Lina",
      "voice": "young-female",
-     "text": "It needs only a minute of clean recording, and Omar talks on the radio every evening.",
-     "ar": "لا تحتاج إلا إلى دقيقة من تسجيل واضح، وعمر يتحدث على الراديو كل مساء."
+     "text": "It needs only a minute of clean recording, and Omar has been on the radio for months.",
+     "ar": "لا تحتاج إلا إلى دقيقة من تسجيل واضح، وعمر على الراديو منذ أشهر."
     },
     {
      "speaker": "Mrs. Reed",
@@ -86,7 +86,7 @@
      "speaker": "Mrs. Reed",
      "voice": "uk-female",
      "text": "That was well said. I think it will be forgotten by the weekend.",
-     "ar": "كلام جميل. أظن أن الأمر سيُنسى قبل نهاية الأسبوع."
+     "ar": "كلام جميل. أظن أن الأمر سيُنسى بحلول نهاية الأسبوع."
     },
     {
      "speaker": "Narrator",
@@ -146,7 +146,7 @@
       "by calling him at the café many times"
      ],
      "answer": "by using recordings of the show",
-     "why": "يتحدث عمر على الراديو كل مساء، ودقيقة واضحة تكفي."
+     "why": "عمر على الراديو منذ أشهر، ودقيقة واضحة تكفي."
     },
     {
      "q": "What does Lina worry about?",
@@ -685,8 +685,8 @@
     {
      "speaker": "Omar",
      "voice": "young-male",
-     "text": "I don't breathe! I speak for half a minute, and I don't take a single breath!",
-     "ar": "أنا لا أتنفس! أتكلم نصف دقيقة ولا آخذ نفسًا واحدًا!"
+     "text": "I don't breathe! A whole message, and I don't take a single breath!",
+     "ar": "أنا لا أتنفس! رسالة كاملة ولا آخذ فيها نفسًا واحدًا!"
     },
     {
      "speaker": "Lina",

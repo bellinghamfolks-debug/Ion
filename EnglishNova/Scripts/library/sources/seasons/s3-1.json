@@ -19,8 +19,8 @@
     {
      "speaker": "Lina",
      "voice": "young-female",
-     "text": "They keep the echo out. Clap your hands, and you'll notice the difference.",
-     "ar": "إنها تمنع الصدى. صفق بيديك وستلاحظ الفرق."
+     "text": "They soften the echo. Clap your hands, and you'll notice the difference.",
+     "ar": "إنها تخفف الصدى. صفق بيديك وستلاحظ الفرق."
     },
     {
      "speaker": "Ben",
@@ -135,12 +135,12 @@
     {
      "q": "What are the egg boxes for?",
      "choices": [
-      "to stop the echo",
+      "to reduce the echo",
       "to keep the room warm",
       "to block the light"
      ],
-     "answer": "to stop the echo",
-     "why": "قالت لينا إنها تمنع الصدى."
+     "answer": "to reduce the echo",
+     "why": "قالت لينا إنهم وضعوها لتخفيف الصدى."
     },
     {
      "q": "How often may they broadcast?",
@@ -469,8 +469,8 @@
     {
      "speaker": "Mrs. Reed",
      "voice": "uk-female",
-     "text": "He told everyone that I had forgotten. He closed the station the next day.",
-     "ar": "قال للجميع إنني نسيت. وأغلق المحطة في اليوم التالي."
+     "text": "He let everyone think I'd forgotten. He closed the station the next day.",
+     "ar": "ترك الجميع يظنون أنني نسيت. وأغلق المحطة في اليوم التالي."
     },
     {
      "speaker": "Narrator",

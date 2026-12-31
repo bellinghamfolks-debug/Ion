@@ -1,0 +1,249 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Have it done, get someone to do it",
+  "titleAr": "جعلت غيري يفعله",
+  "explain": [
+   "حين يقوم مختص بالعمل لأجلك لا تقل I cut my hair إلا إذا قصصته بنفسك. قل I had my hair cut.",
+   "وعند تحريك شخص: make someone do إجبار، وlet someone do سماح، وhave someone do تكليف، وget someone to do إقناع. الأخيرة وحدها تأخذ to."
+  ],
+  "forms": [
+   {
+    "form": "have / get + شيء + ت3",
+    "when": "have the car washed"
+   },
+   {
+    "form": "make / let / have + شخص + فعل",
+    "when": "بلا to"
+   },
+   {
+    "form": "get + شخص + to + فعل",
+    "when": "بإقناع"
+   },
+   {
+    "form": "be made to",
+    "when": "في المبني للمجهول تعود to"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I had my eyes tested yesterday.",
+    "ar": "فحصت عينيّ أمس عند مختص."
+   },
+   {
+    "en": "We're getting the roof repaired.",
+    "ar": "نصلح السقف بواسطة عمال."
+   },
+   {
+    "en": "She made him apologize.",
+    "ar": "جعلته يعتذر."
+   },
+   {
+    "en": "My parents didn't let me go.",
+    "ar": "لم يسمح لي والداي بالذهاب."
+   },
+   {
+    "en": "I'll have my assistant call you.",
+    "ar": "سأجعل مساعدي يتصل بك."
+   },
+   {
+    "en": "How did you get her to agree?",
+    "ar": "كيف أقنعتها بالموافقة؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I cut my hair at the salon.",
+    "right": "I had my hair cut at the salon.",
+    "whyAr": "غيرك هو الذي قصه."
+   },
+   {
+    "wrong": "She made me to wait.",
+    "right": "She made me wait.",
+    "whyAr": "لا to بعد make في المبني للمعلوم."
+   },
+   {
+    "wrong": "I got my brother help me.",
+    "right": "I got my brother to help me.",
+    "whyAr": "get تأخذ to."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "We ____ our kitchen painted last month.",
+    "choices": [
+     "had",
+     "did",
+     "made"
+    ],
+    "answer": "had",
+    "why": "شيء ثم تصريف ثالث."
+   },
+   {
+    "q": "My boss doesn't ____ us leave early.",
+    "choices": [
+     "let",
+     "allow",
+     "permit"
+    ],
+    "answer": "let",
+    "why": "allow وpermit تحتاجان إلى to."
+   },
+   {
+    "q": "\"I got him to sign.\" The speaker ____.",
+    "choices": [
+     "persuaded him",
+     "forbade him",
+     "signed for him"
+    ],
+    "answer": "persuaded him",
+    "why": "إقناع."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ have … done",
+    "given": "A mechanic checked my brakes.",
+    "answers": [
+     "I had my brakes checked.",
+     "I had my brakes checked by a mechanic.",
+     "I had a mechanic check my brakes."
+    ],
+    "why": "غيري قام بالعمل."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ make",
+    "given": "My father forced me to say sorry.",
+    "answers": [
+     "My father made me say sorry."
+    ],
+    "why": "بلا to."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ let",
+    "given": "The guard allowed us to enter.",
+    "answers": [
+     "The guard let us enter.",
+     "The guard let us in."
+    ],
+    "why": "بلا to."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ get",
+    "given": "I persuaded my sister to lend me her car.",
+    "answers": [
+     "I got my sister to lend me her car."
+    ],
+    "why": "مع to."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Where can I have my watch repair?",
+    "answers": [
+     "Where can I have my watch repaired?",
+     "Where can I get my watch repaired?"
+    ],
+    "why": "التصريف الثالث."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أريد أن أقص شعري. عند الحلاق",
+    "given": "",
+    "answers": [
+     "I want to have my hair cut.",
+     "I want to get my hair cut.",
+     "I want to get a haircut.",
+     "I'd like to have my hair cut."
+    ],
+    "why": "غيرك يقصه."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The movie made me to cry.",
+    "answers": [
+     "The movie made me cry."
+    ],
+    "why": "بلا to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Don't let him ____ alone at night. (drive)",
+    "answers": [
+     "drive"
+    ],
+    "why": "بعد let الفعل في أصله."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك صديق عن بقعة على بدلتك الثمينة. قل إنك ستنظفها عند المختص",
+    "given": "",
+    "answers": [
+     "I'll have it cleaned.",
+     "I'll get it cleaned.",
+     "I'm going to have it cleaned.",
+     "I'm going to get it cleaned.",
+     "I'll have it dry-cleaned."
+    ],
+    "why": "شيء ثم تصريف ثالث."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى المبني للمجهول",
+    "given": "They made us wait for two hours.",
+    "answers": [
+     "We were made to wait for two hours."
+    ],
+    "why": "تعود to."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ have … done",
+    "given": "A photographer took our picture.",
+    "answers": [
+     "We had our picture taken.",
+     "We had our picture taken by a photographer."
+    ],
+    "why": "غيرنا قام به."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I need to have fixed my phone.",
+    "answers": [
+     "I need to have my phone fixed.",
+     "I need to get my phone fixed."
+    ],
+    "why": "الشيء قبل التصريف الثالث."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ get",
+    "given": "She persuaded the kids to eat vegetables.",
+    "answers": [
+     "She got the kids to eat vegetables."
+    ],
+    "why": "get مع to."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: دعني أساعدك.",
+    "given": "",
+    "answers": [
+     "Let me help you.",
+     "Let me help."
+    ],
+    "why": "بلا to."
+   }
+  ]
+ },
+ "log": []
+}

@@ -1,5 +1,5 @@
 # phrasal-get|Get and Go|أفعال مركبة مع get وgo
-get up|ينهض من السرير|A2|I get up at six, even on Fridays.|أنهض في السادسة حتى يوم الجمعة.|يختلف عن wake up التي تعني يستيقظ فقط؛ قد تستيقظ ولا تنهض.
+get up|ينهض من السرير|A2|I get up at six, even on Fridays.|أنهض في السادسة حتى يوم الجمعة.|هنا تعني wake up أن تستيقظ، وقد تستيقظ قبل أن تنهض. وتأتي متعدية في Wake me up at six بمعنى أيقظني في السادسة.
 get on|يركب (حافلة أو قطارًا)|A2|We got on the wrong bus and ended up at the port.|ركبنا الحافلة الخطأ وانتهى بنا الأمر في الميناء.|للسيارة الصغيرة نقول get in لا get on.
 get off|ينزل من (حافلة أو قطار)|A2|Get off at the next stop and walk back.|انزل في المحطة التالية وارجع ماشيًا.|لا نضع from بعدها: get off the bus.
 get back|يعود|A2|What time did you get back last night?|في أي ساعة عدت ليلة أمس؟|لا نقول get back to home، بل get back home دون to.
@@ -33,7 +33,7 @@ put together|يركّب، يجمع|B1|It took us all day to put together the bed
 take out|يُخرج، يقترض|B1|They took out a loan to open the bakery.|أخذا قرضًا ليفتتحا المخبز.|القرض والتأمين نقول معهما take out.
 take over|يتولى المسؤولية|B2|My sister will take over the shop next year.|ستتولى أختي إدارة المتجر العام القادم.|تأتي منها كلمة takeover أي استحواذ.
 take up|يبدأ هواية، يشغل حيزًا|B1|At sixty, my father took up swimming.|بدأ أبي يمارس السباحة في الستين.|للهوايات الجديدة لا للعادات القديمة.
-take after|يشبه (أحد والديه)|B2|She takes after her grandmother in everything.|تشبه جدتها في كل شيء.|للأقارب الأكبر سنًا فقط، ولا تنفصل.
+take after|يشبه قريبًا أكبر منه في الشكل أو الطباع|B2|She takes after her grandmother in everything.|تشبه جدتها في كل شيء.|للأقارب الأكبر سنًا فقط، ولا تنفصل.
 take back|يرجع بضاعة، يسحب كلامه|B1|I take back what I said about your cooking.|أسحب ما قلته عن طبخك.|تنفصل مع الضمير: take it back.
 turn into|يتحول إلى|B1|Our short walk turned into a three-hour trip.|تحولت نزهتنا القصيرة إلى رحلة من ثلاث ساعات.|لا تنفصل، ويأتي بعدها اسم.
 turn around|يستدير|A2|Turn around and walk ten steps.|استدر وامشِ عشر خطوات.|مفيدة جدًا في وصف الاتجاهات.
@@ -64,8 +64,8 @@ give out|يوزّع|B1|Volunteers gave out water to the runners.|وزع المت
 # phrasal-work|Work and Study|أفعال مركبة للعمل والدراسة
 work out|يحل، ينجح، يتمرن|B1|Don't worry, everything will work out.|لا تقلق، ستسير الأمور على ما يرام.|ثلاثة معانٍ شائعة: يحل مسألة، ينجح الأمر، يتمرن في النادي.
 work on|يعمل على|A2|I'm working on my pronunciation this month.|أعمل على تحسين نطقي هذا الشهر.|بعدها ما تحسّنه أو تنجزه، لا مكان العمل.
-fill in|يملأ (نموذجًا)|A2|Fill in this form and sign it at the bottom.|املأ هذا النموذج ووقّع في أسفله.|الأمريكيون يقولون غالبًا fill out.
-hand in|يسلّم للمعلم أو المدير|A2|You must hand in your essay by noon.|يجب أن تسلّم مقالك قبل الظهر.|عكسها give back حين يعيده المعلم.
+fill out|يملأ (نموذجًا)|A2|Fill out this form and sign it at the bottom.|املأ هذا النموذج ووقّع في أسفله.|تسمع أيضًا fill in a form، خصوصًا في الإنجليزية البريطانية.
+hand in|يسلّم للمعلم أو المدير|A2|You must hand in your essay by noon.|يجب أن تسلّم مقالك بحلول الظهر.|عكسها give back حين يعيده المعلم.
 write down|يدوّن|A2|Let me write down your number.|دعني أدوّن رقمك.|تنفصل: write it down.
 set up|يؤسس، يجهّز|B1|They set up a small company in Amman.|أسسا شركة صغيرة في عمّان.|للشركات والأجهزة والاجتماعات.
 carry on|يواصل|B1|Carry on with your work; don't mind me.|واصل عملك ولا تشغل بالك بي.|بريطانية أكثر؛ يأتي بعدها with أو فعل مع ing.
@@ -104,7 +104,7 @@ settle in|يستقر ويعتاد|B2|It took us a month to settle in.|احتجن
 do up|يزرّر، يجدد (بيتًا)|B2|They bought an old house and did it up.|اشتريا بيتًا قديمًا وجدّداه.|بريطانية؛ do up your coat أي زرّر معطفك.
 doze off|يغفو دون قصد|B2|Grandpa dozed off in front of the news.|غفا جدي أمام نشرة الأخبار.|قصيرة وغير مقصودة، بخلاف go to sleep.
 # phrasal-people|Relationships and Feelings|أفعال مركبة للعلاقات والمشاعر
-grow up|يكبر، ينشأ|A2|Where did you grow up?|أين نشأت؟|للناس فقط؛ أما النبات فـ grow.
+grow up|يكبر، ينشأ|A2|Where did you grow up?|أين نشأت؟|تُستعمل grow up للنشأة والبلوغ، مثل This puppy will grow up fast. وللنمو في الحجم نقول grow.
 bring up|يربّي، يطرح موضوعًا|B1|She brought up three children on her own.|ربّت ثلاثة أطفال وحدها.|المعنى الثاني: bring up a topic أي يطرح موضوعًا.
 make up|يتصالح، يختلق|B1|They argue every day and make up every night.|يتشاجران كل يوم ويتصالحان كل ليلة.|make up a story تعني يختلق قصة.
 fall out|يتخاصم|B1|He fell out with his best friend over money.|تخاصم مع أعز أصدقائه بسبب المال.|بريطانية أكثر؛ يأتي بعدها with.
@@ -127,8 +127,8 @@ bottle up|يكبت مشاعره|B2|Don't bottle up your feelings.|لا تكبت 
 # phrasal-travel|Travel and Transport|أفعال مركبة للسفر والمواصلات
 set off|ينطلق في رحلة|B1|We set off before sunrise to avoid the heat.|انطلقنا قبل شروق الشمس لنتجنب الحر.|ماضيها set بلا تغيير.
 check in|يسجّل الوصول|A2|You can check in online the night before.|يمكنك تسجيل الوصول عبر الإنترنت في الليلة السابقة.|في المطار نقول check in for a flight، وفي الفندق check in at.
-check out|يغادر الفندق، يتفقد|A2|Guests must check out by eleven.|على النزلاء المغادرة قبل الحادية عشرة.|Check this out! تعني انظر إلى هذا أو جرّبه.
-see off|يودّع مسافرًا|B1|The whole family came to see me off.|جاءت العائلة كلها لتوديعي.|تنفصل دائمًا بالشخص: see him off.
+check out|يغادر الفندق، يتفقد|A2|Guests must check out by eleven.|على النزلاء المغادرة بحلول الحادية عشرة.|Check this out! تعني انظر إلى هذا أو جرّبه.
+see off|يودّع مسافرًا|B1|The whole family came to see me off.|جاءت العائلة كلها لتوديعي.|مع الضمير نقول see him off. ومع الاسم يصح see Omar off أو see off the team في سياق التوديع.
 stop over|يتوقف أثناء السفر|B1|We stopped over in Doha for one night.|توقفنا في الدوحة ليلة واحدة.|الاسم stopover.
 break down|يتعطل|B1|Our car broke down in the middle of nowhere.|تعطلت سيارتنا في مكان مقفر.|للآلات؛ وللناس تعني ينهار باكيًا.
 speed up|يسرّع|B1|The driver sped up when the light turned yellow.|أسرع السائق عندما تحولت الإشارة إلى الصفراء.|عكسها slow down.

@@ -1,0 +1,123 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Advice to a friend",
+  "titleAr": "نصيحة لصديق",
+  "goalAr": "تكتب رسالة ودية فيها تعاطف ثم اقتراحات",
+  "plan": [
+   "أظهر أنك فهمت شعوره",
+   "موقف مشابه مررت به إن وجد",
+   "اقتراحان عمليان",
+   "وعد أو سؤال في الختام"
+  ],
+  "phrases": [
+   {
+    "en": "I'm sorry to hear",
+    "ar": "يؤسفني أن أسمع"
+   },
+   {
+    "en": "If I were you",
+    "ar": "لو كنت مكانك"
+   },
+   {
+    "en": "Why don't you",
+    "ar": "لمَ لا"
+   },
+   {
+    "en": "Let me know how",
+    "ar": "أخبرني كيف"
+   }
+  ],
+  "good": [
+   "Hi Idris,",
+   "Thanks for your message. I'm sorry to hear that the evenings are so long. When I moved to Leeds, I ate dinner with the radio for a month, so I know a little about it.",
+   "If I were you, I'd choose one café and go there at the same time every day. It sounds silly, but by the second week people start to nod at you, and by the third you know somebody's name. And why don't you join that chess club you mentioned? You don't have to be good at it. You only have to turn up.",
+   "Let me know how it goes. I'm free on Sunday if you want to talk properly.",
+   "Take care,",
+   "Hassan"
+  ],
+  "weak": [
+   "Hi. Don't be sad. You must go out and you must make friends and you must do sport. Everything will be OK. Life is like that. Bye."
+  ],
+  "differences": [
+   "must ثلاث مرات تجعل النصيحة أوامر. If I were you وWhy don't you تجعلانها اقتراحات.",
+   "«Don't be sad» يلغي شعوره. «I'm sorry to hear» يعترف به.",
+   "النصيحة في الجيد صغيرة ويمكن تنفيذها غدًا: مقهى واحد في وقت واحد."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حولها إلى نصيحة بـ If I were you",
+    "given": "You must see a doctor.",
+    "answers": [
+     "If I were you, I'd see a doctor.",
+     "If I were you, I would see a doctor."
+    ],
+    "why": "نصيحة لا أمر."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى اقتراح بـ Why don't you",
+    "given": "Call your sister.",
+    "answers": [
+     "Why don't you call your sister?"
+    ],
+    "why": "سؤال يحمل اقتراحًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "If I were you, I will take a break.",
+    "answers": [
+     "If I were you, I would take a break.",
+     "If I were you, I'd take a break."
+    ],
+    "why": "would في النتيجة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يؤسفني أن أسمع ذلك.",
+    "given": "",
+    "answers": [
+     "I'm sorry to hear that.",
+     "I am sorry to hear that.",
+     "I'm so sorry to hear that."
+    ],
+    "why": "تعاطف."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Have you ____ about joining a gym?",
+    "answers": [
+     "thought"
+    ],
+    "why": "اقتراح لطيف."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 80-180",
+    "ar": "من 80 إلى 180 كلمة"
+   },
+   {
+    "test": "has sorry to hear / must be hard / i understand / i know how",
+    "ar": "اعترفت بشعوره"
+   },
+   {
+    "test": "has if i were you / why don't you / how about / have you thought / you could",
+    "ar": "اقتراحات لا أوامر"
+   },
+   {
+    "test": "none you must / don't be sad",
+    "ar": "لا أوامر ولا تقليل من شعوره"
+   },
+   {
+    "test": "self",
+    "ar": "يمكنه أن ينفذ اقتراحًا واحدًا هذا الأسبوع"
+   }
+  ],
+  "task": "كتب لك صديق أنه انتقل إلى مدينة جديدة ولا يعرف أحدًا ويشعر بالوحدة. رد عليه."
+ },
+ "log": []
+}

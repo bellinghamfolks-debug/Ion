@@ -1,0 +1,243 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Used to, would, be used to",
+  "titleAr": "كان من عادته، ومعتاد على",
+  "explain": [
+   "used to عادة أو حالة قديمة انتهت: I used to smoke. وwould للعادات القديمة المتكررة فقط، لا للحالات.",
+   "تعبير يشبهه ومعناه مختلف: be used to شيء أو فعل بـ ing يعني «متعود على»: I'm used to the noise."
+  ],
+  "forms": [
+   {
+    "form": "used to + فعل",
+    "when": "عادة أو حالة انتهت"
+   },
+   {
+    "form": "didn't use to / Did you use to…?",
+    "when": "بلا d بعد did"
+   },
+   {
+    "form": "would + فعل",
+    "when": "عادة قديمة متكررة"
+   },
+   {
+    "form": "be / get used to + ing",
+    "when": "متعود / يتعود"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I used to live near the port.",
+    "ar": "كنت أسكن قرب الميناء."
+   },
+   {
+    "en": "He didn't use to like fish.",
+    "ar": "لم يكن يحب السمك."
+   },
+   {
+    "en": "Every summer we would sleep on the roof.",
+    "ar": "كل صيف كنا ننام على السطح."
+   },
+   {
+    "en": "I'm used to getting up early.",
+    "ar": "أنا متعود على الاستيقاظ مبكرًا."
+   },
+   {
+    "en": "You'll get used to the cold.",
+    "ar": "ستتعود على البرد."
+   },
+   {
+    "en": "Did you use to play here?",
+    "ar": "هل كنت تلعب هنا؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I use to drink tea every day now.",
+    "right": "I drink tea every day.",
+    "whyAr": "used to للماضي فقط."
+   },
+   {
+    "wrong": "I am used to wake up early.",
+    "right": "I'm used to waking up early.",
+    "whyAr": "بعد be used to الفعل بـ ing."
+   },
+   {
+    "wrong": "She didn't used to drive.",
+    "right": "She didn't use to drive.",
+    "whyAr": "تحمل did معنى الماضي."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "My grandfather ____ stories every night.",
+    "choices": [
+     "would tell",
+     "would told",
+     "was use to tell"
+    ],
+    "answer": "would tell",
+    "why": "عادة قديمة متكررة."
+   },
+   {
+    "q": "There ____ a cinema on this corner.",
+    "choices": [
+     "used to be",
+     "would be",
+     "is used to be"
+    ],
+    "answer": "used to be",
+    "why": "حالة قديمة، ولا نستعمل would معها."
+   },
+   {
+    "q": "\"I'm used to spicy food.\" This means spicy food ____.",
+    "choices": [
+     "is normal for me",
+     "was my past habit",
+     "is too hot for me"
+    ],
+    "answer": "is normal for me",
+    "why": "متعود عليه."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ used to",
+    "given": "When I was young, I played the piano. I don't now.",
+    "answers": [
+     "I used to play the piano.",
+     "I used to play the piano when I was young."
+    ],
+    "why": "عادة انتهت."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى سؤال",
+    "given": "You used to work here.",
+    "answers": [
+     "Did you use to work here?"
+    ],
+    "why": "بلا d."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كان عندي شعر طويل. بـ used to",
+    "given": "",
+    "answers": [
+     "I used to have long hair."
+    ],
+    "why": "حالة انتهت."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I'm not used to drive on the left.",
+    "answers": [
+     "I'm not used to driving on the left.",
+     "I am not used to driving on the left."
+    ],
+    "why": "بعد be used to الفعل بـ ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ستتعود على ذلك.",
+    "given": "",
+    "answers": [
+     "You'll get used to it.",
+     "You will get used to it."
+    ],
+    "why": "عبارة شائعة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Did she used to live with you?",
+    "answers": [
+     "Did she use to live with you?"
+    ],
+    "why": "بلا d بعد did."
+   },
+   {
+    "kind": "re",
+    "ask": "حولها إلى نفي",
+    "given": "This street used to be noisy.",
+    "answers": [
+     "This street didn't use to be noisy.",
+     "This street did not use to be noisy."
+    ],
+    "why": "في النفي didn't use to بلا d."
+   },
+   {
+    "kind": "say",
+    "ask": "انتقل صديقك إلى بلد بارد ويشتكي. طمئنه أنه سيتعود",
+    "given": "",
+    "answers": [
+     "You'll get used to it.",
+     "Don't worry, you'll get used to it.",
+     "You will get used to it.",
+     "You'll get used to the cold."
+    ],
+    "why": "get used to للتعود."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "After a week, I got used to ____ alone. (live)",
+    "answers": [
+     "living"
+    ],
+    "why": "بعد used to بمعنى التعود."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة: عادة قديمة متكررة",
+    "given": "On Fridays my mother ____ bake bread for the whole street.",
+    "answers": [
+     "would"
+    ],
+    "why": "تكرار في الماضي."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ used to",
+    "given": "He was a teacher. He is a farmer now.",
+    "answers": [
+     "He used to be a teacher."
+    ],
+    "why": "حالة انتهت."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My eyes are used to the dark now, but I am not used to work at night.",
+    "answers": [
+     "My eyes are used to the dark now, but I am not used to working at night."
+    ],
+    "why": "الفعل بـ ing."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لم أكن أحب القهوة.",
+    "given": "",
+    "answers": [
+     "I didn't use to like coffee.",
+     "I did not use to like coffee."
+    ],
+    "why": "حالة تغيرت."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "This building ____ to be a school.",
+    "answers": [
+     "used"
+    ],
+    "why": "تعبّر used to عن حالة قديمة انتهت."
+   }
+  ]
+ },
+ "log": []
+}

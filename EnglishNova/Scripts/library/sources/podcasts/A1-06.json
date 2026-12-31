@@ -18,7 +18,7 @@
    {
     "speaker": "Narrator",
     "voice": "narrator",
-    "text": "Strong glue hit my nose right away.",
+    "text": "The strong smell of glue hit me right away.",
     "ar": "فاحت رائحة الغِراء القوية فوراً."
    },
    {
@@ -148,11 +148,11 @@
    {
     "q": "What was the real problem with the boot?",
     "choices": [
-     "A small stuck stone",
+     "A little stone stuck in the boot",
      "A cracked wooden heel",
      "A loose piece of leather"
     ],
-    "answer": "A small stuck stone",
+    "answer": "A little stone stuck in the boot",
     "why": "وجد الإسكافي أن الكعب سليم تماماً وأن المشكلة كانت فقط حصاة صغيرة عالقة بداخله."
    }
   ],

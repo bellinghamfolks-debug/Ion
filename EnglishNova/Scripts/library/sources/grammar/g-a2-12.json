@@ -1,0 +1,244 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "In, on, at, next to, through",
+  "titleAr": "حروف الجر مع المكان والحركة",
+  "explain": [
+   "in داخل شيء، وon على سطحه أو ملاصق له، وat عند نقطة تقصدها لغرض: at the bus stop.",
+   "للحركة: to نحو مكان، وinto إلى الداخل، وthrough من جانب إلى جانب، وpast بمحاذاة شيء وتجاوزه. ومع home لا حرف جر: go home."
+  ],
+  "forms": [
+   {
+    "form": "in",
+    "when": "in a box, in Oman"
+   },
+   {
+    "form": "on",
+    "when": "on the table, on the second floor"
+   },
+   {
+    "form": "at",
+    "when": "at the door, at work"
+   },
+   {
+    "form": "next to, between, opposite",
+    "when": "بجانب، بين، مقابل"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Your bag is under the chair.",
+    "ar": "حقيبتك تحت الكرسي."
+   },
+   {
+    "en": "I'm at the entrance.",
+    "ar": "أنا عند المدخل."
+   },
+   {
+    "en": "The pharmacy is between the bank and the café.",
+    "ar": "الصيدلية بين البنك والمقهى."
+   },
+   {
+    "en": "Walk through the park.",
+    "ar": "امشِ عبر الحديقة."
+   },
+   {
+    "en": "He got into the car.",
+    "ar": "دخل السيارة."
+   },
+   {
+    "en": "Go past the school and turn right.",
+    "ar": "تجاوز المدرسة وانعطف يمينًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I arrived to the hotel.",
+    "right": "I arrived at the hotel.",
+    "whyAr": "بعد arrive نستعمل at للمبنى وin للمدينة."
+   },
+   {
+    "wrong": "I'm going to home.",
+    "right": "I'm going home.",
+    "whyAr": "لا حرف جر قبل home هنا."
+   },
+   {
+    "wrong": "He is in the bus stop.",
+    "right": "He is at the bus stop.",
+    "whyAr": "نقطة نقصدها لا شيء ندخله."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Our office is ____ the third floor.",
+    "choices": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "why": "الطوابق مع on."
+   },
+   {
+    "q": "The cat ran ____ the open door.",
+    "choices": [
+     "through",
+     "between",
+     "on"
+    ],
+    "answer": "through",
+    "why": "من جانب إلى جانب."
+   },
+   {
+    "q": "We arrived ____ Istanbul at noon.",
+    "choices": [
+     "in",
+     "to",
+     "on"
+    ],
+    "answer": "in",
+    "why": "مع المدن arrive in."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: أنا في العمل.",
+    "given": "",
+    "answers": [
+     "I'm at work.",
+     "I am at work."
+    ],
+    "why": "عبارة تُحفظ."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: المفاتيح على الطاولة.",
+    "given": "",
+    "answers": [
+     "The keys are on the table."
+    ],
+    "why": "على سطح."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She lives at Lebanon.",
+    "answers": [
+     "She lives in Lebanon."
+    ],
+    "why": "البلد مع in."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك شخص عن موقع الصيدلية. قل إنها بجانب المدرسة",
+    "given": "",
+    "answers": [
+     "It's next to the school.",
+     "It's beside the school.",
+     "The pharmacy is next to the school.",
+     "Next to the school."
+    ],
+    "why": "next to أو beside."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف جر",
+    "given": "There's a mirror ____ the wall.",
+    "answers": [
+     "on"
+    ],
+    "why": "ملاصق للسطح."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف جر",
+    "given": "Sit here, ____ me and your sister.",
+    "answers": [
+     "between"
+    ],
+    "why": "بين اثنين."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Let's go to home now.",
+    "answers": [
+     "Let's go home now."
+    ],
+    "why": "لا to قبل home."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: المحطة مقابل الفندق.",
+    "given": "",
+    "answers": [
+     "The station is opposite the hotel.",
+     "The station is across from the hotel."
+    ],
+    "why": "لا نقول opposite of هنا."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بالعكس وابدأ بـ The lamp",
+    "given": "The book is under the lamp.",
+    "answers": [
+     "The lamp is above the book.",
+     "The lamp is over the book."
+    ],
+    "why": "عكس under هو above."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف جر",
+    "given": "Take your hands out and put them ____ your pockets again.",
+    "answers": [
+     "in",
+     "into"
+    ],
+    "why": "إلى الداخل."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We arrived to the airport early.",
+    "answers": [
+     "We arrived at the airport early."
+    ],
+    "why": "مبنى أو نقطة مع at."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: شقتي في الطابق الخامس.",
+    "given": "",
+    "answers": [
+     "My apartment is on the fifth floor.",
+     "My flat is on the fifth floor."
+    ],
+    "why": "الطوابق مع on."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بحرف جر",
+    "given": "Someone is ____ the door. Can you open it?",
+    "answers": [
+     "at"
+    ],
+    "why": "عند نقطة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: امشِ عبر السوق.",
+    "given": "",
+    "answers": [
+     "Walk through the market.",
+     "Go through the market."
+    ],
+    "why": "من جانب إلى جانب."
+   }
+  ]
+ },
+ "log": []
+}

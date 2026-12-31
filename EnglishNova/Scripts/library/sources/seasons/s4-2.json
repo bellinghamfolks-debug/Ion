@@ -121,8 +121,8 @@
     {
      "speaker": "Mrs. Reed",
      "voice": "uk-female",
-     "text": "That's why he left your voice alone.",
-     "ar": "لهذا ترك صوتك وشأنه."
+     "text": "Then that's why he left your voice alone, I suppose.",
+     "ar": "أظن أن هذا إذن سبب تركه صوتك وشأنه."
     },
     {
      "speaker": "Omar",
@@ -171,7 +171,7 @@
      "why": "وعده عمر ونسي، وانشغل بن، وأغلقت نورا الباب."
     },
     {
-     "q": "Why wasn't Lina's voice copied?",
+     "q": "Why does Nora think Lina's voice was spared?",
      "choices": [
       "She had once been kind to him.",
       "She had never been on the radio.",
@@ -235,8 +235,8 @@
     {
      "speaker": "Lina",
      "voice": "young-female",
-     "text": "Eleven months too late. We should have answered you, and I'm truly sorry that we didn't.",
-     "ar": "متأخرين أحد عشر شهرًا. كان علينا أن نرد عليك، وأنا آسفة حقًا لأننا لم نفعل."
+     "text": "Months too late. We should have answered you, and I'm truly sorry that we didn't.",
+     "ar": "متأخرين أشهرًا. كان علينا أن نرد عليك، وأنا آسفة حقًا لأننا لم نفعل."
     },
     {
      "speaker": "Narrator",
@@ -349,7 +349,7 @@
    ],
    "quiz": [
     {
-     "q": "How does Lina begin the conversation?",
+     "q": "What does Lina do when she first speaks to Toby?",
      "choices": [
       "by apologizing to Toby",
       "by threatening to call the police",
@@ -445,8 +445,8 @@
     {
      "speaker": "Toby",
      "voice": "young-male",
-     "text": "Omar, I'm working in your café every Saturday until the money is paid back. Mr. Moran, I didn't write yours, but I built the tool that did it. I'm sorry.",
-     "ar": "عمر، سأعمل في مقهاك كل سبت حتى أسدد المال. سيد موران، لم أكتب رسالتك، لكني صنعت الأداة التي صنعتها. أنا آسف."
+     "text": "Omar, I'm working in your café every Saturday until the money is paid back. Mr. Moran, I didn't write yours, but it was probably made with my tool. I'm sorry.",
+     "ar": "عمر، سأعمل في مقهاك كل سبت حتى أسدد المال. سيد موران، لم أكتب رسالتك، لكنها صُنعت على الأرجح بأداتي. أنا آسف."
     },
     {
      "speaker": "Lina",

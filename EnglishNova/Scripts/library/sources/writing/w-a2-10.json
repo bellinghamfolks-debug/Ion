@@ -1,0 +1,117 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "For and against",
+  "titleAr": "مع وضد",
+  "goalAr": "تعرض وجهي مسألة قبل رأيك",
+  "plan": [
+   "السؤال في جملة",
+   "حجة للأول وحجة للثاني",
+   "رأيك وسببه"
+  ],
+  "phrases": [
+   {
+    "en": "On the one hand",
+    "ar": "من جهة"
+   },
+   {
+    "en": "On the other hand",
+    "ar": "من جهة أخرى"
+   },
+   {
+    "en": "In my opinion",
+    "ar": "في رأيي"
+   },
+   {
+    "en": "It depends on",
+    "ar": "يعتمد على"
+   }
+  ],
+  "good": [
+   "Is it better to study at home or in a café? On the one hand, home is free and comfortable, and you can read aloud. On the other hand, your bed is only two steps away, and so is the fridge. In my opinion, the best place is the library, because everyone around you is working. It depends on the subject, of course: I learn languages at home, where nobody hears my mistakes."
+  ],
+  "weak": [
+   "I think home is better than café because café is bad and home is better. Many people think home is better. So home is better."
+  ],
+  "differences": [
+   "الضعيف يكرر رأيه ثلاث مرات بلا سبب.",
+   "في الجيد لكل مكان ميزة وعيب ملموسان: قراءة بصوت عالٍ، والثلاجة القريبة.",
+   "On the one hand تعد القارئ بـ On the other hand. لا تكتب الأولى وحدها."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "In my opinion I think cars are dangerous.",
+    "answers": [
+     "In my opinion, cars are dangerous.",
+     "I think cars are dangerous."
+    ],
+    "why": "عبارة رأي واحدة تكفي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "It depends ____ the weather.",
+    "answers": [
+     "on"
+    ],
+    "why": "يأتي on بعد depend."
+   },
+   {
+    "kind": "re",
+    "ask": "اربطهما بـ On the other hand",
+    "given": "Trains are fast. Trains are expensive.",
+    "answers": [
+     "Trains are fast. On the other hand, they are expensive.",
+     "Trains are fast. On the other hand, they're expensive."
+    ],
+    "why": "الوجه الآخر."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: في رأيي السفر وحدك أفضل.",
+    "given": "",
+    "answers": [
+     "In my opinion, traveling alone is better.",
+     "In my opinion, it is better to travel alone.",
+     "In my opinion, it's better to travel alone."
+    ],
+    "why": "traveling اسم هنا."
+   },
+   {
+    "kind": "re",
+    "ask": "أضف سببًا بـ because",
+    "given": "I prefer paper books. My eyes don't get tired.",
+    "answers": [
+     "I prefer paper books because my eyes don't get tired."
+    ],
+    "why": "رأي بلا سبب لا يقنع."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 45-130",
+    "ar": "من 45 إلى 130 كلمة"
+   },
+   {
+    "test": "has on the one hand / some people",
+    "ar": "الوجه الأول"
+   },
+   {
+    "test": "has on the other hand / others / however",
+    "ar": "الوجه الثاني"
+   },
+   {
+    "test": "has in my opinion / i think / i believe / for me",
+    "ar": "رأيك"
+   },
+   {
+    "test": "has because",
+    "ar": "سبب الرأي"
+   }
+  ],
+  "task": "هل الأفضل أن تدرس في البيت أم في مقهى أو مكتبة؟ اذكر حجة لكل طرف ثم رأيك."
+ },
+ "log": []
+}

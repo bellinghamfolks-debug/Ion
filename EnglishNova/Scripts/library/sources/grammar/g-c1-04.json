@@ -1,0 +1,238 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "The rise in prices: nominalization",
+  "titleAr": "تحويل الفعل إلى اسم",
+  "explain": [
+   "تعتمد اللغة الرسمية على الأسماء: Prices rose sharply, and this worried people → The sharp rise in prices worried people. جملتان صارتا واحدة، والاسم الجديد صار موضوعًا يمكن مناقشته.",
+   "انتبه إلى حرف الجر بعد الاسم: rise in، decision to، failure to، lack of. ولا تبالغ، فكثرة الأسماء تجعل النص ثقيلًا. الفعل أوضح في الرسائل والمحادثة."
+  ],
+  "forms": [
+   {
+    "form": "فعل → اسم",
+    "when": "decide → decision, fail → failure"
+   },
+   {
+    "form": "ظرف → صفة",
+    "when": "rose sharply → a sharp rise"
+   },
+   {
+    "form": "اسم + حرف جر",
+    "when": "an increase in, a need for"
+   },
+   {
+    "form": "make / give / take + اسم",
+    "when": "make a decision, give a response"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The arrival of the railway changed the town.",
+    "ar": "غيّر وصول السكة الحديدية البلدة."
+   },
+   {
+    "en": "Her refusal to comment made things worse.",
+    "ar": "زاد رفضها التعليق الأمور سوءًا."
+   },
+   {
+    "en": "There has been a slight improvement in air quality.",
+    "ar": "حدث تحسن طفيف في جودة الهواء."
+   },
+   {
+    "en": "His failure to reply cost us the contract.",
+    "ar": "كلفنا عدم رده العقد."
+   },
+   {
+    "en": "A lack of sleep affects judgment.",
+    "ar": "قلة النوم تؤثر في الحكم على الأمور."
+   },
+   {
+    "en": "The discovery of the letters surprised historians.",
+    "ar": "فاجأ اكتشاف الرسائل المؤرخين."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "The rise of prices worried people.",
+    "right": "The rise in prices worried people.",
+    "whyAr": "rise in لما يزيد مقداره."
+   },
+   {
+    "wrong": "They made a decision of leaving.",
+    "right": "They made a decision to leave.",
+    "whyAr": "بعد decision تأتي to مع الفعل."
+   },
+   {
+    "wrong": "There was sharply increase.",
+    "right": "There was a sharp increase.",
+    "whyAr": "مع الاسم صفة لا ظرف."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which version suits a formal report?",
+    "choices": [
+     "The closure of the factory led to 200 job losses.",
+     "They shut the factory and 200 people got fired.",
+     "Closing factory made 200 people jobless, sadly."
+    ],
+    "answer": "The closure of the factory led to 200 job losses.",
+    "why": "أسماء بدل الأفعال وبلا عامية."
+   },
+   {
+    "q": "a dramatic fall ____ temperature",
+    "choices": [
+     "in",
+     "of the",
+     "on"
+    ],
+    "answer": "in",
+    "why": "الهبوط في مقدار الشيء: fall in."
+   },
+   {
+    "q": "The noun from \"refuse\" is ____.",
+    "choices": [
+     "refusal",
+     "refusement",
+     "refusion"
+    ],
+    "answer": "refusal",
+    "why": "refuse ثم refusal."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حول الفعل إلى اسم وابدأ بـ There was",
+    "given": "The number of visitors dropped suddenly.",
+    "answers": [
+     "There was a sudden drop in the number of visitors.",
+     "There was a sudden drop in visitors.",
+     "There was a sudden drop in visitor numbers."
+    ],
+    "why": "الظرف يصبح صفة."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما وابدأ بـ The discovery",
+    "given": "Oil was discovered. It changed the country.",
+    "answers": [
+     "The discovery of oil changed the country."
+    ],
+    "why": "discover ثم discovery."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما وابدأ بـ His refusal",
+    "given": "He refused to sign. This delayed the project.",
+    "answers": [
+     "His refusal to sign delayed the project."
+    ],
+    "why": "بعد refusal تأتي to."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ made a decision",
+    "given": "They decided to close early.",
+    "answers": [
+     "They made a decision to close early."
+    ],
+    "why": "بعد decision تأتي to."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما وابدأ بـ The company's failure",
+    "given": "The company failed to respond. This angered customers.",
+    "answers": [
+     "The company's failure to respond angered customers."
+    ],
+    "why": "بعد failure تأتي to."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "There is a growing need of cheap housing.",
+    "answers": [
+     "There is a growing need for cheap housing."
+    ],
+    "why": "الحاجة إلى شيء: need for."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "We saw a gradually improvement in sales.",
+    "answers": [
+     "We saw a gradual improvement in sales."
+    ],
+    "why": "صفة قبل الاسم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل باسم من lose",
+    "given": "The ____ of his job hit him hard.",
+    "answers": [
+     "loss"
+    ],
+    "why": "lose ثم loss."
+   },
+   {
+    "kind": "re",
+    "ask": "اكتبها بفعل بدل الاسم لتصير أوضح، وابدأ بـ Please",
+    "given": "Please make an assessment of the damage.",
+    "answers": [
+     "Please assess the damage."
+    ],
+    "why": "الفعل أقصر وأوضح في الرسائل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The report blames a lack ____ training.",
+    "answers": [
+     "of"
+    ],
+    "why": "نقص شيء: lack of."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "حول الفعل إلى اسم وابدأ بـ There has been",
+    "given": "Demand has increased slightly.",
+    "answers": [
+     "There has been a slight increase in demand."
+    ],
+    "why": "الزيادة في مقدار الشيء: increase in."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما وابدأ بـ Her sudden departure",
+    "given": "She departed suddenly. It shocked everyone.",
+    "answers": [
+     "Her sudden departure shocked everyone."
+    ],
+    "why": "depart ثم departure."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The analyze of the data took a month.",
+    "answers": [
+     "The analysis of the data took a month.",
+     "Analyzing the data took a month."
+    ],
+    "why": "analyze فعل وanalysis اسم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل باسم من grow",
+    "given": "The city has seen rapid ____ since 2010.",
+    "answers": [
+     "growth"
+    ],
+    "why": "grow ثم growth."
+   }
+  ]
+ },
+ "log": []
+}

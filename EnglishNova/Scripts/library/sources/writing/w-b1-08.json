@@ -1,0 +1,130 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "An email to a team",
+  "titleAr": "رسالة إلى فريق العمل",
+  "goalAr": "تكتب رسالة يعرف كل قارئ بعدها ما عليه",
+  "plan": [
+   "الخبر في أول سطر",
+   "من يفعل ماذا ومتى",
+   "أين يسألون"
+  ],
+  "phrases": [
+   {
+    "en": "has been moved to",
+    "ar": "نُقل إلى"
+   },
+   {
+    "en": "Before then",
+    "ar": "قبل ذلك"
+   },
+   {
+    "en": "Could you",
+    "ar": "هل يمكنك"
+   },
+   {
+    "en": "If the new time",
+    "ar": "إذا كان الوقت الجديد"
+   }
+  ],
+  "good": [
+   "Subject: Team meeting moved to Tuesday, 10:00",
+   "Hi all,",
+   "This week's meeting has been moved to Tuesday at ten because the client can only join then. The room and the link are the same.",
+   "Before then, I need two things. Petra: could you send everyone the March figures by Monday noon? Adel: could you check whether the projector works? We had trouble with it last time.",
+   "If the new time is impossible for you, tell me today so that I can record the meeting.",
+   "Thanks,",
+   "Samia"
+  ],
+  "weak": [
+   "Hi, I hope you are all fine and enjoying the nice weather. As you know we have a meeting every week. There were some changes and the client called and we discussed it and it will not be Sunday maybe Tuesday. We also need some figures and the projector should be checked. Regards"
+  ],
+  "differences": [
+   "في الضعيف الخبر مدفون في السطر الثالث ومعه maybe. الجيد يضعه في سطر الموضوع.",
+   "«the projector should be checked» لن يفحصه أحد. اسم الشخص يجعل المهمة مهمته.",
+   "حُذف الكلام عن الطقس. الرسالة القصيرة احترام لوقت القارئ."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "حدد المسؤول: Adel",
+    "given": "The door should be locked at six.",
+    "answers": [
+     "Adel, could you lock the door at six?",
+     "Adel, please lock the door at six.",
+     "Adel: could you lock the door at six?",
+     "Adel, can you lock the door at six?"
+    ],
+    "why": "اسم وفعل ووقت."
+   },
+   {
+    "kind": "re",
+    "ask": "اكتبها بالمبني للمجهول",
+    "given": "We have moved the training to May.",
+    "answers": [
+     "The training has been moved to May."
+    ],
+    "why": "المهم الموعد لا من غيّره."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Please send me the file ____ Monday noon.",
+    "answers": [
+     "by",
+     "before"
+    ],
+    "why": "آخر موعد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: إذا كان الوقت لا يناسبك فأخبرني اليوم.",
+    "given": "",
+    "answers": [
+     "If the time doesn't suit you, tell me today.",
+     "If the time doesn't work for you, tell me today.",
+     "If the time doesn't suit you, let me know today.",
+     "If the time doesn't work for you, let me know today.",
+     "If the time doesn't suit you, please let me know today."
+    ],
+    "why": "باب للاعتذار."
+   },
+   {
+    "kind": "re",
+    "ask": "اكتب سطر موضوع للخبر",
+    "given": "The office will be closed on Thursday.",
+    "answers": [
+     "Office closed on Thursday",
+     "Office closed Thursday",
+     "The office is closed on Thursday",
+     "Office closed on Thursday."
+    ],
+    "why": "الموضوع هو الخبر."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 60-150",
+    "ar": "من 60 إلى 150 كلمة"
+   },
+   {
+    "test": "has subject",
+    "ar": "فيها سطر موضوع"
+   },
+   {
+    "test": "has could you / please",
+    "ar": "المهام بطلب واضح"
+   },
+   {
+    "test": "has by",
+    "ar": "لكل مهمة آخر موعد"
+   },
+   {
+    "test": "none hope you are / as you know / maybe",
+    "ar": "لا مقدمات ولا تردد"
+   }
+  ],
+  "task": "سينتقل اجتماع الفريق من الأحد إلى الثلاثاء، وتحتاج من زميلين شيئين قبله. اكتب الرسالة."
+ },
+ "log": []
+}

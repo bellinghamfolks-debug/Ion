@@ -1,0 +1,125 @@
+{
+ "doc": {
+  "level": "B2",
+  "title": "Putting it in your own words",
+  "titleAr": "إعادة الصياغة",
+  "goalAr": "تعيد صياغة جملة صعبة دون نسخ أو تحريف",
+  "plan": [
+   "افهم الفكرة وأغلق النص",
+   "غيّر البناء أولًا ثم الكلمات",
+   "قارن بالأصل: هل بقي المعنى كاملًا؟"
+  ],
+  "phrases": [
+   {
+    "en": "In other words",
+    "ar": "بعبارة أخرى"
+   },
+   {
+    "en": "To put it simply",
+    "ar": "بعبارة بسيطة"
+   },
+   {
+    "en": "the mere expectation of",
+    "ar": "مجرد توقع"
+   },
+   {
+    "en": "Think of",
+    "ar": "فكّر في"
+   }
+  ],
+  "good": [
+   "The mere expectation of being interrupted seems to reduce the depth of people's thinking, whether or not an interruption actually comes.",
+   "To put it simply, if you think the phone might ring, half your brain is already answering it.",
+   "Think of a parent working beside a sleeping baby. The house is silent, the baby does not wake, and yet at the end of the hour the page is almost empty. In other words, the waiting itself costs something."
+  ],
+  "weak": [
+   "People who expect that they will be interrupted think less deeply, even if nobody interrupts them. People who are waiting to be interrupted don't think deeply. Interruption is bad for thinking."
+  ],
+  "differences": [
+   "الجملة الأولى في الضعيف نسخة مترجمة حرفيًا، والثالثة غيرت المعنى: المشكلة في التوقع لا في المقاطعة.",
+   "الجيد غيّر البناء: صار التوقع فاعلًا للجملة.",
+   "المثال الجيد يحافظ على شرط الفكرة: لم يستيقظ الطفل."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "غيّر البناء: ابدأ بـ The mere",
+    "given": "Just thinking about food makes me hungry.",
+    "answers": [
+     "The mere thought of food makes me hungry."
+    ],
+    "why": "the mere مع اسم."
+   },
+   {
+    "kind": "re",
+    "ask": "قلها بكلمات أبسط وابدأ بـ In other words",
+    "given": "The proposal was met with considerable resistance.",
+    "answers": [
+     "In other words, many people were against the proposal.",
+     "In other words, many people were against it.",
+     "In other words, a lot of people were against it.",
+     "In other words, many people didn't like the proposal.",
+     "In other words, many people opposed the proposal.",
+     "In other words, many people did not like it.",
+     "In other words, a lot of people didn't like the proposal."
+    ],
+    "why": "المعنى بكلام يومي."
+   },
+   {
+    "kind": "re",
+    "ask": "قل المعنى نفسه بلا نفي",
+    "given": "It isn't impossible.",
+    "answers": [
+     "It is possible.",
+     "It's possible."
+    ],
+    "why": "نفيان يساويان إثباتًا."
+   },
+   {
+    "kind": "fix",
+    "ask": "هذه الصياغة غيرت معنى Few students attended. صححها",
+    "given": "Many students stayed away, but some attended.",
+    "answers": [
+     "Not many students attended.",
+     "Only a few students attended.",
+     "Not many students came.",
+     "Only a few students came."
+    ],
+    "why": "few تعني عددًا قليلًا."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "To ____ it simply, we ran out of money.",
+    "answers": [
+     "put"
+    ],
+    "why": "التعبير الثابت to put it simply."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 60-160",
+    "ar": "من 60 إلى 160 كلمة"
+   },
+   {
+    "test": "has in other words / to put it simply / that is",
+    "ar": "أداة إعادة الصياغة"
+   },
+   {
+    "test": "has think of / imagine / for example / take",
+    "ar": "فيها مثال"
+   },
+   {
+    "test": "none is bad for",
+    "ar": "لم يتغير المعنى إلى حكم عام"
+   },
+   {
+    "test": "self",
+    "ar": "كتبت من الفهم والنص مغلق"
+   }
+  ],
+  "task": "خذ هذه الفكرة: «الأشخاص الذين يتوقعون أن يُقاطَعوا يفكرون بعمق أقل، حتى لو لم يقاطعهم أحد». اشرحها بالإنجليزية بثلاث طرق: جملة رسمية، وجملة لصديق، ومثال."
+ },
+ "log": []
+}

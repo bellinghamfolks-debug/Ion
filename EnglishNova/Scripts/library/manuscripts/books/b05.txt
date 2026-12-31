@@ -9,7 +9,7 @@ Hannah: That's a lovely idea. Who's on the tape? | فكرة جميلة. من ف�
 Mr. Cole: All of us. My parents, my sister and me. It was the last party we had in that house. | كلنا. والداي وأختي وأنا. كان آخر حفل لنا في ذلك البيت.
 Hannah: Why the last one? | ولماذا الأخير؟
 Mr. Cole: There was a robbery that night, and my father lost everything. It doesn't matter now. | وقعت سرقة تلك الليلة، وخسر أبي كل شيء. لم يعد ذلك يهم الآن.
-Hannah: He said that it didn't matter, but his voice went up at the end. Voices do that when something matters a lot. | قال إن الأمر لا يهم، لكن صوته ارتفع في النهاية. هكذا تفعل الأصوات حين يكون الأمر مهمًا جدًا.
+Hannah: He said that it didn't matter, but his voice rose at the end. Voices often do that when something matters. | قال إن الأمر لا يهم، لكن صوته ارتفع في النهاية. كثيرًا ما تفعل الأصوات ذلك حين يكون الأمر مهمًا.
 Theo: Shall I put it on the machine? | هل أضعه على الجهاز؟
 Hannah: That's Theo, my assistant. He reads the labels, and I do the listening. | هذا ثيو مساعدي. يقرأ هو الملصقات وأتولى أنا الإصغاء.
 Hannah: We played the first minute. A little girl was laughing, a dog was barking, and somebody dropped a glass. | شغلنا الدقيقة الأولى. كانت طفلة تضحك وكلب ينبح وأحدهم أسقط كأسًا.
@@ -42,13 +42,13 @@ Hannah: And then the clock stopped. | ثم توقفت الساعة.
 Theo: Maybe it broke. | ربما تعطلت.
 Hannah: That's what I thought. But forty seconds later, it started again, and it was softer. | هذا ما ظننته. لكنها بعد أربعين ثانية عادت، وكان صوتها أخفت.
 Theo: Softer? How does a clock get softer? | أخفت؟ كيف يخفت صوت ساعة؟
-Hannah: It doesn't, unless something is standing between it and the microphone. | لا يخفت إلا إذا وقف شيء بينها وبين الميكروفون.
+Hannah: It doesn't, as a rule. Something may be standing between it and the microphone. | لا يخفت في العادة. ربما وقف شيء بينها وبين الميكروفون.
 Theo: Hannah, the hair on my arms is standing up. | هانا، شعر ذراعي واقف.
 Hannah: Someone came into that room while the family was outside. And look what the dog did. | دخل أحدهم تلك الغرفة والعائلة في الخارج. وانظر ماذا فعل الكلب.
 Theo: I didn't hear the dog. | لم أسمع الكلب.
 Hannah: No. That's the interesting part. Rex barked at everyone that evening, and he didn't bark at this person. | صحيح. وهذا هو المثير للاهتمام. نبح ركس على الجميع تلك الليلة، ولم ينبح على هذا الشخص.
 ?How does Hannah know that the clock is big?|by its slow, deep sound|by Mr. Cole's description|by a photograph of the room|قالت إن صوتها بطيء وعميق.
-?What made the clock sound softer?|Someone stood in front of it.|The battery was weak.|The tape was damaged.|وقف شيء بينها وبين الميكروفون.
+?What does Hannah think made the clock sound softer?|Someone stood in front of it.|The battery was weak.|The tape was damaged.|رجحت أن شيئًا وقف بينها وبين الميكروفون.
 ?What does the dog's silence suggest?|He knew the person.|He was asleep in the garden.|He was afraid of fireworks.|نبح على الجميع إلا هذا الشخص، إذن كان يعرفه.
 +candles|شموع
 +fireworks|ألعاب نارية
@@ -100,10 +100,10 @@ Frank: You think that I took the money. | تظن أنني أخذت المال.
 Mr. Cole: You were in the room! | كنت في الغرفة!
 Frank: I was. But listen again, boy. Ask your friend here what she doesn't hear. | كنت فيها. لكن استمع مرة أخرى يا بني. اسأل صديقتك هذه عما لا تسمعه.
 Hannah: I played it once more, and I felt my face go hot, because he was right. | شغلته مرة أخرى وشعرت بوجهي يحمر، لأنه كان على حق.
-Hannah: There was no drawer. There was no key, no metal, no paper. He had come in, stood by the clock and left. | لم يكن هناك درج. لا مفتاح ولا معدن ولا ورق. دخل ووقف عند الساعة ثم غادر.
-Frank: The safe was already empty when I got there. I came to put money in it, not to take it out. | كانت الخزنة فارغة حين وصلت. جئت لأضع فيها مالًا لا لآخذه منها.
+Hannah: I heard no drawer slide open, no key turn, no paper rustle. All I could place were his steps by the clock. | لم أسمع درجًا يُفتح ولا مفتاحًا يدور ولا حفيف ورق. كل ما استطعت تحديده كان وقع خطواته قرب الساعة.
+Frank: There was no money in the safe when I got there. I came to put money in it, not to take it out. | لم يكن في الخزنة مال حين وصلت. جئت لأضع فيها مالًا لا لآخذه منها.
 ?How does Hannah recognize Frank?|by the way he walks|by the smell of the shop|by his laugh|سمعت الإيقاع نفسه: خطوة، خطوة، خدش.
-?What important sound is missing from the tape?|the safe being opened|the clock on the wall|the family in the garden|لا صوت درج ولا مفتاح ولا مال.
+?What important sound is missing from the tape?|the safe being opened|the clock on the wall|the family in the garden|لم تسمع هانا صوت فتح الخزنة، ثم اتضح أنها كانت مفتوحة أصلًا.
 ?What does Frank say he wanted to do?|to give money|to steal a clock|to surprise Anna|قال إنه جاء ليضع المال لا ليأخذه.
 +trusted|يثق
 +rhythm|إيقاع

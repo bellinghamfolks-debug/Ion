@@ -1,0 +1,392 @@
+@w-b1-01|B1|A complaint that gets results|شكوى تحل المشكلة|تكتب شكوى بحقائق وطلب واضح وموعد
+T: اشتريت سماعة وتعطلت بعد أسبوعين، والمتجر لا يرد. اكتب شكوى تطلب فيها حلًا محددًا.
+O: رقم الطلب والتاريخ والمنتج
+O: ماذا حدث وماذا فعلت أنت
+O: ماذا تريد: استبدال أو مبلغك
+O: متى تنتظر الرد
+*I'm writing about|أكتب بخصوص
+*After only two weeks|بعد أسبوعين فقط
+*I would like|أود
+*I look forward to|أتطلع إلى
+G: Dear Customer Service,
+G: I'm writing about order 48213, a pair of headphones that I bought on 3 March. After only two weeks, the left side stopped working. I tried a different cable and a different phone, but nothing changed. I sent you two messages last week and have not received an answer.
+G: I would like you to replace the headphones or return my money. The guarantee is for one year, so I believe this is covered. I have attached the receipt and a short recording of the problem.
+G: I look forward to hearing from you by Friday, 28 March.
+G: Yours faithfully,
+G: Nabil Saad
+B: Your headphones are terrible and your company is a joke. I bought them and they broke. I wrote many times and nobody answers. I will tell everyone about you. I want my money NOW.
+D: الضعيف بلا رقم طلب ولا تاريخ، فلا يستطيع الموظف أن يبدأ حتى لو أراد.
+D: الجيد يمنع الرد المعتاد «هل جربت سلكًا آخر؟» لأنه ذكر ما جربه.
+D: موعد الرد محدد، والتهديد غائب. الشكوى الهادئة أصعب في التجاهل.
+>re|اجعلها مهذبة وابدأ بـ I would like|Give me my money back.|I would like my money back. / I would like you to return my money. / I would like a refund. / I would like to get my money back. / I would like you to give me my money back.|طلب واضح بلا أمر.
+>re|احذف الرأي وأبقِ الحقيقة|The terrible blender stopped working on Monday.|The blender stopped working on Monday.|الحقائق أقوى من الصفات.
+>fix|صحح الجملة|I have sent you an email last week.|I sent you an email last week.|وقت محدد بالماضي البسيط.
+>tr|ترجم: أرفقت الفاتورة.||I have attached the receipt. / I've attached the receipt. / I have attached the invoice. / I've attached the invoice. / I attached the receipt.|مرفق مع رسالتك.
+>fill|أكمل بصيغة hear|I look forward to ____ from you.|hearing|بعد to هنا ing.
+K: words 80-170|من 80 إلى 170 كلمة
+K: has i would like / i'd like / i am requesting|طلبت شيئًا محددًا
+K: has order / receipt / bought|ذكرت بيانات الشراء
+K: none terrible / joke / worst|لا إهانات
+K: self|فيها رقم وتاريخ وموعد للرد
+@w-b1-02|B1|Advice to a friend|نصيحة لصديق|تكتب رسالة ودية فيها تعاطف ثم اقتراحات
+T: كتب لك صديق أنه انتقل إلى مدينة جديدة ولا يعرف أحدًا ويشعر بالوحدة. رد عليه.
+O: أظهر أنك فهمت شعوره
+O: موقف مشابه مررت به إن وجد
+O: اقتراحان عمليان
+O: وعد أو سؤال في الختام
+*I'm sorry to hear|يؤسفني أن أسمع
+*If I were you|لو كنت مكانك
+*Why don't you|لمَ لا
+*Let me know how|أخبرني كيف
+G: Hi Idris,
+G: Thanks for your message. I'm sorry to hear that the evenings are so long. When I moved to Leeds, I ate dinner with the radio for a month, so I know a little about it.
+G: If I were you, I'd choose one café and go there at the same time every day. It sounds silly, but by the second week people start to nod at you, and by the third you know somebody's name. And why don't you join that chess club you mentioned? You don't have to be good at it. You only have to turn up.
+G: Let me know how it goes. I'm free on Sunday if you want to talk properly.
+G: Take care,
+G: Hassan
+B: Hi. Don't be sad. You must go out and you must make friends and you must do sport. Everything will be OK. Life is like that. Bye.
+D: must ثلاث مرات تجعل النصيحة أوامر. If I were you وWhy don't you تجعلانها اقتراحات.
+D: «Don't be sad» يلغي شعوره. «I'm sorry to hear» يعترف به.
+D: النصيحة في الجيد صغيرة ويمكن تنفيذها غدًا: مقهى واحد في وقت واحد.
+>re|حولها إلى نصيحة بـ If I were you|You must see a doctor.|If I were you, I'd see a doctor. / If I were you, I would see a doctor.|نصيحة لا أمر.
+>re|حولها إلى اقتراح بـ Why don't you|Call your sister.|Why don't you call your sister?|سؤال يحمل اقتراحًا.
+>fix|صحح الجملة|If I were you, I will take a break.|If I were you, I would take a break. / If I were you, I'd take a break.|would في النتيجة.
+>tr|ترجم: يؤسفني أن أسمع ذلك.||I'm sorry to hear that. / I am sorry to hear that. / I'm so sorry to hear that.|تعاطف.
+>fill|أكمل بكلمة واحدة|Have you ____ about joining a gym?|thought|اقتراح لطيف.
+K: words 80-180|من 80 إلى 180 كلمة
+K: has sorry to hear / must be hard / i understand / i know how|اعترفت بشعوره
+K: has if i were you / why don't you / how about / have you thought / you could|اقتراحات لا أوامر
+K: none you must / don't be sad|لا أوامر ولا تقليل من شعوره
+K: self|يمكنه أن ينفذ اقتراحًا واحدًا هذا الأسبوع
+@w-b1-03|B1|A story with a before|قصة لها ما قبلها|ترجع بالزمن داخل القصة بـ had
+T: احكِ عن يوم سار فيه كل شيء بعكس ما خططت. ارجع مرة واحدة على الأقل إلى ما وقع قبل ذلك.
+O: ابدأ من منتصف الأحداث
+O: ارجع بـ had لتشرح السبب
+O: عد إلى القصة وأكملها
+O: خاتمة قصيرة
+*had already left|كان قد غادر
+*I realized that|أدركت أن
+*By the time|حين
+*after all|في النهاية رغم كل شيء
+G: The taxi stopped in front of a dark building, and I realized that something was wrong. My cousin's wedding was supposed to be here. I had bought a suit, wrapped a gift, and practiced a short speech in the shower. By the time I found the invitation in my pocket, the taxi had already left.
+G: I read the date twice. The wedding had been the night before. For a minute I just stood there in my new shoes. Then a guard came out and asked if I was looking for the leftovers. The kitchen had kept some food for the staff. So I gave my speech after all, to four waiters and a cook, and they clapped very politely.
+B: My cousin had a wedding. I bought a suit and I wrapped a gift and I took a taxi. I arrived and there was nobody. The wedding was yesterday. I was sad. I went home.
+D: الجيد يبدأ من لحظة التوتر، ثم يرجع بـ had ليشرح. الضعيف يسرد بالترتيب فيموت التشويق.
+D: The wedding had been the night before: في القصة لا نقول yesterday بل the night before.
+D: «in my new shoes» تفصيل صغير يحمل الشعور بدل «I was sad».
+>re|ابدأها بـ By the time واستعمل had|I arrived. The guests went home before that.|By the time I arrived, the guests had gone home. / By the time I arrived, the guests had already gone home.|الأسبق بـ had.
+>fix|صحح الجملة كما تُكتب في قصة ماضية|I was tired because I didn't sleep the night before.|I was tired because I hadn't slept the night before. / I was tired because I had not slept the night before.|قلة النوم أسبق.
+>fill|أكمل بصيغة forget|He reached the door and realized he ____ his keys.|had forgotten|النسيان أسبق.
+>tr|ترجم: ليتني قرأت البطاقة.||If only I had read the card. / If only I had read the card! / I wish I had read the card. / If only I'd read the card.|ندم.
+>re|غيّر yesterday وtoday كما تناسب قصة ماضية|The shop was closed yesterday, but it is open today.|The shop had been closed the day before, but it was open that day. / The shop had been closed the day before, but that day it was open. / The shop had been closed the previous day, but it was open that day.|تتحول كلمات الوقت مع القصة.
+K: words 90-200|من 90 إلى 200 كلمة
+K: has had|رجعت بالزمن بـ had
+K: has by the time / when / as soon as / before|ربطت الأحداث
+K: none yesterday / i was sad / i was happy|أظهرت الشعور بدل أن تسميه
+K: self|لا تبدأ القصة من لحظة الاستيقاظ
+@w-b1-04|B1|A short cover letter|رسالة تقديم لوظيفة|تربط خبرتك بما يطلبه الإعلان
+T: إعلان: مركز خدمة عملاء يطلب موظفين يجيدون لغتين ويعملون من البيت. اكتب رسالة تقديم.
+O: الوظيفة ومصدر الإعلان
+O: مطلب من الإعلان ودليلك عليه، مرتين
+O: لماذا هذه الشركة
+O: الخطوة التالية
+*I'm applying for|أتقدم إلى
+*In my current job|في عملي الحالي
+*I am comfortable with|أجيد
+*I would welcome the chance|يسعدني أن تتاح لي الفرصة
+G: Dear Ms. Okafor,
+G: I'm applying for the bilingual support position on your website. In my current job at a travel agency, I answer about forty calls a day in Arabic and English, and last year I trained three new colleagues.
+G: Your ad asks for people who can work alone. For two years I have worked from home on Fridays, and my average answer time is the same as in the office. I am comfortable with a screen reader and with typing while I listen, so I don't keep customers waiting.
+G: I use your app myself, and I like how quickly your team replies. I would welcome the chance to discuss the job, and I can start in June.
+G: Yours sincerely,
+G: Maha Farouk
+B: Dear Sir, I want to work in your company because it is a famous company. I am hardworking, honest, smart, friendly and I learn fast. I speak two languages. I hope you accept me. Thank you.
+D: خمس صفات متتابعة بلا دليل لا قيمة لها. رقم واحد مثل forty calls يكفي.
+D: الجيد يقرأ الإعلان ويجيب عنه نقطة بنقطة.
+D: ذكر قارئ الشاشة هنا معلومة مهنية تدل على مهارة، لا اعتذار.
+D: Yours sincerely مع اسم معروف، وYours faithfully مع Dear Sir or Madam.
+>re|استبدل الصفة بدليل: دربت خمسة متطوعين|I am a good leader.|I trained five volunteers. / I have trained five volunteers. / I've trained five volunteers.|الدليل بدل الصفة.
+>fix|صحح الجملة|I'm applying to the job of driver.|I'm applying for the job of driver. / I'm applying for the driver job. / I am applying for the job of driver.|apply for وظيفة.
+>tr|ترجم: في عملي الحالي أساعد العملاء بالهاتف.||In my current job, I help customers by phone. / In my current job I help customers by phone. / In my current job, I help customers on the phone. / In my current job, I help customers over the phone.|دليل من الواقع.
+>fill|أكمل بحرف الجر|I am comfortable ____ numbers.|with|يأتي with بعد comfortable.
+>re|اختم بجملة رسمية بدل هذه، وابدأ بـ I look forward|I hope you accept me.|I look forward to hearing from you. / I look forward to meeting you. / I look forward to your reply.|ثقة لا رجاء.
+K: words 90-190|من 90 إلى 190 كلمة
+K: has applying for / apply for|حددت الوظيفة
+K: has years / year / day / customers / clients|فيها دليل ملموس
+K: none hardworking / famous / accept me / dear sir|لا عبارات محفوظة
+K: has sincerely / faithfully / regards|ختام رسمي
+@w-b1-05|B1|My opinion, and why you may disagree|رأيي وما قد تقوله ضده|تذكر الاعتراض وترد عليه
+T: هل يجب أن تُمنع الهواتف في المدارس؟ اكتب رأيك واذكر أقوى اعتراض عليه ورد عليه.
+O: رأيك في جملة
+O: سببان
+O: الاعتراض الأقوى
+O: ردك ثم خاتمة
+*I believe that|أعتقد أن
+*Some people argue that|يرى بعضهم أن
+*That is true, but|هذا صحيح، لكن
+*For these reasons|لهذه الأسباب
+G: I believe that phones should stay in school bags during lessons, but not be banned from schools. A phone on the desk pulls the eyes away even when it is silent, and teachers spend too much time asking students to put it down.
+G: Some people argue that a complete ban would be simpler. That is true, but it would also hurt the students who need a phone to learn. A blind student may use one to read the board, and a new arrival may use one to understand a word. A rule that ignores them is simple only for the person who wrote it.
+G: For these reasons, I would keep the phones and change the habit: bags closed, unless the lesson needs them open.
+B: In my opinion phones are bad in school. Phones are bad because students play. Some people say phones are good but they are wrong. So phones should be banned in all schools in the world.
+D: «they are wrong» ليست ردًا. الجيد يعترف بما في الاعتراض من صواب ثم يبين حدوده.
+D: مثال الطالب الكفيف والطالب الجديد يجعل الحجة ملموسة.
+D: الخاتمة تقترح قاعدة عملية بدل تكرار الرأي.
+>re|اذكرها كرأي لغيرك وابدأ بـ Some people argue that|Homework is useless.|Some people argue that homework is useless.|تنقل الرأي ولا تتبناه.
+>re|اعترف ثم رد: اربطهما بـ That is true, but|Buses are slow. They are cheaper than cars.|That is true, but they are cheaper than cars. / Buses are slow. That is true, but they are cheaper than cars.|اعتراف ثم رد.
+>fix|صحح الجملة|I am agree with this idea.|I agree with this idea.|agree فعل، فلا am.
+>tr|ترجم: لهذه الأسباب أؤيد الخطة.||For these reasons, I support the plan. / For these reasons I support the plan.|خاتمة.
+>fill|أكمل بكلمة واحدة|Schools ____ teach first aid.|should / must|رأي بالتوصية.
+K: words 90-190|من 90 إلى 190 كلمة
+K: has i believe / in my opinion / i think / in my view|رأيك واضح
+K: has some people / others|ذكرت الاعتراض
+K: has but / however|رددت عليه
+K: none they are wrong / in the world|لا تعميم ولا إسكات
+@w-b1-06|B1|How it is made|كيف يُصنع؟|تصف عملية بالمبني للمجهول
+T: صف كيف يُصنع شيء من بلدك: خبز أو عطر أو سجاد أو تمر معلب. ركز على الخطوات لا على العامل.
+O: ما الشيء ومن أين يبدأ
+O: أربع خطوات بالمبني للمجهول
+O: تفصيل قد يفاجئ القارئ
+*is made from|يُصنع من
+*are left in the dark|تُترك في الظلام
+*turns back into|يعود إلى
+*Once|ما إن
+G: Rose water is made from flowers that are picked before sunrise, while the oil is still inside them. The petals are weighed, and then they are poured into a large copper pot with clean water. The pot is closed and heated slowly for several hours. The steam travels through a pipe, where it is cooled, and it turns back into water with the smell of the flowers in it.
+G: Once the bottles are filled, they are left in the dark for a few weeks. What surprises most visitors is the arithmetic: a bag of petals as heavy as a small child gives only a few bottles.
+B: They take the flowers and they put them in the pot and they put water and they heat it. Then they put it in bottles. They sell it. It smells good.
+D: they تتكرر سبع مرات ولا تعني أحدًا محددًا. المبني للمجهول يبقي الضوء على الورد.
+D: أفعال دقيقة: picked, weighed, poured, cooled بدل put أربع مرات.
+D: التفصيل الأخير يعطي القارئ شيئًا يحكيه لغيره.
+>re|حولها إلى المبني للمجهول|They wash the dates by hand.|The dates are washed by hand.|الضوء على التمر.
+>re|حولها إلى المبني للمجهول|Workers cut the wool in spring.|The wool is cut in spring.|لا يهم من.
+>fix|صحح الجملة|The bread is bake for ten minutes.|The bread is baked for ten minutes.|التصريف الثالث.
+>fill|أكمل بصيغة leave|The clay pots are ____ in the sun for two days.|left|leave ثم left.
+>re|ابدأها بـ Once|The water boils. Then the tea is added.|Once the water boils, the tea is added. / Once the water has boiled, the tea is added.|تتابع مباشر.
+K: words 70-170|من 70 إلى 170 كلمة
+K: has is made / are made / is produced / are produced / is prepared|بدأت بما يُصنع منه
+K: has then / once / after / before / finally|رتبت الخطوات
+K: none they take / they put|لا they مبهمة
+K: self|فيه تفصيل يفاجئ من لا يعرف
+@w-b1-07|B1|A fair summary|تلخيص أمين|تلخص نصًا بكلماتك دون رأيك
+T: اختر مقالة قرأتها هنا أو خبرًا سمعته، ولخصه في خمس جمل. لا تضف رأيك ولا تنسخ جملًا.
+O: المصدر والفكرة الرئيسية في الجملة الأولى
+O: نقطتان تدعمانها
+O: الخاتمة أو النتيجة
+O: راجع: هل تسلل رأيي؟
+*The article explains|تشرح المقالة
+*According to the writer|وفقًا للكاتب
+*The writer gives the example of|يضرب الكاتب مثالًا بـ
+*concludes that|يخلص إلى أن
+G: The article explains why many cities are planting trees along their busiest streets. According to the writer, a row of trees can lower the temperature of a pavement by several degrees, and drivers also tend to slow down when a street looks narrower. The writer gives the example of a neighborhood where residents chose the trees themselves and watered them in the first summer. Most of those trees survived, while half of the ones planted by the city did not. The article concludes that people look after what they have helped to choose.
+B: The article is about trees. I like trees very much and I think cities need them. Trees are important for our life. The article was interesting and I learned many things from it.
+D: بعد قراءة الضعيف لا نعرف ماذا قالت المقالة، بل نعرف أن الكاتب يحب الأشجار.
+D: عبارات مثل According to the writer تنسب الفكرة إلى صاحبها.
+D: المثال محفوظ في جملتين لأنه يحمل الفكرة، والتفاصيل الأخرى حُذفت.
+>re|انسبها إلى الكاتبة وابدأ بـ According to|Cities are getting louder. (the writer)|According to the writer, cities are getting louder.|تنسب الفكرة ولا تتبناها.
+>re|احذف الرأي وأبقِ المعلومة|The amazing report says that rents rose by five percent.|The report says that rents rose by five percent. / The report says rents rose by five percent.|amazing رأيك أنت.
+>fix|صحح الجملة|The article is talking about that people sleep less.|The article says that people sleep less. / The article explains that people sleep less. / The article says people sleep less. / The article is about people sleeping less.|say that أو about مع ing.
+>re|قلها بكلماتك في أقل من ثماني كلمات|A large number of the people who were interviewed did not have access to a car.|Many of the people interviewed had no car. / Many people interviewed did not have a car. / Many of the people interviewed didn't have a car. / Many interviewees did not have a car. / Many interviewees had no car.|الإيجاز بلا تغيير المعنى.
+>fill|أكمل بكلمة واحدة|The study ____ that naps improve memory.|concludes / suggests / shows / finds / found / concluded / suggested / showed|فعل ينقل النتيجة.
+K: words 60-150|من 60 إلى 150 كلمة
+K: has the article / the writer / the author / the report / according to|نسبت الأفكار إلى مصدرها
+K: none i think / i like / interesting / important|لا رأي لك
+K: has concludes / in conclusion / ends / result|ذكرت النتيجة
+K: self|يفهم الفكرة من لم يقرأ الأصل
+@w-b1-08|B1|An email to a team|رسالة إلى فريق العمل|تكتب رسالة يعرف كل قارئ بعدها ما عليه
+T: سينتقل اجتماع الفريق من الأحد إلى الثلاثاء، وتحتاج من زميلين شيئين قبله. اكتب الرسالة.
+O: الخبر في أول سطر
+O: من يفعل ماذا ومتى
+O: أين يسألون
+*has been moved to|نُقل إلى
+*Before then|قبل ذلك
+*Could you|هل يمكنك
+*If the new time|إذا كان الوقت الجديد
+G: Subject: Team meeting moved to Tuesday, 10:00
+G: Hi all,
+G: This week's meeting has been moved to Tuesday at ten because the client can only join then. The room and the link are the same.
+G: Before then, I need two things. Petra: could you send everyone the March figures by Monday noon? Adel: could you check whether the projector works? We had trouble with it last time.
+G: If the new time is impossible for you, tell me today so that I can record the meeting.
+G: Thanks,
+G: Samia
+B: Hi, I hope you are all fine and enjoying the nice weather. As you know we have a meeting every week. There were some changes and the client called and we discussed it and it will not be Sunday maybe Tuesday. We also need some figures and the projector should be checked. Regards
+D: في الضعيف الخبر مدفون في السطر الثالث ومعه maybe. الجيد يضعه في سطر الموضوع.
+D: «the projector should be checked» لن يفحصه أحد. اسم الشخص يجعل المهمة مهمته.
+D: حُذف الكلام عن الطقس. الرسالة القصيرة احترام لوقت القارئ.
+>re|حدد المسؤول: Adel|The door should be locked at six.|Adel, could you lock the door at six? / Adel, please lock the door at six. / Adel: could you lock the door at six? / Adel, can you lock the door at six?|اسم وفعل ووقت.
+>re|اكتبها بالمبني للمجهول|We have moved the training to May.|The training has been moved to May.|المهم الموعد لا من غيّره.
+>fill|أكمل بكلمة واحدة|Please send me the file ____ Monday noon.|by / before|آخر موعد.
+>tr|ترجم: إذا كان الوقت لا يناسبك فأخبرني اليوم.||If the time doesn't suit you, tell me today. / If the time doesn't work for you, tell me today. / If the time doesn't suit you, let me know today. / If the time doesn't work for you, let me know today. / If the time doesn't suit you, please let me know today.|باب للاعتذار.
+>re|اكتب سطر موضوع للخبر|The office will be closed on Thursday.|Office closed on Thursday / Office closed Thursday / The office is closed on Thursday / Office closed on Thursday.|الموضوع هو الخبر.
+K: words 60-150|من 60 إلى 150 كلمة
+K: has subject|فيها سطر موضوع
+K: has could you / please|المهام بطلب واضح
+K: has by|لكل مهمة آخر موعد
+K: none hope you are / as you know / maybe|لا مقدمات ولا تردد
+@w-b1-09|B1|A life in one page|سيرة في صفحة|تكتب سيرة تختار فيها ولا تسرد كل شيء
+T: اكتب سيرة قصيرة لشخص من عائلتك أو مدينتك. اختر ثلاث محطات تدل على شخصيته.
+O: مشهد أو حقيقة تفتح بها
+O: ثلاث محطات بالترتيب
+O: ماذا بقي منه
+*was born in|وُلد في
+*At the age of|في سن
+*went on to|انتقل بعد ذلك إلى
+*is remembered for|يُذكر بـ
+G: My great-aunt Zahra was born in a village without a school. At the age of nine she began to learn letters from the labels on her father's medicine boxes, and by twelve she was reading the newspaper aloud to the neighbors.
+G: She married young and moved to the port, where she sold thread. When the other women asked her to write their letters, she agreed on one condition: they had to sit beside her and learn one new word each time. Some of them went on to open shops of their own.
+G: She never had a certificate. She is remembered for a green notebook with four hundred names in it, and next to every name, the first word that person learned.
+B: Zahra was born in 1931. She was a good woman. She got married in 1949. She had five children. She sold thread. She died in 2004. Everyone loved her. She was very kind and very strong.
+D: الضعيف قائمة تواريخ، والقارئ لا يرى الإنسان.
+D: الجيد يختار ثلاث محطات تدور حول فكرة واحدة: حبها للقراءة.
+D: الخاتمة شيء ملموس، الدفتر الأخضر، بدل «Everyone loved her».
+>re|ابدأها بـ At the age of|She left home when she was sixteen.|At the age of sixteen, she left home. / At the age of sixteen she left home.|محطة في الحياة.
+>re|استبدل المدح بفعل: كان يصلح دراجات الجيران مجانًا|He was generous.|He repaired the neighbors' bikes for free. / He fixed his neighbors' bikes for free. / He fixed the neighbors' bikes for free. / He used to fix the neighbors' bikes for free. / He repaired his neighbors' bikes for free.|الفعل يثبت الصفة.
+>fix|صحح الجملة|He born in Aleppo in 1950.|He was born in Aleppo in 1950.|الولادة بـ was born.
+>fill|أكمل بكلمة واحدة|After college she went ____ to become a judge.|on|went on to بمعنى ثم صار.
+>tr|ترجم: يُذكر بصبره.||He is remembered for his patience. / He's remembered for his patience.|يأتي for بعد remembered.
+K: words 90-200|من 90 إلى 200 كلمة
+K: has born / grew up|البداية
+K: has at the age of / by / when|انتقلت بين المحطات
+K: none everyone loved / good woman / good man / very kind|أفعال بدل المديح
+K: self|كل محطة تدل على الفكرة نفسها
+@w-b1-10|B1|Owning a mistake at work|الاعتراف بالخطأ في العمل|تعتذر وتصلح دون أعذار
+T: أرسلت ملفًا فيه أسعار خاطئة إلى عميل. اكتب له رسالة.
+O: ما الخطأ، في أول سطر
+O: الصحيح
+O: ماذا فعلت كي لا يتكرر
+O: لا تطل الاعتذار
+*There was a mistake in|كان هناك خطأ في
+*The correct|الصحيح
+*I apologize for|أعتذر عن
+*To make sure|لكي أتأكد
+G: Dear Mr. Lindqvist,
+G: There was a mistake in the price list I sent you this morning. The figures on page two were last year's. The correct list is attached, and the three prices that have changed are marked in the first column.
+G: I apologize for the confusion. If you have already used the old figures in an offer to your own customer, please tell me, and we will honor them for that order.
+G: To make sure this doesn't happen again, I have deleted the old file from our shared folder.
+G: Kind regards,
+G: Tarek Mansour
+B: Dear Mr. Lindqvist, I am so so sorry, I am really very sorry about the file. We were very busy and the computer was slow and my colleague gave me the wrong file. Please forgive me. It will not happen again I promise.
+D: بعد الضعيف لا يعرف العميل ما الخطأ ولا ما السعر الصحيح.
+D: الانشغال والحاسوب والزميل أعذار. الجيد لا يذكر أيًا منها.
+D: أهم جملة في الجيد: «we will honor them for that order». تصلح الضرر قبل أن يطلب العميل.
+>re|احذف العذر|I sent the wrong date because my colleague was talking to me.|I sent the wrong date.|الاعتراف وحده أقوى.
+>fix|صحح الجملة|I apologize about to be late.|I apologize for being late.|apologize for ثم ing.
+>tr|ترجم: القائمة الصحيحة مرفقة.||The correct list is attached.|المرفق: is attached.
+>fill|أكمل بكلمة واحدة|To make ____ it doesn't happen again, I've added a reminder.|sure / certain|خطوة للمنع.
+>re|قلها بهدوء مرة واحدة|I'm so so sorry, I'm really very sorry for the delay!|I'm sorry for the delay. / I apologize for the delay. / I am sorry for the delay.|مرة واحدة تكفي.
+K: words 60-150|من 60 إلى 150 كلمة
+K: has mistake / error / wrong / incorrect|سميت الخطأ
+K: has apologize / sorry|اعتذار واحد
+K: has correct / attached|الصحيح موجود
+K: none busy / colleague / forgive me / promise|لا أعذار ولا توسل
+@w-b1-11|B1|Asking for an accessible version|طلب نسخة ميسّرة|تطلب حقك في الوصول بوضوح وثقة
+T: ستحضر دورة تدريبية، والملفات صور لا يقرؤها قارئ الشاشة، والمبنى جديد عليك. اكتب إلى المنظمين بما تحتاج.
+O: من أنت وأي دورة
+O: ما الذي تحتاجه بالضبط ولماذا يفيد
+O: حل سهل يمكنهم تنفيذه
+O: عرض للمساعدة
+*I have registered for|سجلت في
+*I use a screen reader|أستعمل قارئ شاشة
+*This means that|وهذا يعني أن
+*I'm happy to|يسعدني أن
+G: Dear organizers,
+G: I have registered for the project management course that starts on 4 May. I use a screen reader, which reads text on my computer aloud. This means that I can work with Word files and ordinary PDFs, but not with pictures of pages. The sample handout on your site is a picture.
+G: Could you send me the slides as text files two days before each session? If a slide contains a chart, one sentence that says what it shows is enough.
+G: I would also like someone to meet me at the entrance on the first morning and show me the room. After that I'll find my own way. I'm happy to test a file with you before the course begins.
+G: Best regards,
+G: Sultan Al-Harthi
+B: Dear Sir, I am sorry to disturb you but I am blind and I have many problems with files. I know it is difficult for you. Please help me if you can. Thank you so much and sorry again.
+D: الضعيف يعتذر مرتين ولا يقول ما الملف المطلوب. لا يستطيع أحد أن يساعده.
+D: الجيد يشرح الأداة في نصف جملة، ثم يحدد الصيغة والموعد.
+D: «After that I'll find my own way» تحدد حجم المساعدة، فلا يخمن المنظمون.
+D: طلب النسخة الميسّرة حق عادي، فلا يحتاج إلى sorry.
+>re|احذف الاعتذار واطلب بـ Could you|I'm sorry to disturb you, but maybe you can send me a text file.|Could you send me a text file? / Could you please send me a text file?|طلب عادي وواضح.
+>re|ابدأ الجملة الثانية بـ This means that|I use a screen reader. I can't read photos of text.|I use a screen reader. This means that I can't read photos of text. / I use a screen reader. This means I can't read photos of text.|تشرح الأثر.
+>fix|صحح الجملة|I have registered in the course since last week.|I registered for the course last week. / I have been registered for the course since last week.|register for، والوقت المحدد بالماضي.
+>tr|ترجم: جملة واحدة تكفي.||One sentence is enough.|تصغير الطلب يسهله.
+>fill|أكمل بكلمة واحدة|Could you describe the chart ____ one sentence?|in|«في جملة واحدة» in one sentence.
+K: words 80-180|من 80 إلى 180 كلمة
+K: has could you / i would like / i'd like / please|طلب صريح
+K: has text / file / files / braille / large print / audio|حددت الصيغة
+K: none sorry / disturb / problem / problems|لا اعتذار عن حق عادي
+K: self|يعرف المنظم ماذا يفعل غدًا
+@w-b1-12|B1|A magazine article|مقال لمجلة|تفتتح بما يشد القارئ وتخاطبه مباشرة
+T: اكتب مقالًا قصيرًا لمجلة الحي بعنوان «ساعة بلا هاتف». خاطب القارئ واجعله يجرب.
+O: عنوان
+O: سؤال أو مشهد في السطر الأول
+O: ماذا حدث حين جربت
+O: دعوة أخيرة
+*When was the last time|متى كانت آخر مرة
+*The first ten minutes|الدقائق العشر الأولى
+*To my surprise|لدهشتي
+*Why not|لمَ لا
+G: One Hour Without a Phone
+G: When was the last time you waited for something and simply waited? Last Saturday I left my phone in a kitchen drawer and went to the barber.
+G: The first ten minutes were uncomfortable. My hand kept going to my pocket like a dog to an empty bowl. Then I started to listen. The barber was explaining to a boy why his grandfather had closed the family's cinema. To my surprise, he knew mine.
+G: I didn't become a wiser person. I missed two calls and an offer on tires. But I came home with a story, and I can't say that about most hours of my week. Why not try it on Saturday? Choose a drawer. Close it. Go out.
+B: Phones are very important in our life nowadays. Everybody uses phones. But phones have advantages and disadvantages. In this article I will talk about one hour without phone. It is good to leave your phone sometimes.
+D: «nowadays» و«advantages and disadvantages» افتتاح محفوظ يجعل القارئ يقلب الصفحة.
+D: الجيد يبدأ بسؤال للقارئ ثم قصة شخصية.
+D: الجمل القصيرة في آخره Choose. Close. Go out. لها إيقاع دعوة.
+D: السخرية من النفس «I didn't become a wiser person» تكسب ثقة القارئ.
+>re|حولها إلى سؤال يخاطب القارئ وابدأ بـ When was the last time|People don't write letters anymore.|When was the last time you wrote a letter?|سؤال يشرك القارئ.
+>re|حولها إلى دعوة بـ Why not|You should walk to work.|Why not walk to work?|دعوة لا موعظة.
+>fix|صحح الجملة|In my surprise, the shop was open.|To my surprise, the shop was open.|التعبير الثابت to my surprise.
+>fill|أكمل بصيغة think|I kept ____ about her question.|thinking|keep ثم ing.
+>re|احذف الكلام المحفوظ واكتب المعلومة وحدها|Nowadays, as we all know, many families eat dinner in front of a screen.|Many families eat dinner in front of a screen.|القارئ يعرف أننا في هذه الأيام.
+K: words 90-200|من 90 إلى 200 كلمة
+K: has you / your|خاطبت القارئ
+K: none nowadays / advantages / in this article / in our life|لا افتتاح محفوظ
+K: sentences 7|جمل متنوعة، سبع على الأقل
+K: self|أول سطر يجعل القارئ يريد الثاني
+@w-b1-13|B1|Commas, joins, and run-ons|الفواصل ووصل الجمل|تتخلص من الجملة الطويلة المفككة
+T: خذ نصًا قديمًا كتبته، أو اكتب فقرة سريعة عن أسوأ رحلة لك، ثم أصلح الجمل الملتصقة.
+O: اقرأ وضع خطًا حيث تتغير الفكرة
+O: اختر لكل موضع: نقطة، أو رابطًا، أو فاصلة منقوطة
+O: اقرأ بصوت عالٍ: أين تتنفس؟
+*Although|مع أن
+*which|وهو ما
+*so|لذلك
+*As soon as|ما إن
+G: The bus left at six, so I got up at four. Although it was June, the driver had turned on the heating, which nobody could stop. The man beside me was eating onions; the woman behind me was singing. As soon as we reached the mountains, the road turned into a queue of trucks. We arrived after midnight. I had missed the dinner, the speech, and my patience.
+B: The bus left at six, I got up at four, it was June, the driver turned on the heating, nobody could stop it, the man beside me was eating onions the woman was singing and we arrived late and I was angry.
+D: وضع فاصلة بين جملتين كاملتين خطأ مشهور في الإنجليزية. النقطة أو الرابط يصلحه.
+D: الفاصلة المنقوطة تجمع جملتين متوازيتين: رجل يأكل وامرأة تغني.
+D: «We arrived after midnight» جملة قصيرة بعد جمل طويلة، فتقع بثقل.
+>pt|أصلحها بنقطة وحرف كبير|The shop was closed, we went home.|The shop was closed. We went home.|جملتان كاملتان.
+>re|أصلحها بـ so|The lift was broken, we took the stairs.|The lift was broken, so we took the stairs.|رابط بعد الفاصلة.
+>re|ابدأها بـ Although|It was expensive, we bought it.|Although it was expensive, we bought it.|تناقض.
+>pt|اربطهما بفاصلة منقوطة|Some people save money. Others spend it.|Some people save money; others spend it.|جملتان متوازيتان، والثانية بحرف صغير.
+>pt|أصلح النقطة التي قطعت الجملة|Because I was late. I took a taxi.|Because I was late, I took a taxi.|جملة because وحدها ناقصة، فتتبعها فاصلة.
+K: words 50-160|من 50 إلى 160 كلمة
+K: has although / because / which / so / as soon as / when|استعملت روابط
+K: sentences 5|خمس جمل على الأقل
+K: none and i was angry|لا ذيل طويل من and
+K: self|لا توجد فاصلة وحدها بين جملتين كاملتين
+@w-b1-14|B1|A paragraph becomes an essay|من الفقرة إلى المقال|تبني مقالًا من أربع فقرات
+T: ما أهم مهارة لا تعلمها المدارس؟ اكتب مقالًا من أربع فقرات: مقدمة، وسببان، وخاتمة.
+O: المقدمة: موقف ثم رأيك في جملة
+O: فقرة للسبب الأول ومثاله
+O: فقرة للسبب الثاني ومثاله
+O: خاتمة ترجع إلى الموقف الأول
+*The first reason is|السبب الأول هو
+*The second reason|السبب الثاني
+*For example|مثلًا
+*should be taught|يجب أن تُعلَّم
+G: When my brother received his first salary, it disappeared in eleven days. He could solve equations, but nobody had ever shown him a rent contract. I think that managing money should be taught in every school.
+G: The first reason is that mistakes with money are expensive and slow to repair. For example, a phone bought with borrowed money can cost twice its price, and a seventeen-year-old signs without reading the last page.
+G: The second reason is less obvious: money causes silence. In many families nobody says how much things cost, so children imagine that adults always know what they are doing. A classroom is a good place to break that silence, because the numbers belong to nobody.
+G: My brother still keeps the receipt for that phone on his wall. He calls it his only useful certificate.
+B: There are many skills. Money is a skill and cooking is a skill and driving is a skill. Schools don't teach them. Money is important. Cooking is also important. Driving is important too. In conclusion, all skills are important and schools should teach all of them.
+D: الضعيف يذكر ثلاث مهارات ولا يشرح واحدة. المقال يحتاج إلى فكرة واحدة عميقة.
+D: لكل فقرة في الجيد وظيفة، وجملتها الأولى تعلنها.
+D: الخاتمة ترجع إلى الأخ، فيشعر القارئ أن الدائرة أُغلقت.
+>re|اكتب جملة رأي وابدأ بـ I think that، واستعمل should be taught|First aid in schools.|I think that first aid should be taught in schools. / I think that first aid should be taught in every school. / I think that first aid should be taught in all schools.|جملة الرأي تقود المقال.
+>fill|أكمل بكلمة واحدة|For ____, many adults cannot read a contract.|example / instance|تقديم المثال.
+>fix|صحح الجملة|The first reason is because it saves time.|The first reason is that it saves time.|بعد the reason is تأتي that.
+>tr|ترجم: السبب الثاني أقل وضوحًا.||The second reason is less obvious. / The second reason is less clear.|انتقال إلى فقرة جديدة.
+>re|اجمعهما في جملة فيها but|He could play chess. He couldn't boil an egg.|He could play chess, but he couldn't boil an egg. / He could play chess but he couldn't boil an egg.|مفارقة تشد القارئ.
+K: words 110-240|من 110 إلى 240 كلمة
+K: paragraphs 4|أربع فقرات
+K: has the first / first / firstly / one reason|السبب الأول
+K: has the second / second / secondly / another reason|السبب الثاني
+K: has for example / for instance|مثال واحد على الأقل

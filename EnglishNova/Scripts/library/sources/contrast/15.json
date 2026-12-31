@@ -4,7 +4,7 @@
   "titleAr": "التعبير عن الملكية: have مقابل «عند»",
   "level": "A2",
   "arabicWay": "في اللغة العربية، نعبر عن الملكية بتركيب شبه جملة، غالباً باستخدام ظرف مثل «عند» أو حرف جر مثل «اللام» متبوعاً بضمير، دون الحاجة إلى فعل أصلي؛ فنقول مثلاً: «عندي موعد» أو «لي أخ».",
-  "englishWay": "في اللغة الإنجليزية، الملكية تحتاج دائماً إلى فعل حقيقي صريح وهو have. الشخص المالك هو فاعل الجملة (I, you, he...)، ويتحول الفعل إلى has مع المفرد الغائب. كما يلزم استخدام do أو does عند السؤال والنفي.",
+  "englishWay": "أشيع طريقة للتعبير عن الملكية في الإنجليزية هي الفعل have. المالك هو فاعل الجملة، ويصير الفعل has مع المفرد الغائب، ونستخدم do أو does في السؤال والنفي، فنقول Do you have a key? وI don't have one. وستسمع أيضًا I've got a key وThis key is mine.",
   "mistakes": [
    {
     "wrong": "At me a question about the schedule.",
@@ -17,9 +17,9 @@
     "whyAr": "عندما يكون الفاعل مفرداً غائباً مثل my brother، يتغير الفعل have إلى has."
    },
    {
-    "wrong": "We haven't enough time before the flight.",
-    "right": "We don't have enough time before the flight.",
-    "whyAr": "لنفي الفعل have عندما يكون فعلاً أساسياً في الحاضر البسيط، نستخدم don't have. أما haven't وحدها فأسلوب قديم نادر اليوم."
+    "wrong": "She doesn't has a car.",
+    "right": "She doesn't have a car.",
+    "whyAr": "بعد doesn't يعود الفعل إلى صيغته الأساسية have، لأن علامة المفرد ظهرت في doesn't."
    },
    {
     "wrong": "With me your house keys.",

@@ -1,0 +1,123 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "A policy memo",
+  "titleAr": "مذكرة سياسات",
+  "goalAr": "تعرض خيارات بإنصاف ثم توصي بأحدها",
+  "plan": [
+   "المشكلة التي يُراد حلها",
+   "معيار الاختيار قبل الخيارات",
+   "كل خيار: ما له وما عليه",
+   "التوصية وما الذي يغيرها"
+  ],
+  "phrases": [
+   {
+    "en": "The question before",
+    "ar": "السؤال المطروح على"
+   },
+   {
+    "en": "We judged each option by",
+    "ar": "حكمنا على كل خيار بـ"
+   },
+   {
+    "en": "On balance",
+    "ar": "بعد الموازنة"
+   },
+   {
+    "en": "This advice would change if",
+    "ar": "تتغير هذه النصيحة إذا"
+   }
+  ],
+  "good": [
+   "The question before the council is how to spend 90,000 on one project this year. We judged each option by three tests: how many people it would serve, how soon, and what happens if it is postponed.",
+   "Lighting the park would please the largest number of residents and could be finished by June. It could also wait: the park is used in daylight, and no accidents have been recorded there.",
+   "A mobile library would reach the four villages that have none. Its benefit is real but slow, and the running costs, which the grant does not cover, would begin in the second year.",
+   "A pavement along School Road would serve only 300 children and their parents. It is, however, the one project whose delay carries a danger. Two children were hit there last winter, and the new housing will bring more traffic by autumn.",
+   "On balance we recommend the pavement. It scores lowest on numbers and highest on urgency, and we believe urgency should decide. This advice would change if the developer of the new housing agreed to build the pavement, a possibility the council should raise with them before it votes."
+  ],
+  "weak": [
+   "There are three projects. The park lighting is nice. The library is good for culture. The pavement is important for children. All projects are important for the city. We think the council should choose the best project for the people."
+  ],
+  "differences": [
+   "الضعيف أعاد السؤال إلى المجلس: «choose the best project».",
+   "المعايير الثلاثة ذُكرت قبل الخيارات، فلا تبدو التوصية ميلًا شخصيًا.",
+   "الجيد يعترف بأن الخيار الموصى به يخدم أقل عدد.",
+   "الجملة الأخيرة تقول ما الذي يغير النصيحة، وهذا يفيد المجلس أكثر من الثقة الزائدة."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اذكر المعيار أولًا وابدأ بـ We judged each option by",
+    "given": "We chose the cheapest one.",
+    "answers": [
+     "We judged each option by cost.",
+     "We judged each option by its cost.",
+     "We judged each option by price."
+    ],
+    "why": "المعيار قبل القرار."
+   },
+   {
+    "kind": "re",
+    "ask": "أضف شرط التغيير بـ This advice would change if",
+    "given": "If prices fall, we would say something else.",
+    "answers": [
+     "This advice would change if prices fell."
+    ],
+    "why": "شرط بصيغة الماضي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "In balance, we prefer the second option.",
+    "answers": [
+     "On balance, we prefer the second option."
+    ],
+    "why": "التعبير الثابت on balance."
+   },
+   {
+    "kind": "re",
+    "ask": "اعترف بعيب خيارك ثم دافع عنه بـ however",
+    "given": "It serves only fifty people. It is urgent.",
+    "answers": [
+     "It serves only fifty people. It is, however, urgent.",
+     "It serves only fifty people. However, it is urgent."
+    ],
+    "why": "إنصاف ثم ترجيح."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The grant does not ____ the running costs.",
+    "answers": [
+     "cover",
+     "include"
+    ],
+    "why": "ما لا تشمله الميزانية."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 170-330",
+    "ar": "من 170 إلى 330 كلمة"
+   },
+   {
+    "test": "has judged / criteria / criterion / tests / measured",
+    "ar": "معيار معلن"
+   },
+   {
+    "test": "has on balance / we recommend / our recommendation",
+    "ar": "توصية واضحة"
+   },
+   {
+    "test": "has would change if / unless / provided",
+    "ar": "ما الذي يغير النصيحة"
+   },
+   {
+    "test": "none is nice / all projects are / best project",
+    "ar": "لا هروب من الاختيار"
+   }
+  ],
+  "task": "بلدية صغيرة لديها ميزانية لمشروع واحد: إنارة الحديقة، أو رصيف آمن للمدرسة، أو مكتبة متنقلة. اكتب مذكرة للمجلس."
+ },
+ "log": []
+}

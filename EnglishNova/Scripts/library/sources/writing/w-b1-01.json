@@ -1,0 +1,127 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "A complaint that gets results",
+  "titleAr": "شكوى تحل المشكلة",
+  "goalAr": "تكتب شكوى بحقائق وطلب واضح وموعد",
+  "plan": [
+   "رقم الطلب والتاريخ والمنتج",
+   "ماذا حدث وماذا فعلت أنت",
+   "ماذا تريد: استبدال أو مبلغك",
+   "متى تنتظر الرد"
+  ],
+  "phrases": [
+   {
+    "en": "I'm writing about",
+    "ar": "أكتب بخصوص"
+   },
+   {
+    "en": "After only two weeks",
+    "ar": "بعد أسبوعين فقط"
+   },
+   {
+    "en": "I would like",
+    "ar": "أود"
+   },
+   {
+    "en": "I look forward to",
+    "ar": "أتطلع إلى"
+   }
+  ],
+  "good": [
+   "Dear Customer Service,",
+   "I'm writing about order 48213, a pair of headphones that I bought on 3 March. After only two weeks, the left side stopped working. I tried a different cable and a different phone, but nothing changed. I sent you two messages last week and have not received an answer.",
+   "I would like you to replace the headphones or return my money. The guarantee is for one year, so I believe this is covered. I have attached the receipt and a short recording of the problem.",
+   "I look forward to hearing from you by Friday, 28 March.",
+   "Yours faithfully,",
+   "Nabil Saad"
+  ],
+  "weak": [
+   "Your headphones are terrible and your company is a joke. I bought them and they broke. I wrote many times and nobody answers. I will tell everyone about you. I want my money NOW."
+  ],
+  "differences": [
+   "الضعيف بلا رقم طلب ولا تاريخ، فلا يستطيع الموظف أن يبدأ حتى لو أراد.",
+   "الجيد يمنع الرد المعتاد «هل جربت سلكًا آخر؟» لأنه ذكر ما جربه.",
+   "موعد الرد محدد، والتهديد غائب. الشكوى الهادئة أصعب في التجاهل."
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجعلها مهذبة وابدأ بـ I would like",
+    "given": "Give me my money back.",
+    "answers": [
+     "I would like my money back.",
+     "I would like you to return my money.",
+     "I would like a refund.",
+     "I would like to get my money back.",
+     "I would like you to give me my money back."
+    ],
+    "why": "طلب واضح بلا أمر."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف الرأي وأبقِ الحقيقة",
+    "given": "The terrible blender stopped working on Monday.",
+    "answers": [
+     "The blender stopped working on Monday."
+    ],
+    "why": "الحقائق أقوى من الصفات."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I have sent you an email last week.",
+    "answers": [
+     "I sent you an email last week."
+    ],
+    "why": "وقت محدد بالماضي البسيط."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أرفقت الفاتورة.",
+    "given": "",
+    "answers": [
+     "I have attached the receipt.",
+     "I've attached the receipt.",
+     "I have attached the invoice.",
+     "I've attached the invoice.",
+     "I attached the receipt."
+    ],
+    "why": "مرفق مع رسالتك."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة hear",
+    "given": "I look forward to ____ from you.",
+    "answers": [
+     "hearing"
+    ],
+    "why": "بعد to هنا ing."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 80-170",
+    "ar": "من 80 إلى 170 كلمة"
+   },
+   {
+    "test": "has i would like / i'd like / i am requesting",
+    "ar": "طلبت شيئًا محددًا"
+   },
+   {
+    "test": "has order / receipt / bought",
+    "ar": "ذكرت بيانات الشراء"
+   },
+   {
+    "test": "none terrible / joke / worst",
+    "ar": "لا إهانات"
+   },
+   {
+    "test": "self",
+    "ar": "فيها رقم وتاريخ وموعد للرد"
+   }
+  ],
+  "task": "اشتريت سماعة وتعطلت بعد أسبوعين، والمتجر لا يرد. اكتب شكوى تطلب فيها حلًا محددًا."
+ },
+ "log": []
+}

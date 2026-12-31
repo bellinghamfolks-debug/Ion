@@ -18,7 +18,7 @@
    {
     "speaker": "Graham",
     "voice": "uk-male",
-    "text": "It is strange. I thought his wheel was broken!",
+    "text": "It is strange. I thought his steering wheel was broken!",
     "ar": "هذا غريب. ظننت أن عجلة القيادة لديه مكسورة!"
    },
    {
@@ -92,11 +92,11 @@
    {
     "q": "What did Graham first think about his brother's van?",
     "choices": [
-     "Its wheel was broken.",
+     "Its steering wheel was broken.",
      "Its fuel tank had a leak.",
      "Its green paint was too old."
     ],
-    "answer": "Its wheel was broken.",
+    "answer": "Its steering wheel was broken.",
     "why": "ذكر غراهام أنه ظن في البداية أن عجلة قيادة الشاحنة كانت مكسورة."
    },
    {

@@ -94,7 +94,7 @@ Lina: First Mrs. Reed, and now Ben. Who owns this notebook? | السيدة ري�
 +quiet|صامت
 +busy|مشغول
 +strange|غريب
-@s1-5|A List of Sounds|قائمة أصوات
+@s1-5|Inside the Notebook|داخل الدفتر
 =Narrator:n, Lina:yf, Omar:ym
 Narrator: It is Friday evening. The café is empty. | مساء الجمعة. المقهى خالٍ.
 Omar: Read me one more page. | اقرئي لي صفحة أخرى.

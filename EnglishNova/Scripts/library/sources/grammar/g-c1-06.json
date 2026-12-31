@@ -1,0 +1,241 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "So do I, I hope not: leaving words out",
+  "titleAr": "الحذف والاستبدال",
+  "explain": [
+   "يتجنب المتحدث المتمكن تكرار ما فُهم: \"Will it rain?\" \"I hope not.\" كلمة not هنا تنوب عن جملة كاملة، وso تنوب عن المثبتة.",
+   "ونحذف الفعل ونبقي المساعد: She can drive but I can't. ونستعمل one وones بدل الاسم، وdo so بدل الفعل في الأسلوب الرسمي."
+  ],
+  "forms": [
+   {
+    "form": "So + مساعد + فاعل",
+    "when": "So do I وأنا أيضًا"
+   },
+   {
+    "form": "Neither + مساعد + فاعل",
+    "when": "Neither can we ولا نحن"
+   },
+   {
+    "form": "I think so / I hope not / I'm afraid so",
+    "when": "جواب بدل جملة"
+   },
+   {
+    "form": "to وحدها في الآخر",
+    "when": "I'd love to."
+   }
+  ],
+  "examples": [
+   {
+    "en": "\"I'm exhausted.\" \"So am I.\"",
+    "ar": "«أنا منهك». «وأنا أيضًا»."
+   },
+   {
+    "en": "He hasn't replied, and neither has she.",
+    "ar": "لم يرد هو ولا هي."
+   },
+   {
+    "en": "\"Is it broken?\" \"I'm afraid so.\"",
+    "ar": "«هل هو مكسور؟» «للأسف نعم»."
+   },
+   {
+    "en": "You can stay if you want to.",
+    "ar": "يمكنك البقاء إذا أردت."
+   },
+   {
+    "en": "I ordered the blue mug, not the green one.",
+    "ar": "طلبت الكوب الأزرق لا الأخضر."
+   },
+   {
+    "en": "She asked me to resign, and I did so.",
+    "ar": "طلبت مني الاستقالة ففعلت."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "\"I like it.\" \"So I do.\"",
+    "right": "\"I like it.\" \"So do I.\"",
+    "whyAr": "الموافقة بترتيب السؤال."
+   },
+   {
+    "wrong": "\"Is she coming?\" \"I don't hope so.\"",
+    "right": "\"Is she coming?\" \"I hope not.\"",
+    "whyAr": "مع hope نقول I hope not."
+   },
+   {
+    "wrong": "I wanted to go but he didn't want.",
+    "right": "I wanted to go, but he didn't want to.",
+    "whyAr": "نبقي to بعد want."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"I've never tried it.\" \"____\"",
+    "choices": [
+     "Neither have I.",
+     "So have I.",
+     "Neither do I."
+    ],
+    "answer": "Neither have I.",
+    "why": "نفي مع have."
+   },
+   {
+    "q": "\"Will we be late?\" \"____\" (أتمنى العكس)",
+    "choices": [
+     "I hope not.",
+     "I hope so.",
+     "I don't hope."
+    ],
+    "answer": "I hope not.",
+    "why": "أتمنى ألا نتأخر."
+   },
+   {
+    "q": "My brother speaks Greek, but I ____.",
+    "choices": [
+     "don't",
+     "am not",
+     "haven't"
+    ],
+    "answer": "don't",
+    "why": "المساعد يتبع speaks."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اختصر الجواب بـ So",
+    "given": "\"I work nights.\" \"I work nights too.\"",
+    "answers": [
+     "So do I."
+    ],
+    "why": "ترتيب السؤال."
+   },
+   {
+    "kind": "re",
+    "ask": "اختصر الجواب بـ Neither",
+    "given": "\"I can't sleep.\" \"I can't sleep either.\"",
+    "answers": [
+     "Neither can I."
+    ],
+    "why": "نفي."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف التكرار",
+    "given": "She promised to call, but she didn't call.",
+    "answers": [
+     "She promised to call, but she didn't."
+    ],
+    "why": "المساعد يكفي."
+   },
+   {
+    "kind": "re",
+    "ask": "استبدل الاسم المكرر",
+    "given": "These shoes are too tight. Do you have bigger shoes?",
+    "answers": [
+     "These shoes are too tight. Do you have bigger ones?"
+    ],
+    "why": "ones للجمع."
+   },
+   {
+    "kind": "say",
+    "ask": "دعاك صديق إلى العشاء وتريد القبول. لا تكرر الفعل وابدأ بـ I'd love",
+    "given": "",
+    "answers": [
+     "I'd love to.",
+     "I'd love to, thanks.",
+     "I'd love to. Thank you.",
+     "I'd love to, thank you."
+    ],
+    "why": "to تنوب عن بقية الجملة."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك أحد: Is the bank open today? وأنت تظن أنه مفتوح. أجب بكلمات قليلة",
+    "given": "",
+    "answers": [
+     "I think so.",
+     "Yes, I think so."
+    ],
+    "why": "so تنوب عن الجملة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "\"He's not ready.\" \"So am I.\"",
+    "answers": [
+     "\"He's not ready.\" \"Neither am I.\""
+    ],
+    "why": "الأولى منفية."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "You don't have to come if you don't want.",
+    "answers": [
+     "You don't have to come if you don't want to."
+    ],
+    "why": "نبقي to."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "I didn't see the sign, and neither ____ the driver behind me.",
+    "answers": [
+     "did"
+    ],
+    "why": "ماضٍ بسيط."
+   },
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ neither",
+    "given": "My phone isn't working. My laptop isn't working.",
+    "answers": [
+     "My phone isn't working, and neither is my laptop.",
+     "Neither my phone nor my laptop is working.",
+     "My phone isn't working and neither is my laptop."
+    ],
+    "why": "is تتبع laptop."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "اختصر الجواب بـ So",
+    "given": "\"She was there.\" \"I was there too.\"",
+    "answers": [
+     "So was I."
+    ],
+    "why": "was مع was."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "\"Did we win?\" \"I'm afraid no.\"",
+    "answers": [
+     "\"Did we win?\" \"I'm afraid not.\""
+    ],
+    "why": "not تنوب عن الجملة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "This key doesn't fit. Try the other ____.",
+    "answers": [
+     "one"
+    ],
+    "why": "مفرد."
+   },
+   {
+    "kind": "re",
+    "ask": "احذف التكرار",
+    "given": "I'd like to help you, but I can't help you.",
+    "answers": [
+     "I'd like to help you, but I can't."
+    ],
+    "why": "المساعد يكفي."
+   }
+  ]
+ },
+ "log": []
+}

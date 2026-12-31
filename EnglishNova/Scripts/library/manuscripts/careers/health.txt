@@ -44,8 +44,8 @@ Dr. Shaw: When did it start? | متى بدأ؟
 Hassan: About three weeks ago, after I moved to a new apartment. | قبل نحو ثلاثة أسابيع، بعد أن انتقلت إلى شقة جديدة.
 Dr. Shaw: Is it worse at any time of day? | هل يشتد في وقت معين من اليوم؟
 Hassan: At night. My roommate is not happy with me. | في الليل. شريكي في السكن ليس راضيًا عني.
-Dr. Shaw: Do you have a temperature? | هل عندك حرارة؟
-Hassan: No. I checked it twice. | لا. قستها مرتين.
+Dr. Shaw: Do you have a fever? | هل لديك حُمّى؟
+Hassan: No. I took my temperature twice. | لا. قست حرارتي مرتين.
 Dr. Shaw: Do you have any other symptoms? A sore throat, a runny nose? | هل لديك أعراض أخرى؟ التهاب في الحلق أو سيلان في الأنف؟
 Hassan: My eyes are itchy when I'm in my room. | تحكني عيناي عندما أكون في غرفتي.
 Dr. Shaw: Only in your room? That's interesting. What's in there? | في غرفتك فقط؟ هذا لافت. ماذا فيها؟
@@ -57,7 +57,7 @@ Dr. Shaw: I'd like to listen to your chest, and then we'll talk about that carpe
 *It won't go away.|لا يذهب.
 *When did it start?|متى بدأ؟
 *Is it worse at any time of day?|هل يشتد في وقت معين من اليوم؟
-*Do you have a temperature?|هل عندك حرارة؟
+*Do you have a fever?|هل لديك حُمّى؟
 *Do you have any other symptoms?|هل لديك أعراض أخرى؟
 *My eyes are itchy|تحكني عيناي
 *I'd like to listen to your chest|أود أن أستمع إلى صدرك
@@ -78,8 +78,8 @@ Dr. Shaw: I'd like to listen to your chest, and then we'll talk about that carpe
 =Physio:yf, Mr. Diaz:usm
 Physio: Where does it hurt, Mr. Diaz? | أين يؤلمك يا سيد دياز؟
 Mr. Diaz: In my lower back, on the right side. | في أسفل ظهري، في الجهة اليمنى.
-Physio: What kind of pain is it, sharp or dull? | ما نوع الألم، حاد أم خفيف مستمر؟
-Mr. Diaz: Dull most of the day. Sharp when I stand up. | خفيف مستمر معظم اليوم، وحاد عندما أقف.
+Physio: What kind of pain is it, sharp or dull? | ما نوع الألم، حاد أم ثقيل؟
+Mr. Diaz: Dull most of the day. Sharp when I stand up. | ثقيل معظم اليوم، وحاد عندما أقف.
 Physio: On a scale of one to ten, how bad is it now? | على مقياس من واحد إلى عشرة، ما شدته الآن؟
 Mr. Diaz: Now? Three. Last night it was eight. | الآن؟ ثلاثة. الليلة الماضية كان ثمانية.
 Physio: Does it go down your leg? | هل يمتد إلى ساقك؟
@@ -100,14 +100,14 @@ Physio: Good. Let me see how far you can bend. Stop if it hurts. | جيد. دع�
 *It helps me if I know.|معرفتي بذلك تساعدني.
 *Stop if it hurts.|توقف إن آلمك.
 >You have a pain in your back or your knee and must describe it clearly; the tutor is a physiotherapist who asks questions.
-?When is Mr. Diaz's pain sharp?|when he stands up|when he lies down|all day long|قال إنه خفيف معظم اليوم وحاد عند الوقوف.
+?When is Mr. Diaz's pain sharp?|when he stands up|when he lies down|all day long|قال إنه ثقيل معظم اليوم وحاد عند الوقوف.
 ?How was the pain last night?|worse than now|the same as now|better than now|كان ثمانية من عشرة، وهو الآن ثلاثة.
 ?Why doesn't he want to say how it started?|He feels a little embarrassed.|He has forgotten.|He is angry with his grandson.|كان يرقص ليعلم حفيده فشعر بالحرج.
-?What does the physio ask him to do now?|bend slowly|walk to the door|lift a chair|تريد أن ترى إلى أي حد يمكنه الانحناء.
+?What does the therapist ask him to do at the end?|bend and stop if it hurts|walk to the door|lift a chair|تريد أن ترى إلى أي حد يمكنه الانحناء.
 +hurt|يؤلم
 +lower back|أسفل الظهر
 +sharp|حاد
-+dull|خفيف مستمر
++dull|ثقيل غير حاد
 +scale|مقياس
 +leg|ساق
 +bend|ينحني
@@ -220,7 +220,7 @@ Farida: Then go! And congratulations! | انطلق إذن! ومبارك لكما
 ?Why does Farida stop talking about the green line?|The visitor cannot see it.|The line has been removed.|It leads to another ward.|رأت العصا فأدركت أن الخط الملون لا يفيده.
 ?How will the visitor know when to turn?|The floor will feel different.|He will hear the fountain.|Someone will call him from the desk.|تتغير الأرضية من حجر إلى سجاد.
 ?Which elevator should he use?|the one on the left|the one on the right|either of them|المصعد الأيسر ناطق، والأيمن صامت.
-?Why does he want to go alone?|He wants to manage the way himself.|Farida is still working.|He is in a bad mood.|قال I'd like to try it alone مع شكره لها على لطفها.
+?How does the visitor respond when Farida offers to walk with him?|He thanks her and says he'd like to try on his own.|Farida is still working.|He is in a bad mood.|قال I'd like to try it alone مع شكره لها على لطفها.
 +ward|جناح في مستشفى
 +fountain|نافورة
 +cane|عصا
@@ -239,9 +239,9 @@ Beth: She walked to the window and back this morning. Since lunch she's been qui
 Tariq: Quieter how? | أهدأ كيف؟
 Beth: She normally tells me about her roses. This afternoon she just said yes and no. | عادة تحدثني عن ورودها. وبعد ظهر اليوم لم تقل سوى نعم ولا.
 Tariq: And her temperature? | وحرارتها؟
-Beth: Slightly up at four o'clock, thirty-seven eight. The doctor knows and wants it checked every hour. | ارتفعت قليلًا في الرابعة: سبع وثلاثون وثمانية. الطبيب يعلم ويريد قياسها كل ساعة.
+Beth: Slightly up at four o'clock: thirty-seven point eight. The doctor knows and wants it checked every hour. | ارتفعت قليلًا في الرابعة: سبع وثلاثون درجة وثمانية أعشار. الطبيب يعلم ويريد قياسها كل ساعة.
 Tariq: Every hour. When is the next one due? | كل ساعة. متى القياس التالي؟
-Beth: At seven, so that one's yours. If it goes over thirty-eight, call him straight away. | في السابعة، فهو عليك. وإذا تجاوزت ثمانيًا وثلاثين فاتصل به فورًا.
+Beth: At seven, so that one's yours. If it goes over thirty-eight, call him straight away. | في السابعة، وستتولى أنت القياس. وإذا تجاوزت الحرارة ثمانيًا وثلاثين درجة مئوية فاتصل به فورًا.
 Tariq: Seven o'clock, over thirty-eight, call. Who's the other one? | السابعة، فوق الثمانية والثلاثين، أتصل. ومن الآخر؟
 Beth: Mr. Osei in bed nine. He's going home tomorrow, but nobody has told his son. | السيد أوسي في السرير التاسع. سيخرج غدًا، لكن لم يخبر أحد ابنه.
 Tariq: Is the number in his notes? | هل الرقم في ملفه؟
@@ -258,7 +258,7 @@ Tariq: I'm putting it in the notes right now. Go home, Beth. | سأضعه في �
 >You are finishing your shift and must hand over one patient to the next nurse; the tutor is the nurse, who asks for exact details.
 ?What worries Beth about Mrs. Lowe?|She has stopped chatting.|She refuses to walk.|She cannot find her roses.|لاحظت أنها أهدأ من المعتاد ولم تعد تتحدث عن ورودها.
 ?What must Tariq do at seven?|check a temperature|call Mr. Osei's son|help a patient walk|القياس التالي لحرارة السيدة لو في السابعة.
-?When should he phone the doctor?|if her temperature passes thirty-eight|if she asks for him|after every check|قالت بيث: إذا تجاوزت ثمانيًا وثلاثين فاتصل به فورًا.
+?When should he phone the doctor?|if her temperature goes above thirty-eight|if she asks for him|after every check|قالت بيث: إذا تجاوزت ثمانيًا وثلاثين فاتصل به فورًا.
 ?What does Tariq do with the new number?|He adds it to the notes.|He keeps it in his pocket.|He gives it back to Beth.|قال إنه يضعه في الملف حالًا حتى لا يضيع.
 +handover|تسليم الوردية
 +hip|ورك
@@ -278,25 +278,25 @@ Pharmacist: During it, or just after. The idea is that your stomach isn't empty.
 Reem: And "twice a day"? Can I take both in the morning? | و«مرتين يوميًا»؟ هل يمكنني أخذ القرصين معًا في الصباح؟
 Pharmacist: No, that means two separate times, for example breakfast and dinner. | لا، تعني وقتين منفصلين، كالفطور والعشاء مثلًا.
 Reem: I'm glad I asked. What does "complete the course" mean? | يسعدني أني سألت. ماذا تعني عبارة «أكمل العلاج»؟
-Pharmacist: It means you finish the whole box, even if you feel better on day three. | تعني أن تنهي العلبة كلها، حتى لو تحسنتِ في اليوم الثالث.
+Pharmacist: It means you take every dose you were prescribed, even if you feel better on day three, unless your doctor tells you to stop. | تعني أن تأخذي كل الجرعات الموصوفة لك، حتى لو تحسنتِ في اليوم الثالث، ما لم يطلب منك طبيبك التوقف.
 Reem: And this part, "may cause drowsiness"? | وهذا الجزء، «قد يسبب النعاس»؟
 Pharmacist: Drowsiness is feeling sleepy. If that happens, you mustn't drive. | النعاس هو الشعور بالرغبة في النوم. إن حدث ذلك فلا يجوز أن تقودي.
 Reem: What should I do if I forget one? | ماذا أفعل إذا نسيت قرصًا؟
 Pharmacist: The leaflet answers that for each medicine. Call me if it isn't clear. | النشرة توضح ذلك لكل دواء. اتصلي بي إن لم تكن واضحة.
 Reem: The print on that leaflet is tiny. I use a screen reader. | الخط في تلك النشرة صغير جدًا. أنا أستخدم قارئ شاشة.
 Pharmacist: There's a web page with the same text. I'll send you the link. | هناك صفحة على الإنترنت فيها النص نفسه. سأرسل إليك الرابط.
-Reem: And a rubber band on the box, please, so I know which one it is. | وضع رباطًا مطاطيًا على العلبة من فضلك كي أميزها.
+Reem: And a rubber band on the box, please, so I know which one it is. | وأرجو أن تضع رباطًا مطاطيًا حول العلبة لأميّزها.
 *Could you go through the instructions with me?|هل تشرح لي التعليمات؟
 *twice a day|مرتين يوميًا
 *with food|مع الطعام
 *complete the course|أكمل العلاج
 *may cause drowsiness|قد يسبب النعاس
 *you mustn't drive|لا يجوز أن تقود
-*What should I do if I forget one?|ماذا أفعل إذا نسيت واحدًا؟
+*What should I do if I forget one?|ماذا أفعل إذا نسيت جرعة؟
 *Call me if it isn't clear.|اتصل بي إن لم يكن واضحًا.
 >You are at a pharmacy and want to understand every word on a label; the tutor is the pharmacist. This is language practice only.
 ?What does "twice a day" mean on the label?|at two separate times|two tablets at the same time|every two days|أوضح الصيدلي أنها تعني وقتين منفصلين كالفطور والعشاء.
-?What does "complete the course" tell a patient?|to finish the whole box|to stop when better|to come back in three days|تعني إنهاء العلبة كلها حتى مع التحسن.
+?What does "complete the course" tell a patient?|to take all the prescribed doses|to stop when better|to come back in three days|تعني أخذ كل الجرعات الموصوفة حتى مع التحسن، وقد يبقى في العلبة دواء زائد عنها.
 ?Why does Reem ask for a web page?|Her screen reader can read it.|She has lost the leaflet.|She wants a second opinion about it.|الخط صغير جدًا وهي تستخدم قارئ شاشة.
 ?What is the rubber band for?|to recognize the box by touch|to keep the box closed|to count the tablets|تميز به العلبة باللمس.
 +prescription|وصفة طبية
@@ -318,7 +318,7 @@ Sister Joy: She's still in the operating room. The team told us at five that thi
 Daniel: They said it would take two hours. Why would it take four? | قالوا إنها ستستغرق ساعتين. لماذا تستغرق أربعًا؟
 Sister Joy: They started late, because an emergency came in first. That part has nothing to do with her. | بدؤوا متأخرين لأن حالة طارئة وصلت قبلها. وهذا لا علاقة له بحالتها.
 Daniel: Someone could have mentioned that. | كان يمكن لأحد أن يذكر ذلك.
-Sister Joy: Someone should have, and I'm sorry. You've been imagining the worst for no reason. | كان ينبغي ذلك، وأنا آسفة. لقد كنت تتخيل الأسوأ بلا داعٍ.
+Sister Joy: Someone should have, and I'm sorry. Four hours is a long time to sit here imagining the worst. | كان ينبغي ذلك، وأنا آسفة. أربع ساعات وقت طويل تجلس فيه هنا وتتخيل الأسوأ.
 Daniel: She was joking when they took her in. She told me to water her plants. | كانت تمزح حين أدخلوها. أوصتني بأن أسقي نباتاتها.
 Sister Joy: Then you've got a job for tonight. Is there anyone who could sit with you? | لديك إذن مهمة الليلة. هل هناك من يمكنه أن يجلس معك؟
 Daniel: My brother is driving up. He'll be another hour. | أخي في الطريق. سيصل بعد ساعة.
@@ -335,7 +335,7 @@ Sister Joy: Even then. Waiting is easier when you know somebody is coming back. 
 *even if there's no news|حتى إن لم يكن هناك خبر
 >A man has waited for hours without news of his mother's operation; you are the nurse, and the tutor is the worried son.
 ?Why doesn't Sister Joy say "yes, she's fine"?|She does not know it for certain.|She is not allowed to speak.|She thinks the news is bad.|رفضت أن تعده بما لا تعرفه واكتفت بما هو مؤكد.
-?Why did the operation take longer than expected?|It began later than planned.|It was more difficult than expected.|The doctor was changed.|سبقتها حالة طارئة فتأخرت البداية.
+?Why has the family been waiting longer than expected?|The operation started late.|It was more difficult than expected.|The doctor was changed.|سبقتها حالة طارئة فتأخرت البداية.
 ?What mistake does the nurse admit?|No one had told him about the delay.|She had given him the wrong time.|The plants in the room had been forgotten.|قالت Someone should have, and I'm sorry.
 ?Which promise does she make?|to return in ten minutes, news or not|to bring his brother in|to let him see his mother before the evening|وعدت بالعودة خلال عشر دقائق حتى من دون خبر.
 +frightened|خائف

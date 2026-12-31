@@ -1,0 +1,121 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Describing a problem to a repair service",
+  "titleAr": "وصف عطل لخدمة الصيانة",
+  "goalAr": "تصف المشكلة بحيث يأتي الفني جاهزًا",
+  "plan": [
+   "الجهاز وعمره",
+   "ماذا يحدث وماذا لا يحدث",
+   "ماذا جربت",
+   "أوقات وجودك"
+  ],
+  "phrases": [
+   {
+    "en": "It started",
+    "ar": "بدأ"
+   },
+   {
+    "en": "It makes a",
+    "ar": "يصدر"
+   },
+   {
+    "en": "I have tried",
+    "ar": "جربت"
+   },
+   {
+    "en": "I'm at home",
+    "ar": "أكون في البيت"
+   }
+  ],
+  "good": [
+   "My washing machine is four years old. It started having problems on Sunday. It fills with water, but it doesn't turn, and it makes a loud clicking noise for about ten seconds. Then it stops and beeps three times. I have tried turning it off and on, and I have cleaned the filter. I'm at home every day after four. Could someone come this week?"
+  ],
+  "weak": [
+   "My washing machine is broken. It has a problem. I don't know what is the problem. Please come fast, it is very important."
+  ],
+  "differences": [
+   "broken تقول إن هناك مشكلة ولا تصفها. fills, doesn't turn, clicks, beeps تصفها.",
+   "ذكر ما جربته يوفر على الفني البداية من الصفر.",
+   "الأوقات محددة، فيمكن حجز موعد من أول رد."
+  ],
+  "produce": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "I don't know what is the problem.",
+    "answers": [
+     "I don't know what the problem is."
+    ],
+    "why": "ترتيب الجملة."
+   },
+   {
+    "kind": "re",
+    "ask": "اجعلها أدق: يطفئ نفسه بعد خمس دقائق",
+    "given": "My laptop has a problem.",
+    "answers": [
+     "My laptop turns itself off after five minutes.",
+     "My laptop turns off after five minutes.",
+     "My laptop shuts down after five minutes.",
+     "My laptop switches itself off after five minutes."
+    ],
+    "why": "وصف ما يحدث."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة clean",
+    "given": "I have tried ____ the filter, but it didn't help.",
+    "answers": [
+     "cleaning"
+    ],
+    "why": "try ثم ing بمعنى جرّب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يصدر صوتًا غريبًا.",
+    "given": "",
+    "answers": [
+     "It makes a strange noise.",
+     "It makes a strange sound.",
+     "It's making a strange noise."
+    ],
+    "why": "الصوت يأتي مع make."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك الفني: When did it start? قل إن المشكلة بدأت أمس صباحًا",
+    "given": "",
+    "answers": [
+     "It started yesterday morning.",
+     "Yesterday morning.",
+     "The problem started yesterday morning."
+    ],
+    "why": "ماضٍ."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 40-120",
+    "ar": "من 40 إلى 120 كلمة"
+   },
+   {
+    "test": "has started / began / since",
+    "ar": "متى بدأت المشكلة"
+   },
+   {
+    "test": "has tried / checked",
+    "ar": "ماذا جربت"
+   },
+   {
+    "test": "has doesn't / does not / won't",
+    "ar": "ماذا لا يحدث"
+   },
+   {
+    "test": "has could / can",
+    "ar": "طلبت زيارة أو ردًا"
+   }
+  ],
+  "task": "غسالتك تعطلت. اكتب إلى الشركة: ماذا يحدث بالضبط، ومتى بدأ، وماذا جربت، ومتى تكون في البيت."
+ },
+ "log": []
+}

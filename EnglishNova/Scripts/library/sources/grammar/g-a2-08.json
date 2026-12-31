@@ -1,0 +1,247 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "How much, how many, a little, a few",
+  "titleAr": "كم؟ القليل والكثير",
+  "explain": [
+   "قبل أن تختار الكلمة اسأل: هل أستطيع أن أعد هذا الشيء؟ نعم: many وa few. لا: much وa little.",
+   "في الإثبات يفضّل المتكلمون a lot of مع الاثنين. وانتبه: a few تعني «بعض، وهذا يكفي»، أما few وحدها فتعني «قليل جدًا»."
+  ],
+  "forms": [
+   {
+    "form": "How many + جمع",
+    "when": "How many people?"
+   },
+   {
+    "form": "How much + ما لا يُعد",
+    "when": "How much time?"
+   },
+   {
+    "form": "a few + جمع",
+    "when": "a few minutes"
+   },
+   {
+    "form": "a little + ما لا يُعد",
+    "when": "a little salt"
+   }
+  ],
+  "examples": [
+   {
+    "en": "How many languages do you speak?",
+    "ar": "كم لغة تتكلم؟"
+   },
+   {
+    "en": "How much is this jacket?",
+    "ar": "بكم هذه السترة؟"
+   },
+   {
+    "en": "I have a few friends in London.",
+    "ar": "عندي بضعة أصدقاء في لندن."
+   },
+   {
+    "en": "Add a little oil.",
+    "ar": "أضف قليلًا من الزيت."
+   },
+   {
+    "en": "There isn't much traffic today.",
+    "ar": "لا يوجد ازدحام كثير اليوم."
+   },
+   {
+    "en": "She drinks a lot of water.",
+    "ar": "تشرب ماءً كثيرًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "How much brothers do you have?",
+    "right": "How many brothers do you have?",
+    "whyAr": "الإخوة يُعدون."
+   },
+   {
+    "wrong": "I have a little coins.",
+    "right": "I have a few coins.",
+    "whyAr": "النقود المعدنية تُعد."
+   },
+   {
+    "wrong": "He has much friends.",
+    "right": "He has a lot of friends.",
+    "whyAr": "الأصدقاء يُعدون، وفي الإثبات a lot of."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "How ____ sugar do you take?",
+    "choices": [
+     "much",
+     "many",
+     "few"
+    ],
+    "answer": "much",
+    "why": "السكر لا يُعد."
+   },
+   {
+    "q": "Wait ____ minutes, please.",
+    "choices": [
+     "a few",
+     "a little",
+     "much"
+    ],
+    "answer": "a few",
+    "why": "الدقائق تُعد."
+   },
+   {
+    "q": "\"Few people came to the show.\" The show was ____.",
+    "choices": [
+     "nearly empty",
+     "full",
+     "canceled"
+    ],
+    "answer": "nearly empty",
+    "why": "كلمة few بلا a تعني عددًا قليلًا جدًا."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: كم مرة تسافر في السنة؟ ابدأ بـ How many",
+    "given": "",
+    "answers": [
+     "How many times do you travel a year?",
+     "How many times a year do you travel?",
+     "How many times do you travel in a year?"
+    ],
+    "why": "المرات تُعد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كم من الوقت عندنا؟",
+    "given": "",
+    "answers": [
+     "How much time do we have?",
+     "How much time have we got?"
+    ],
+    "why": "الوقت لا يُعد."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن العدد وابدأ بـ How many",
+    "given": "There are ten rooms in the hotel.",
+    "answers": [
+     "How many rooms are there in the hotel?",
+     "How many rooms are in the hotel?"
+    ],
+    "why": "الغرف تُعد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح السؤال",
+    "given": "How many money do you need?",
+    "answers": [
+     "How much money do you need?"
+    ],
+    "why": "النقود لا تُعد في الإنجليزية."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: few أو little",
+    "given": "I speak a ____ English.",
+    "answers": [
+     "little"
+    ],
+    "why": "اللغة لا تُعد."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: few أو little",
+    "given": "I have a ____ questions for you.",
+    "answers": [
+     "few"
+    ],
+    "why": "الأسئلة تُعد."
+   },
+   {
+    "kind": "say",
+    "ask": "تريد أن تعرف سعر هذا القميص. اسأل",
+    "given": "",
+    "answers": [
+     "How much is this shirt?",
+     "How much is the shirt?",
+     "How much does this shirt cost?",
+     "How much is it?"
+    ],
+    "why": "السعر دائمًا بـ how much."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ a lot of بدل many",
+    "given": "Many tourists visit this island.",
+    "answers": [
+     "A lot of tourists visit this island."
+    ],
+    "why": "كلا التعبيرين صحيح مع الجمع."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "There isn't many space here.",
+    "answers": [
+     "There isn't much space here."
+    ],
+    "why": "المساحة لا تُعد هنا."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ليس معي مال كثير.",
+    "given": "",
+    "answers": [
+     "I don't have much money.",
+     "I don't have a lot of money.",
+     "I haven't got much money."
+    ],
+    "why": "مع النفي much."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "How ____ eggs do you need for the cake?",
+    "answers": [
+     "many"
+    ],
+    "why": "البيض يُعد."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Can you give me a few help?",
+    "answers": [
+     "Can you give me a little help?",
+     "Can you give me some help?"
+    ],
+    "why": "كلمة help لا تُعد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: بقيت بضعة أيام فقط. ابدأ بـ There",
+    "given": "",
+    "answers": [
+     "There are only a few days left.",
+     "There's only a few days left."
+    ],
+    "why": "الأيام تُعد، وleft تعني المتبقي."
+   },
+   {
+    "kind": "re",
+    "ask": "اسأل عن الكمية وابدأ بـ How much",
+    "given": "You drink two liters of water a day.",
+    "answers": [
+     "How much water do you drink a day?",
+     "How much water do you drink?"
+    ],
+    "why": "الماء لا يُعد."
+   }
+  ]
+ },
+ "log": []
+}

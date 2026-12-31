@@ -1,0 +1,257 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "It tends to, it would seem: hedging",
+  "titleAr": "التحفظ العلمي: لا تقطع بما لا تعرف",
+  "explain": [
+   "في الكتابة الأكاديمية والمهنية تُحسب عليك الجملة القاطعة. قارن: Coffee causes insomnia وCoffee may contribute to insomnia. الثانية أدق ويصعب نقضها.",
+   "للتحفظ أدوات: أفعال مثل tend to وappear to، وكلمات مثل largely وpossibly، وعبارات مثل The evidence suggests that. واحدة في الجملة تكفي، وتكديسها يضعف كلامك."
+  ],
+  "forms": [
+   {
+    "form": "tend to / appear to / seem to",
+    "when": "يميل إلى، يبدو أنه"
+   },
+   {
+    "form": "may / might / could",
+    "when": "ربما"
+   },
+   {
+    "form": "The data suggest that…",
+    "when": "تشير البيانات إلى"
+   },
+   {
+    "form": "in most cases, to some extent, largely",
+    "when": "في الغالب، إلى حد ما"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Children who read early tend to do well at school.",
+    "ar": "الأطفال الذين يقرؤون مبكرًا يميلون إلى التفوق في المدرسة."
+   },
+   {
+    "en": "The drug appears to reduce pain.",
+    "ar": "يبدو أن الدواء يخفف الألم."
+   },
+   {
+    "en": "This may partly explain the delay.",
+    "ar": "قد يفسر هذا جزءًا من التأخر."
+   },
+   {
+    "en": "The results suggest that sleep matters more than diet.",
+    "ar": "تشير النتائج إلى أن النوم أهم من الغذاء."
+   },
+   {
+    "en": "It would be a mistake to draw firm conclusions from one survey.",
+    "ar": "من الخطأ استخلاص نتائج قاطعة من استطلاع واحد."
+   },
+   {
+    "en": "To some extent, both sides are right.",
+    "ar": "إلى حد ما، الطرفان على حق."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "This study proves that phones destroy sleep. (دراسة واحدة صغيرة)",
+    "right": "This study suggests that phones may disrupt sleep.",
+    "whyAr": "دراسة صغيرة تشير ولا تثبت."
+   },
+   {
+    "wrong": "It may possibly perhaps be true.",
+    "right": "It may be true.",
+    "whyAr": "أداة تحفظ واحدة تكفي."
+   },
+   {
+    "wrong": "Everyone knows that tourism is good.",
+    "right": "Tourism is generally seen as beneficial.",
+    "whyAr": "تعميم بلا دليل."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Which claim is the easiest to defend?",
+    "choices": [
+     "Exercise tends to improve mood.",
+     "Exercise always cures sadness.",
+     "Exercise is the only answer to stress."
+    ],
+    "answer": "Exercise tends to improve mood.",
+    "why": "tend to تترك مجالًا للاستثناء."
+   },
+   {
+    "q": "The two events ____ to be connected, but we need more evidence.",
+    "choices": [
+     "appear",
+     "prove",
+     "know"
+    ],
+    "answer": "appear",
+    "why": "يحتاج إلى دليل بعد."
+   },
+   {
+    "q": "\"The plan was largely successful.\" This means ____.",
+    "choices": [
+     "mostly, but not completely",
+     "on a big scale",
+     "better than any other"
+    ],
+    "answer": "mostly, but not completely",
+    "why": "largely تعني في معظمه."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "خففها بـ tend to",
+    "given": "People who live alone eat out more.",
+    "answers": [
+     "People who live alone tend to eat out more."
+    ],
+    "why": "ميل لا قاعدة."
+   },
+   {
+    "kind": "re",
+    "ask": "خففها بـ may",
+    "given": "Stress causes headaches.",
+    "answers": [
+     "Stress may cause headaches."
+    ],
+    "why": "احتمال."
+   },
+   {
+    "kind": "re",
+    "ask": "خففها وابدأ بـ The figures suggest",
+    "given": "Sales are recovering.",
+    "answers": [
+     "The figures suggest that sales are recovering.",
+     "The figures suggest sales are recovering.",
+     "The figures suggest that sales may be recovering."
+    ],
+    "why": "الدليل هو الذي يتكلم."
+   },
+   {
+    "kind": "re",
+    "ask": "خففها بـ appears to",
+    "given": "The new law works.",
+    "answers": [
+     "The new law appears to work.",
+     "The new law appears to be working."
+    ],
+    "why": "حكم أولي."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة: تحفظ زائد",
+    "given": "It seems that it could perhaps be a mistake.",
+    "answers": [
+     "It seems to be a mistake.",
+     "It could be a mistake.",
+     "It seems that it is a mistake.",
+     "It may be a mistake.",
+     "Perhaps it is a mistake."
+    ],
+    "why": "أداة واحدة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Older drivers are tend to be more careful.",
+    "answers": [
+     "Older drivers tend to be more careful."
+    ],
+    "why": "tend فعل، فلا are."
+   },
+   {
+    "kind": "re",
+    "ask": "خففها بـ in most cases وابدأ بها",
+    "given": "The treatment works within a week.",
+    "answers": [
+     "In most cases, the treatment works within a week.",
+     "In most cases the treatment works within a week."
+    ],
+    "why": "تحدد مدى الحكم."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "To some ____, I share your concerns.",
+    "answers": [
+     "extent",
+     "degree"
+    ],
+    "why": "عبارة ثابتة بمعنى إلى حد ما."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: يبدو أن المشكلة أكبر مما توقعنا.",
+    "given": "",
+    "answers": [
+     "The problem appears to be bigger than we expected.",
+     "The problem seems to be bigger than we expected.",
+     "It seems that the problem is bigger than we expected.",
+     "The problem seems bigger than we expected.",
+     "It appears that the problem is bigger than we expected."
+    ],
+    "why": "seem أو appear."
+   },
+   {
+    "kind": "say",
+    "ask": "في اجتماع سألوك إن كان المشروع سيتأخر، ولست متأكدًا. أجب بحذر",
+    "given": "",
+    "answers": [
+     "It may be delayed.",
+     "It might be delayed.",
+     "It could be delayed.",
+     "There may be a delay.",
+     "There might be a delay.",
+     "There could be a delay.",
+     "It may be delayed, but it's too early to say."
+    ],
+    "why": "احتمال بلا قطع."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "خففها بـ tend to",
+    "given": "Small companies react faster.",
+    "answers": [
+     "Small companies tend to react faster."
+    ],
+    "why": "ميل لا قاعدة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "The evidence suggest that prices will fall.",
+    "answers": [
+     "The evidence suggests that prices will fall."
+    ],
+    "why": "evidence لا تُجمع وفعلها مفرد."
+   },
+   {
+    "kind": "re",
+    "ask": "خففها بـ might",
+    "given": "The noise is the reason he left.",
+    "answers": [
+     "The noise might be the reason he left."
+    ],
+    "why": "احتمال."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The project was ____ funded by donations: about ninety percent.",
+    "answers": [
+     "largely",
+     "mainly",
+     "mostly",
+     "chiefly"
+    ],
+    "why": "معظمه لا كله."
+   }
+  ]
+ },
+ "log": []
+}

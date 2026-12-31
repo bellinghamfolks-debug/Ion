@@ -4,7 +4,7 @@ Narrator: By nine o'clock that night, the message has reached nearly every telep
 Omar: Play it again. I want to hear myself saying something I never said. | شغّلوها مرة أخرى. أريد أن أسمعني أقول ما لم أقله قط.
 Lina: It even has your little laugh at the end. If I didn't know you, I'd believe it. | بل فيها ضحكتك القصيرة في آخرها. لو لم أكن أعرفك لصدقتها.
 Ben: How can a machine learn a man's laugh? | كيف تتعلم آلة ضحكة إنسان؟
-Lina: It needs only a minute of clean recording, and Omar talks on the radio every evening. | لا تحتاج إلا إلى دقيقة من تسجيل واضح، وعمر يتحدث على الراديو كل مساء.
+Lina: It needs only a minute of clean recording, and Omar has been on the radio for months. | لا تحتاج إلا إلى دقيقة من تسجيل واضح، وعمر على الراديو منذ أشهر.
 Mrs. Reed: Then we gave them the material ourselves. | إذن نحن من أعطيناهم المادة بأنفسنا.
 Omar: I had eleven customers today instead of eighty. A woman I've known for years asked me who had died. | جاءني اليوم أحد عشر زبونًا بدل ثمانين. سألتني امرأة أعرفها منذ سنوات من الذي مات.
 Mrs. Reed: And what did you tell her? | وماذا قلت لها؟
@@ -13,7 +13,7 @@ Ben: We should explain it on air tomorrow. People trust what they hear from us. 
 Lina: That's exactly what worries me. They trusted what they heard this time as well. | هذا بالضبط ما يقلقني. لقد وثقوا بما سمعوه هذه المرة أيضًا.
 Narrator: The next evening, Omar speaks for four minutes, calmly and clearly. | في المساء التالي يتحدث عمر أربع دقائق بهدوء ووضوح.
 Omar: So if a message frightens you, call the person before you call your neighbors. | فإذا أخافتكم رسالة فاتصلوا بصاحبها قبل أن تتصلوا بجيرانكم.
-Mrs. Reed: That was well said. I think it will be forgotten by the weekend. | كلام جميل. أظن أن الأمر سيُنسى قبل نهاية الأسبوع.
+Mrs. Reed: That was well said. I think it will be forgotten by the weekend. | كلام جميل. أظن أن الأمر سيُنسى بحلول نهاية الأسبوع.
 Narrator: The telephone lights up. Six people are waiting on the line. | يضيء الهاتف. ستة أشخاص ينتظرون على الخط.
 Lina: Harbor Radio, good evening. Yes, we did say that the first message was false. | راديو الميناء، مساء الخير. نعم، قلنا إن الرسالة الأولى كاذبة.
 Lina: The second message? What second message? | الرسالة الثانية؟ أي رسالة ثانية؟
@@ -22,7 +22,7 @@ Lina: Because it's your voice this time, Ben. You've just told the whole town th
 Ben: Sold? To whom? | تُباع؟ لمن؟
 Lina: To the fishermen, according to you. And you said that they had paid you to keep quiet. | للصيادين على حد قولك. وقلتَ إنهم دفعوا لك كي تسكت.
 Narrator: Outside, a stone hits the wall of the studio, and somebody runs away. | في الخارج يصطدم حجر بجدار الاستوديو ويهرب أحدهم.
-?How could someone copy Omar's voice?|by using recordings of the show|by asking him to read a text|by calling him at the café many times|يتحدث عمر على الراديو كل مساء، ودقيقة واضحة تكفي.
+?How could someone copy Omar's voice?|by using recordings of the show|by asking him to read a text|by calling him at the café many times|عمر على الراديو منذ أشهر، ودقيقة واضحة تكفي.
 ?What does Lina worry about?|People believe whatever they hear.|Nobody listens to the radio.|Omar speaks much too quickly on the air.|قالت إنهم وثقوا بما سمعوه هذه المرة أيضًا.
 ?What does the second message claim?|The school has been sold in secret.|The fishermen are all leaving the town.|The radio station is closing down.|بصوت بن: المدرسة تُباع للصيادين وقد دفعوا له ليسكت.
 +recording|تسجيل
@@ -113,7 +113,7 @@ Mrs. Reed: It's a perfectly good tap. | إنه صنبور جيد تمامًا.
 Ben: In these messages, there's no room. The voices are speaking from nowhere. | في هذه الرسائل لا توجد غرفة. الأصوات تتكلم من لا مكان.
 Lina: Wait, play Omar's again. Count his breaths. | مهلًا، شغّل رسالة عمر مرة أخرى. عُدّوا أنفاسه.
 Narrator: They listen, with their heads close together. | يستمعون ورؤوسهم متقاربة.
-Omar: I don't breathe! I speak for half a minute, and I don't take a single breath! | أنا لا أتنفس! أتكلم نصف دقيقة ولا آخذ نفسًا واحدًا!
+Omar: I don't breathe! A whole message, and I don't take a single breath! | أنا لا أتنفس! رسالة كاملة ولا آخذ فيها نفسًا واحدًا!
 Lina: "Start where the sea breathes." Ellen would have enjoyed this. | «ابدأ من حيث يتنفس البحر». كانت إلين ستستمتع بهذا.
 Ben: So we have a way to tell a false voice from a real one, at least for now. | إذن لدينا طريقة لتمييز الصوت المزيف من الحقيقي، في الوقت الحاضر على الأقل.
 Omar: For now? | في الوقت الحاضر؟
@@ -150,14 +150,14 @@ Ben: And the seventh letter? | والرسالة السابعة؟
 Lina: It isn't addressed to the station. It's addressed to me. | ليست موجهة إلى المحطة، بل إليّ.
 Omar: What does it say? | ماذا تقول؟
 Lina: "You said hello to me at the bus stop. You were the only one. I know you are new here too. Toby." | «ألقيتِ عليّ التحية عند موقف الحافلة. كنتِ الوحيدة. أعرف أنك جديدة هنا أيضًا. توبي».
-Mrs. Reed: That's why he left your voice alone. | لهذا ترك صوتك وشأنه.
+Mrs. Reed: Then that's why he left your voice alone, I suppose. | أظن أن هذا إذن سبب تركه صوتك وشأنه.
 Omar: I'm furious with him, and I also want to hide under this table. | أنا غاضب منه جدًا، وأريد أيضًا أن أختبئ تحت هذه الطاولة.
 Ben: Being hurt doesn't give him the right to hurt people. | كونه مجروحًا لا يعطيه الحق في جرح الناس.
 Mrs. Reed: No, it doesn't. But if we'd answered one letter out of seven, we might have been having a play tonight instead of a police matter. | لا، لا يعطيه. لكن لو رددنا على رسالة واحدة من سبع لكنا الليلة نقدم مسرحية بدل قضية للشرطة.
 Lina: There's an address. Hill Street, number four. | هناك عنوان. شارع هيل، رقم أربعة.
 ?What had the group done with the letters?|kept them without replying|thrown them into the sea|read them aloud on the air|وضعوها في صندوق كُتب عليه لاحقًا ولم يردوا.
 ?What do Omar, Ben and Nora have in common?|Each had turned the boy away.|Each had asked for his play.|Each had written a letter to Lina.|وعده عمر ونسي، وانشغل بن، وأغلقت نورا الباب.
-?Why wasn't Lina's voice copied?|She had once been kind to him.|She had never been on the radio.|She had a very difficult accent.|كانت الوحيدة التي ألقت عليه التحية.
+?Why does Nora think Lina's voice was spared?|She had once been kind to him.|She had never been on the radio.|She had a very difficult accent.|كانت الوحيدة التي ألقت عليه التحية.
 +handwriting|خط اليد
 +sound effects|مؤثرات صوتية
 +reply|يرد
@@ -169,7 +169,7 @@ Narrator: Lina and Mrs. Reed go alone. Too many visitors would look like an army
 Toby: My mom's at work. She works nights at the hospital. | أمي في العمل. إنها تعمل ليلًا في المستشفى.
 Mrs. Reed: It's you we came to see, Toby. I believe I owe you a cup of tea and an open door. | جئنا لنراك أنت يا توبي. أظن أنني مدينة لك بفنجان شاي وباب مفتوح.
 Toby: You found the letters. | لقد وجدتم الرسائل.
-Lina: Eleven months too late. We should have answered you, and I'm truly sorry that we didn't. | متأخرين أحد عشر شهرًا. كان علينا أن نرد عليك، وأنا آسفة حقًا لأننا لم نفعل.
+Lina: Months too late. We should have answered you, and I'm truly sorry that we didn't. | متأخرين أشهرًا. كان علينا أن نرد عليك، وأنا آسفة حقًا لأننا لم نفعل.
 Narrator: He had clearly prepared himself for shouting. He doesn't know what to do with an apology. | من الواضح أنه هيأ نفسه للصراخ. لا يعرف ماذا يفعل بالاعتذار.
 Toby: The first one was meant to be a joke. I thought Omar would laugh, and you'd ask who was so good at voices. | كانت الأولى مزحة. ظننت أن عمر سيضحك وأنكم ستسألون من هذا البارع في الأصوات.
 Lina: People stopped eating at his café, Toby. | توقف الناس عن الأكل في مقهاه يا توبي.
@@ -188,7 +188,7 @@ Toby: What happened to him? | ماذا حدث له؟
 Mrs. Reed: He waited thirty-six years to say so. I wouldn't recommend it. | انتظر ستًا وثلاثين سنة ليعترف. لا أنصح بذلك.
 Toby: Are you going to call the police? | هل ستتصلان بالشرطة؟
 Lina: That's for Omar and Ben to decide, and for your mother to know first. But there's something only you can do. | هذا قرار عمر وبن، وعلى أمك أن تعرف أولًا. لكن هناك شيئًا لا يستطيع أحد غيرك فعله.
-?How does Lina begin the conversation?|by apologizing to Toby|by threatening to call the police|by asking for the program|اعتذرت له لأنهم لم يردوا على رسائله.
+?What does Lina do when she first speaks to Toby?|by apologizing to Toby|by threatening to call the police|by asking for the program|اعتذرت له لأنهم لم يردوا على رسائله.
 ?Why did Toby continue after the first message?|He enjoyed being heard at last.|He was paid by three boys.|He wanted Omar to lose all his listeners.|كانت البلدة كلها تستمع إلى شيء صنعه لأول مرة.
 ?What does Mrs. Reed's story teach Toby?|It is better to admit a mistake quickly.|It is easy to repair an old switch.|It is wise to wait until people forget.|انتظر السيد كرين ستًا وثلاثين سنة ليعترف، وهي لا تنصح بذلك.
 +army|جيش
@@ -204,7 +204,7 @@ Mrs. Reed: We're not in the studio tonight. We're in my kitchen, with the window
 Omar: Two weeks ago, you asked us for an answer. He's sitting next to me, and he's shaking. | قبل أسبوعين طلبتم منا جوابًا. إنه يجلس بجانبي وهو يرتجف.
 Toby: My name is Toby Marsh. I made the first two messages. Nobody forced me, and I'm not going to tell you it was a joke. | اسمي توبي مارش. أنا من صنع الرسالتين الأوليين. لم يجبرني أحد، ولن أقول لكم إنها كانت مزحة.
 Narrator: He reads for three minutes, and he breathes in all the wrong places. | يقرأ ثلاث دقائق، ويأخذ أنفاسه في كل المواضع الخطأ.
-Toby: Omar, I'm working in your café every Saturday until the money is paid back. Mr. Moran, I didn't write yours, but I built the tool that did it. I'm sorry. | عمر، سأعمل في مقهاك كل سبت حتى أسدد المال. سيد موران، لم أكتب رسالتك، لكني صنعت الأداة التي صنعتها. أنا آسف.
+Toby: Omar, I'm working in your café every Saturday until the money is paid back. Mr. Moran, I didn't write yours, but it was probably made with my tool. I'm sorry. | عمر، سأعمل في مقهاك كل سبت حتى أسدد المال. سيد موران، لم أكتب رسالتك، لكنها صُنعت على الأرجح بأداتي. أنا آسف.
 Lina: The line is open now. You can say whatever you like to him, provided you say it in your own voice. | الخط مفتوح الآن. يمكنكم أن تقولوا له ما تشاؤون، بشرط أن تقولوه بأصواتكم.
 Narrator: The telephone rings before she has finished the sentence. | يرن الهاتف قبل أن تكمل الجملة.
 Woman: It's Helen Price. My mother slept with the lights on for a week. I want him to know that. | معكم هيلين برايس. نامت أمي أسبوعًا والأضواء مشتعلة. أريده أن يعرف ذلك.

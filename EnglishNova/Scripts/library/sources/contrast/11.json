@@ -12,9 +12,9 @@
     "whyAr": "ينقل المتعلم هنا صياغة العربية مباشرة (أعيش هنا منذ...) مستخدمًا المضارع البسيط، بينما تفرض الإنجليزية استخدام المضارع التام لوجود since للإشارة إلى حدث بدأ في الماضي ومستمر حتى الحاضر."
    },
    {
-    "wrong": "I didn't finish the report yet.",
+    "wrong": "I haven't finish the report yet.",
     "right": "I haven't finished the report yet.",
-    "whyAr": "تُستعمل كلمة yet للدلالة على أن الحدث كان متوقعًا ومرتبطًا باللحظة الحالية، ولذلك تتطلب نفي الفعل في صيغة المضارع التام وليس الماضي البسيط في الإنجليزية القياسية."
+    "whyAr": "بعد have وhaven't يأتي التصريف الثالث finished. وستسمع أيضًا في أمريكا I didn't finish the report yet، وهو مقبول في الحديث."
    },
    {
     "wrong": "We have visited our uncle yesterday.",
@@ -22,9 +22,9 @@
     "whyAr": "عند ذكر وقت محدد ومكتمل في الماضي مثل yesterday أو last week، يجب استخدام الماضي البسيط، ويمتنع استخدام المضارع التام."
    },
    {
-    "wrong": "Did you ever try camel milk?",
-    "right": "Have you ever tried camel milk?",
-    "whyAr": "عند السؤال عن تجربة خاضها الشخص في أي وقت من حياته حتى هذه اللحظة، نستخدم المضارع التام مع ever. قد تسمع Did you ever في الحديث الأمريكي، لكن المضارع التام هو المعتمد في الاختبارات."
+    "wrong": "How long do you know Huda?",
+    "right": "How long have you known Huda?",
+    "whyAr": "المعرفة بدأت في الماضي وما زالت مستمرة، فنستخدم have مع التصريف الثالث known."
    }
   ],
   "examples": [
@@ -71,7 +71,7 @@
     "why": "الحدث وقع واكتمل في الماضي القريب لكن نتيجته (الماء المسكوب على الأرض) واضحة في الحاضر، وهو المعنى الأساسي للمضارع التام."
    },
    {
-    "q": "____ Tariq ever worked in customer service before this job?",
+    "q": "____ Tariq ever worked in customer service?",
     "choices": [
      "Has",
      "Did",

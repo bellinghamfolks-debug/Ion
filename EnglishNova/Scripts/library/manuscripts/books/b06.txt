@@ -9,8 +9,8 @@ Karim: I have a steady job, a baby on the way and a bad back. Tell me why I'm he
 Joe: Because you hate that job. And because you're the only person I know who can hear what's wrong with an engine. | لأنك تكره تلك الوظيفة. ولأنك الوحيد الذي أعرفه يسمع علة المحرك.
 Narrator: They had met at fifteen, under a broken bus. Joe talked to the driver, and Karim repaired the bus. | التقيا في الخامسة عشرة تحت حافلة معطلة. تحدث جو مع السائق وأصلح كريم الحافلة.
 Karim: How much money do we need? | كم نحتاج من المال؟
-Joe: Eight thousand to open the doors. I've got two. | ثمانية آلاف لنفتح الأبواب. لدي ألفان.
-Karim: I've got three, but it's for the baby. | لدي ثلاثة، لكنها للطفل.
+Joe: Eight thousand to open the doors. I've got two, and the bank will lend us three. | نحتاج إلى ثمانية آلاف لنفتح الورشة. لديّ ألفان، وسيقرضنا البنك ثلاثة آلاف.
+Karim: I've got three, but it's for the baby. | لديّ ثلاثة آلاف، لكنني ادّخرتها للمولود.
 Joe: Then keep it. I'm serious. I'd rather lose the garage than your wife's good opinion. | احتفظ بها إذن. أنا جاد. أفضّل أن أخسر الكراج على أن أخسر رأي زوجتك الحسن فيّ.
 Narrator: Karim walked around the old car lift. He pushed a button, expecting nothing. | دار كريم حول الرافعة القديمة. ضغط زرًا وهو لا يتوقع شيئًا.
 Narrator: Slowly, with a long complaint, the lift began to rise. | ببطء ومع أنين طويل بدأت الرافعة ترتفع.
@@ -60,7 +60,7 @@ Joe: I know, I know. I only wanted to hear how it sounded. | أعرف، أعرف
 Narrator: In October, a truck delivered a silver sports car, and behind it came its owner. | في أكتوبر أوصلت شاحنة سيارة رياضية فضية، وجاء خلفها صاحبها.
 Mr. Voss: 1967. There are only thirty of them left in the world. I'm told that you listen to engines. | عام 1967. لم يبقَ منها في العالم سوى ثلاثين. قيل لي إنكم تصغون إلى المحركات.
 Joe: My partner does. I listen to the owners. | شريكي يفعل. أنا أصغي إلى المُلّاك.
-Mr. Voss: I need it running by the first of December. I'll pay fifteen thousand. | أريدها أن تعمل قبل الأول من ديسمبر. سأدفع خمسة عشر ألفًا.
+Mr. Voss: I need it running by the first of December. I'll pay fifteen thousand. | أريدها أن تعمل بحلول الأول من ديسمبر. سأدفع خمسة عشر ألفًا.
 Narrator: Joe had to put down his cup. Fifteen thousand would clear every bill in the drawer. | اضطر جو إلى أن يضع فنجانه. خمسة عشر ألفًا تسدد كل فاتورة في الدرج.
 Karim: Can I have a look before we say yes? | هل لي أن ألقي نظرة قبل أن نوافق؟
 Narrator: He spent an hour under the car, and when he came out, he wasn't smiling. | أمضى ساعة تحت السيارة، وحين خرج لم يكن يبتسم.
@@ -118,7 +118,7 @@ Joe: I made a mistake. It's ten in the morning, so technically it's before lunch
 Narrator: Karim tried not to laugh, and he failed. | حاول كريم ألا يضحك ففشل.
 Karim: How much do we owe, altogether? | كم علينا من الديون إجمالًا؟
 Joe: Eleven thousand and some change. They'll close us in January. | أحد عشر ألفًا وكسور. سيغلقوننا في يناير.
-Karim: Then they'll close us in January. But we give the check back today. | فليغلقونا في يناير إذن. لكننا سنعيد الشيك اليوم.
+Karim: Then they'll close us in January. But we're returning the money today. | سيغلقون ورشتنا في يناير إذن. لكننا سنردّ المال اليوم.
 Narrator: Mr. Voss didn't shout. Men like him rarely have to. | لم يصرخ السيد فوس. نادرًا ما يحتاج أمثاله إلى ذلك.
 Mr. Voss: You're turning down more money than this place is worth. | أنتما ترفضان مالًا أكثر مما يساويه هذا المكان.
 Karim: We'd be glad to rebuild the frame properly. It would take three months, and you'd have to tell the buyer. | يسعدنا أن نعيد بناء الهيكل كما ينبغي. سيستغرق ذلك ثلاثة أشهر، وسيكون عليك أن تخبر المشتري.
@@ -131,7 +131,7 @@ Narrator: That night, Joe took a pen and added a third line to the calendar. | �
 Joe: "Three: if you're scared, say it out loud." | «ثالثًا: إن كنت خائفًا فقلها بصوت عالٍ».
 Karim: I'm scared, Joe. | أنا خائف يا جو.
 Joe: So am I. Do you want some bad coffee? | وأنا كذلك. هل تريد بعض القهوة السيئة؟
-?What do they decide to do with the money?|return it the same day|use half of it for bills|keep it until December|قال كريم إنهما سيعيدان الشيك اليوم.
+?What do they decide to do with the money?|return it the same day|use half of it for bills|keep it until December|قال كريم إنهما سيردّان المبلغ في اليوم نفسه.
 ?What do they offer Mr. Voss instead?|an honest, slower repair|a lower price for the engine|another car of the same year|إعادة بناء الهيكل كما ينبغي مع إخبار المشتري.
 ?What is the third rule?|to admit when you are afraid|to refuse rich customers|to drink better coffee|كتب جو: إن كنت خائفًا فقلها بصوت عالٍ.
 +turning down|يرفض
@@ -153,7 +153,7 @@ Karim: Are you offering us a job? | هل تعرضين علينا عملًا؟
 Woman: A contract, for three years. I'd pay the first six months in advance, if you can start with a fire truck. | عقدًا لثلاث سنوات. سأدفع أول ستة أشهر مقدمًا إن استطعتما البدء بسيارة إطفاء.
 Joe: A fire truck. Karim, she has a fire truck. | سيارة إطفاء. كريم، لديها سيارة إطفاء.
 Karim: Breathe, Joe. | تنفس يا جو.
-Narrator: That evening, they put the unpaid bills in a metal bucket in the yard and burned them, one by one. | ذلك المساء وضعا الفواتير القديمة في دلو معدني في الساحة وأحرقاها واحدة واحدة.
+Narrator: That evening, they paid the old bills, marked each one PAID and pinned the last one beside the rules. | ذلك المساء سددا الفواتير القديمة، وكتبا على كل واحدة «مدفوعة»، وعلقا الأخيرة بجانب القواعد.
 Narrator: The bus driver came, with pizza. Leila came, with the baby, who slept through everything. | جاءت سائقة الحافلة ومعها البيتزا. وجاءت ليلى ومعها الطفل الذي نام رغم كل شيء.
 Customer: What are you going to call this place? There's still no name on the door. | ماذا ستسميان هذا المكان؟ ما زال الباب بلا اسم.
 Narrator: Karim looked at the tree, which nobody had had the heart to cut down. It was full of small green leaves, in the middle of winter. | نظر كريم إلى الشجرة التي لم يطاوع قلب أحد قطعها. كانت مليئة بأوراق خضراء صغيرة في عز الشتاء.

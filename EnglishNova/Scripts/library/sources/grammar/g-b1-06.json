@@ -1,0 +1,252 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "If it rains: real conditions",
+  "titleAr": "الشرط الممكن",
+  "explain": [
+   "شرط ممكن ونتيجة في المستقبل: بعد if مضارع بسيط، وفي النتيجة will. لا نضع will بعد if.",
+   "وللحقائق الدائمة نستعمل المضارع في الطرفين: If you heat ice, it melts. وكلمة unless تعني «إلا إذا»."
+  ],
+  "forms": [
+   {
+    "form": "If + مضارع، will + فعل",
+    "when": "احتمال حقيقي"
+   },
+   {
+    "form": "If + مضارع، مضارع",
+    "when": "حقيقة دائمة"
+   },
+   {
+    "form": "If + مضارع، أمر",
+    "when": "تعليمات"
+   },
+   {
+    "form": "unless = if … not",
+    "when": "إلا إذا"
+   }
+  ],
+  "examples": [
+   {
+    "en": "If it rains, we'll stay home.",
+    "ar": "إذا أمطرت سنبقى في البيت."
+   },
+   {
+    "en": "I'll call you if I'm late.",
+    "ar": "سأتصل بك إذا تأخرت."
+   },
+   {
+    "en": "If you mix blue and yellow, you get green.",
+    "ar": "إذا خلطت الأزرق والأصفر حصلت على الأخضر."
+   },
+   {
+    "en": "If you see Ali, tell him I'm here.",
+    "ar": "إذا رأيت عليًا فأخبره أني هنا."
+   },
+   {
+    "en": "We'll miss the train unless we run.",
+    "ar": "سيفوتنا القطار إلا إذا ركضنا."
+   },
+   {
+    "en": "What will you do if they say no?",
+    "ar": "ماذا ستفعل إذا رفضوا؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "If I will see him, I will tell him.",
+    "right": "If I see him, I'll tell him.",
+    "whyAr": "لا will بعد if."
+   },
+   {
+    "wrong": "Unless you don't hurry, we'll be late.",
+    "right": "Unless you hurry, we'll be late.",
+    "whyAr": "كلمة unless فيها معنى النفي."
+   },
+   {
+    "wrong": "If you need help you call me.",
+    "right": "If you need help, call me.",
+    "whyAr": "التعليمات بصيغة الأمر."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "If the shop ____ closed, I'll go tomorrow.",
+    "choices": [
+     "is",
+     "will be",
+     "would be"
+    ],
+    "answer": "is",
+    "why": "مضارع بعد if."
+   },
+   {
+    "q": "You won't pass ____ you study.",
+    "choices": [
+     "unless",
+     "if",
+     "when"
+    ],
+    "answer": "unless",
+    "why": "إلا إذا."
+   },
+   {
+    "q": "If you ____ water to 100 degrees, it boils.",
+    "choices": [
+     "heat",
+     "will heat",
+     "heated"
+    ],
+    "answer": "heat",
+    "why": "حقيقة دائمة."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ if وابدأ بها",
+    "given": "Maybe the bus will be late. Then I'll take a taxi.",
+    "answers": [
+     "If the bus is late, I'll take a taxi.",
+     "If the bus is late, I will take a taxi."
+    ],
+    "why": "مضارع بعد if."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ unless",
+    "given": "If you don't leave now, you'll miss your flight.",
+    "answers": [
+     "Unless you leave now, you'll miss your flight.",
+     "You'll miss your flight unless you leave now.",
+     "Unless you leave now, you will miss your flight."
+    ],
+    "why": "unless بلا نفي بعدها."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: إذا احتجت إلى مساعدة فاتصل بي.",
+    "given": "",
+    "answers": [
+     "If you need help, call me.",
+     "Call me if you need help.",
+     "If you need any help, call me."
+    ],
+    "why": "تعليمات."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "If she will come, I will be happy.",
+    "answers": [
+     "If she comes, I will be happy.",
+     "If she comes, I'll be happy."
+    ],
+    "why": "لا will بعد if."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ماذا سيحدث إذا ضغطت هذا الزر؟",
+    "given": "",
+    "answers": [
+     "What will happen if I press this button?",
+     "What happens if I press this button?",
+     "What will happen if I push this button?"
+    ],
+    "why": "السؤال في جهة النتيجة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة not hurry",
+    "given": "If you ____, the food will get cold.",
+    "answers": [
+     "don't hurry"
+    ],
+    "why": "نفي المضارع بعد if."
+   },
+   {
+    "kind": "say",
+    "ask": "صديقتك مترددة في السفر وحدها. قل لها إنك ستذهب معها إذا أرادت",
+    "given": "",
+    "answers": [
+     "If you want, I'll go with you.",
+     "I'll go with you if you want.",
+     "If you want, I'll come with you.",
+     "I'll come with you if you want.",
+     "If you like, I'll go with you."
+    ],
+    "why": "عرض مشروط."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Unless it doesn't rain, the plants will die.",
+    "answers": [
+     "Unless it rains, the plants will die."
+    ],
+    "why": "unless تكفي للنفي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "If the baby ____ up, give her some milk.",
+    "answers": [
+     "wakes"
+    ],
+    "why": "مفرد غائب."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لن أذهب إلا إذا ذهبت أنت.",
+    "given": "",
+    "answers": [
+     "I won't go unless you go.",
+     "I won't go unless you do.",
+     "I will not go unless you go."
+    ],
+    "why": "unless فيها معنى النفي."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "اجمعهما بـ if وابدأ بها",
+    "given": "Maybe I'll finish early. Then we'll go out.",
+    "answers": [
+     "If I finish early, we'll go out.",
+     "If I finish early, we will go out."
+    ],
+    "why": "مضارع بعد if."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "What will we do if the plane will be late?",
+    "answers": [
+     "What will we do if the plane is late?"
+    ],
+    "why": "لا will بعد if."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ unless",
+    "given": "I'll be there at six if there isn't any traffic.",
+    "answers": [
+     "I'll be there at six unless there's traffic.",
+     "I'll be there at six unless there is traffic.",
+     "I'll be there at six unless there's some traffic."
+    ],
+    "why": "نحذف النفي."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بصيغة have",
+    "given": "If he ____ time, he'll fix it tonight.",
+    "answers": [
+     "has"
+    ],
+    "why": "مضارع بعد if."
+   }
+  ]
+ },
+ "log": []
+}

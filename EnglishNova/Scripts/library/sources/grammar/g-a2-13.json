@@ -1,0 +1,241 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "Always, usually, never",
+  "titleAr": "دائمًا وعادة وأبدًا: موضع الظرف",
+  "explain": [
+   "كلمات التكرار تأتي قبل الفعل الأساسي: I always lock the door. لكنها تأتي بعد am وis وare: He is always late.",
+   "كلمة never نفي كامل، فلا نضع معها don't. أما العبارات الطويلة مثل twice a week فتأتي في آخر الجملة."
+  ],
+  "forms": [
+   {
+    "form": "always, usually, often",
+    "when": "100٪، 80٪، 60٪ تقريبًا"
+   },
+   {
+    "form": "sometimes, rarely, never",
+    "when": "40٪، 10٪، 0٪ تقريبًا"
+   },
+   {
+    "form": "once / twice / three times a week",
+    "when": "في آخر الجملة"
+   },
+   {
+    "form": "How often do you…?",
+    "when": "كم مرة؟"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I usually have lunch at one.",
+    "ar": "عادة أتغدى في الواحدة."
+   },
+   {
+    "en": "She's never angry.",
+    "ar": "لا تغضب أبدًا."
+   },
+   {
+    "en": "We often walk by the sea.",
+    "ar": "كثيرًا ما نمشي قرب البحر."
+   },
+   {
+    "en": "He rarely calls.",
+    "ar": "نادرًا ما يتصل."
+   },
+   {
+    "en": "I go to the gym twice a week.",
+    "ar": "أذهب إلى النادي مرتين في الأسبوع."
+   },
+   {
+    "en": "How often do you see your parents?",
+    "ar": "كم مرة ترى والديك؟"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "I go always by bus.",
+    "right": "I always go by bus.",
+    "whyAr": "الظرف قبل الفعل."
+   },
+   {
+    "wrong": "He always is tired.",
+    "right": "He is always tired.",
+    "whyAr": "الظرف بعد is."
+   },
+   {
+    "wrong": "I don't never smoke.",
+    "right": "I never smoke.",
+    "whyAr": "نفي واحد."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Choose the natural sentence.",
+    "choices": [
+     "They sometimes eat out.",
+     "They eat sometimes out.",
+     "Sometimes they out eat."
+    ],
+    "answer": "They sometimes eat out.",
+    "why": "الظرف قبل الفعل."
+   },
+   {
+    "q": "The bus ____ on time.",
+    "choices": [
+     "is usually",
+     "usually is",
+     "usually"
+    ],
+    "answer": "is usually",
+    "why": "بعد is في الجملة العادية."
+   },
+   {
+    "q": "\"____ do you check your messages?\" \"Every hour.\"",
+    "choices": [
+     "How often",
+     "How long",
+     "How many"
+    ],
+    "answer": "How often",
+    "why": "سؤال عن التكرار."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "أضف always في مكانها",
+    "given": "I read before bed.",
+    "answers": [
+     "I always read before bed."
+    ],
+    "why": "قبل الفعل."
+   },
+   {
+    "kind": "re",
+    "ask": "أضف often في مكانها",
+    "given": "My son is late for school.",
+    "answers": [
+     "My son is often late for school."
+    ],
+    "why": "بعد is."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: لا أشرب القهوة أبدًا.",
+    "given": "",
+    "answers": [
+     "I never drink coffee."
+    ],
+    "why": "بلا don't."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: كم مرة تسافر؟",
+    "given": "",
+    "answers": [
+     "How often do you travel?"
+    ],
+    "why": "سؤال عن التكرار."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "She doesn't never eat fish.",
+    "answers": [
+     "She never eats fish."
+    ],
+    "why": "نحذف doesn't فتعود s."
+   },
+   {
+    "kind": "re",
+    "ask": "أضف twice a month في مكانها",
+    "given": "We visit our village.",
+    "answers": [
+     "We visit our village twice a month."
+    ],
+    "why": "في آخر الجملة."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك الطبيب: How often do you exercise? قل ثلاث مرات في الأسبوع",
+    "given": "",
+    "answers": [
+     "Three times a week.",
+     "I exercise three times a week."
+    ],
+    "why": "العبارة في آخر الجملة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Usually I am at home in the evening usually.",
+    "answers": [
+     "I am usually at home in the evening.",
+     "I'm usually at home in the evening.",
+     "Usually I am at home in the evening."
+    ],
+    "why": "يكفي ظرف واحد."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: هو دائمًا مشغول.",
+    "given": "",
+    "answers": [
+     "He is always busy.",
+     "He's always busy."
+    ],
+    "why": "بعد is."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة: مرة في السنة",
+    "given": "I see the dentist ____ a year.",
+    "answers": [
+     "once"
+    ],
+    "why": "once تعني مرة واحدة."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "أضف never في مكانها",
+    "given": "My father is at home on Mondays.",
+    "answers": [
+     "My father is never at home on Mondays."
+    ],
+    "why": "بعد is."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "They go rarely to the cinema.",
+    "answers": [
+     "They rarely go to the cinema."
+    ],
+    "why": "قبل الفعل."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أحيانًا أنسى مفاتيحي.",
+    "given": "",
+    "answers": [
+     "I sometimes forget my keys.",
+     "Sometimes I forget my keys.",
+     "Sometimes, I forget my keys."
+    ],
+    "why": "يجوز أن تبدأ الجملة بـ sometimes."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "How ____ do you wash your car?",
+    "answers": [
+     "often"
+    ],
+    "why": "سؤال عن التكرار."
+   }
+  ]
+ },
+ "log": []
+}

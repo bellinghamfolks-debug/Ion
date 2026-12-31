@@ -1,0 +1,253 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "She said that…",
+  "titleAr": "نقل الكلام: الجمل الخبرية",
+  "explain": [
+   "حين ننقل كلام شخص بعد مدة نرجع الزمن خطوة إلى الوراء: \"I'm tired\" → He said he was tired. وتتغير الضمائر معه.",
+   "say لا تأخذ شخصًا مباشرة، وtell لا بد لها من شخص: She said that… / She told me that… وإذا كان الأمر ما زال صحيحًا جاز إبقاء الزمن."
+  ],
+  "forms": [
+   {
+    "form": "am / is → was",
+    "when": "I'm busy → he was busy"
+   },
+   {
+    "form": "do → did",
+    "when": "I live → she lived"
+   },
+   {
+    "form": "will → would, can → could",
+    "when": "وعد وقدرة"
+   },
+   {
+    "form": "did / have done → had done",
+    "when": "ماضٍ أقدم"
+   }
+  ],
+  "examples": [
+   {
+    "en": "He said he was busy.",
+    "ar": "قال إنه مشغول."
+   },
+   {
+    "en": "She told me she lived alone.",
+    "ar": "أخبرتني أنها تعيش وحدها."
+   },
+   {
+    "en": "They said they would call.",
+    "ar": "قالوا إنهم سيتصلون."
+   },
+   {
+    "en": "I told him I couldn't come.",
+    "ar": "أخبرته أنني لا أستطيع المجيء."
+   },
+   {
+    "en": "She said she had lost the key.",
+    "ar": "قالت إنها أضاعت المفتاح."
+   },
+   {
+    "en": "You said you'd help me!",
+    "ar": "قلت إنك ستساعدني!"
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He said me he was ill.",
+    "right": "He told me he was ill.",
+    "whyAr": "say لا تأخذ شخصًا مباشرة."
+   },
+   {
+    "wrong": "She told that she was late.",
+    "right": "She said that she was late.",
+    "whyAr": "tell تحتاج إلى شخص."
+   },
+   {
+    "wrong": "He said I am hungry. (الجائع هو)",
+    "right": "He said he was hungry.",
+    "whyAr": "يتغير الضمير والزمن."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "\"I'll be there.\" → He promised he ____ there.",
+    "choices": [
+     "would be",
+     "will was",
+     "was be"
+    ],
+    "answer": "would be",
+    "why": "will تصير would."
+   },
+   {
+    "q": "My sister ____ me the news.",
+    "choices": [
+     "told",
+     "said",
+     "spoke"
+    ],
+    "answer": "told",
+    "why": "شخص مباشرة بعد الفعل."
+   },
+   {
+    "q": "\"I can't swim.\" → She said she ____ swim.",
+    "choices": [
+     "couldn't",
+     "can't not",
+     "didn't can"
+    ],
+    "answer": "couldn't",
+    "why": "can تصير could."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ He said",
+    "given": "\"I am tired.\"",
+    "answers": [
+     "He said he was tired.",
+     "He said that he was tired."
+    ],
+    "why": "am تصير was."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ She told me",
+    "given": "\"I don't eat meat.\"",
+    "answers": [
+     "She told me she didn't eat meat.",
+     "She told me that she didn't eat meat."
+    ],
+    "why": "don't تصير didn't."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ They said",
+    "given": "\"We will come on Friday.\"",
+    "answers": [
+     "They said they would come on Friday.",
+     "They said that they would come on Friday.",
+     "They said they'd come on Friday."
+    ],
+    "why": "will تصير would."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ He said",
+    "given": "\"I have finished.\"",
+    "answers": [
+     "He said he had finished.",
+     "He said that he had finished.",
+     "He said he'd finished."
+    ],
+    "why": "have تصير had."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "My mother said me to wait.",
+    "answers": [
+     "My mother told me to wait."
+    ],
+    "why": "أمر منقول بـ tell شخص to."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: قال إنه لا يعرف.",
+    "given": "",
+    "answers": [
+     "He said he didn't know.",
+     "He said that he didn't know."
+    ],
+    "why": "don't تصير didn't."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أخبرتني أنها ستسافر.",
+    "given": "",
+    "answers": [
+     "She told me she would travel.",
+     "She told me that she would travel.",
+     "She told me she was going to travel.",
+     "She told me she'd travel."
+    ],
+    "why": "will تصير would."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل: said أو told",
+    "given": "You never ____ me that you were married!",
+    "answers": [
+     "told"
+    ],
+    "why": "بعدها شخص."
+   },
+   {
+    "kind": "say",
+    "ask": "سألك المدير عن سامي، وسامي قال لك: I can't come today. انقل كلامه وابدأ بـ He said",
+    "given": "",
+    "answers": [
+     "He said he couldn't come today.",
+     "He said that he couldn't come today.",
+     "He said he can't come today.",
+     "He said that he can't come today."
+    ],
+    "why": "يجوز إبقاء can't لأن اليوم لم ينتهِ."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد إليها كلام المتكلم نفسه",
+    "given": "She said she was looking for her cat.",
+    "answers": [
+     "\"I'm looking for my cat.\"",
+     "\"I am looking for my cat.\""
+    ],
+    "why": "نعكس الخطوات."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ She said",
+    "given": "\"I can drive.\"",
+    "answers": [
+     "She said she could drive.",
+     "She said that she could drive."
+    ],
+    "why": "can تصير could."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "He told that the shop was closed.",
+    "answers": [
+     "He said that the shop was closed.",
+     "He told me that the shop was closed."
+    ],
+    "why": "say بلا شخص، أو tell مع شخص."
+   },
+   {
+    "kind": "re",
+    "ask": "انقلها وابدأ بـ He told us",
+    "given": "\"I work for a newspaper.\"",
+    "answers": [
+     "He told us he worked for a newspaper.",
+     "He told us that he worked for a newspaper."
+    ],
+    "why": "رجع الزمن خطوة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "The doctor said the pain ____ go away in a day or two.",
+    "answers": [
+     "would",
+     "should"
+    ],
+    "why": "توقع منقول."
+   }
+  ]
+ },
+ "log": []
+}

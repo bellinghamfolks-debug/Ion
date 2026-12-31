@@ -82,14 +82,14 @@
       "why": "تذكرتان بثلاثين جنيهًا."
      },
      {
-      "q": "What happens at half past seven?",
+      "q": "What happens after 7:30?",
       "choices": [
-       "The doors are closed.",
+       "No one else is allowed in.",
        "The concert ends.",
        "The tickets become cheaper.",
        "The box office opens."
       ],
-      "answer": "The doors are closed.",
+      "answer": "No one else is allowed in.",
       "why": "لا يُسمح لأحد بالدخول بعد السابعة والنصف."
      }
     ]
@@ -101,7 +101,7 @@
       "speaker": "Voice",
       "voice": "us-female",
       "text": "Good evening, shoppers. The bakery section has just reduced all of today's bread by half.",
-      "ar": "مساء الخير أعزاءنا المتسوقين. خفّض قسم المخبز للتو كل خبز اليوم إلى النصف."
+      "ar": "مساء الخير أيها المتسوقون. خفّض قسم المخبوزات للتو سعر كل خبز اليوم إلى النصف."
      },
      {
       "speaker": "Voice",
@@ -143,12 +143,12 @@
      {
       "q": "Who should use checkout two?",
       "choices": [
-       "customers buying only a few things",
+       "customers buying ten items or fewer",
        "customers who need assistance",
        "customers with small children",
        "customers who pay in cash"
       ],
-      "answer": "customers buying only a few things",
+      "answer": "customers buying ten items or fewer",
       "why": "الصناديق من واحد إلى أربعة لعشر قطع أو أقل."
      },
      {
@@ -165,12 +165,12 @@
      {
       "q": "What has really happened to Adam?",
       "choices": [
-       "He has lost his mother.",
+       "He has become separated from his mother.",
        "He is looking for a job.",
        "He has broken something.",
        "He is paying for his bread."
       ],
-      "answer": "He has lost his mother.",
+      "answer": "He has become separated from his mother.",
       "why": "هو الضائع، لكنه يقول إن أمه هي الضائعة."
      }
     ]

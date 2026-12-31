@@ -1,0 +1,244 @@
+{
+ "doc": {
+  "level": "C1",
+  "title": "Never have I seen: inversion",
+  "titleAr": "التقديم للتوكيد",
+  "explain": [
+   "إذا بدأت الجملة بعبارة فيها معنى النفي أو الندرة مثل never وrarely وnot only وunder no circumstances، انقلب ترتيبها كأنها سؤال: Never have I seen such a crowd.",
+   "هذا أسلوب خطابي ومكتوب، يعطي الجملة ثقلًا. مرة واحدة في النص تكفي. لا ينقلب الترتيب إذا جاءت العبارة في وسط الجملة."
+  ],
+  "forms": [
+   {
+    "form": "Never / Rarely + فعل مساعد + فاعل",
+    "when": "Rarely do we agree."
+   },
+   {
+    "form": "Not only did he…, but he also…",
+    "when": "لم يكتفِ بـ… بل"
+   },
+   {
+    "form": "No sooner had I… than…",
+    "when": "ما إن… حتى"
+   },
+   {
+    "form": "Only when / Only after … + مساعد + فاعل",
+    "when": "لم… إلا حين"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Never have I felt so welcome.",
+    "ar": "لم أشعر قط بمثل هذا الترحيب."
+   },
+   {
+    "en": "Rarely does she raise her voice.",
+    "ar": "نادرًا ما ترفع صوتها."
+   },
+   {
+    "en": "Not only did they apologize, but they also refunded us.",
+    "ar": "لم يعتذروا فحسب، بل أعادوا إلينا المال أيضًا."
+   },
+   {
+    "en": "No sooner had we sat down than the bell rang.",
+    "ar": "ما إن جلسنا حتى رن الجرس."
+   },
+   {
+    "en": "Only when he spoke did I recognize him.",
+    "ar": "لم أعرفه إلا حين تكلم."
+   },
+   {
+    "en": "Under no circumstances should you open this door.",
+    "ar": "لا تفتح هذا الباب تحت أي ظرف."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "Never I have seen such a mess.",
+    "right": "Never have I seen such a mess.",
+    "whyAr": "ينقلب الترتيب بعد never في أول الجملة."
+   },
+   {
+    "wrong": "Only after did I read it I understood.",
+    "right": "Only after I read it did I understand.",
+    "whyAr": "الانقلاب في الجملة الرئيسية لا في جملة after."
+   },
+   {
+    "wrong": "Not only he sings, but he also dances.",
+    "right": "Not only does he sing, but he also dances.",
+    "whyAr": "نحتاج إلى does كما في السؤال."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Hardly ____ the house when it started to hail.",
+    "choices": [
+     "had we left",
+     "we had left",
+     "did we left"
+    ],
+    "answer": "had we left",
+    "why": "hardly في أول الجملة تقلب الترتيب."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "choices": [
+     "I have rarely heard a better speech.",
+     "I rarely have heard a better speech, have I rarely?",
+     "Rarely I have heard a better speech."
+    ],
+    "answer": "I have rarely heard a better speech.",
+    "why": "العبارة في الوسط فلا انقلاب."
+   },
+   {
+    "q": "Only by working together ____ this.",
+    "choices": [
+     "can we solve",
+     "we can solve",
+     "we solve"
+    ],
+    "answer": "can we solve",
+    "why": "بعد only by ينقلب الترتيب."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Never",
+    "given": "I have never been so embarrassed.",
+    "answers": [
+     "Never have I been so embarrassed."
+    ],
+    "why": "ترتيب السؤال."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Not only",
+    "given": "She wrote the song and she also produced it.",
+    "answers": [
+     "Not only did she write the song, but she also produced it.",
+     "Not only did she write the song but she also produced it.",
+     "Not only did she write the song, she also produced it."
+    ],
+    "why": "did ثم الفعل في أصله."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Under no circumstances",
+    "given": "You must not share this password.",
+    "answers": [
+     "Under no circumstances must you share this password.",
+     "Under no circumstances should you share this password.",
+     "Under no circumstances are you to share this password."
+    ],
+    "why": "العبارة تحمل النفي، فنحذف not."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Only when",
+    "given": "I realized how late it was when the lights went out.",
+    "answers": [
+     "Only when the lights went out did I realize how late it was."
+    ],
+    "why": "الانقلاب في الجملة الرئيسية."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ No sooner",
+    "given": "As soon as I had closed the window, a bird hit it.",
+    "answers": [
+     "No sooner had I closed the window than a bird hit it."
+    ],
+    "why": "بعد no sooner تأتي than."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Rarely the committee agrees on anything.",
+    "answers": [
+     "Rarely does the committee agree on anything."
+    ],
+    "why": "does تأخذ s من الفعل."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "Little ____ they know that the cameras were on.",
+    "answers": [
+     "did"
+    ],
+    "why": "تعبير ثابت: ما كانوا يعلمون."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بأسلوب عادي وابدأ بـ I had",
+    "given": "Seldom had I met anyone so patient.",
+    "answers": [
+     "I had seldom met anyone so patient."
+    ],
+    "why": "ترجع العبارة إلى وسط الجملة."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "No sooner had he arrived when he started complaining.",
+    "answers": [
+     "No sooner had he arrived than he started complaining."
+    ],
+    "why": "than مع no sooner، وwhen مع hardly."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم وابدأ بـ Never before: لم يحضر هذا العدد من الناس من قبل قط.",
+    "given": "",
+    "answers": [
+     "Never before have so many people attended.",
+     "Never before have so many people come.",
+     "Never before had so many people attended.",
+     "Never before have this many people attended."
+    ],
+    "why": "ينقلب have مع الفاعل."
+   }
+  ],
+  "later": [
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Rarely",
+    "given": "We rarely get a second chance.",
+    "answers": [
+     "Rarely do we get a second chance."
+    ],
+    "why": "do مع المضارع."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "Only then I understood the joke.",
+    "answers": [
+     "Only then did I understand the joke."
+    ],
+    "why": "بعد only then ينقلب الترتيب."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Not only",
+    "given": "The hotel was expensive and it was also dirty.",
+    "answers": [
+     "Not only was the hotel expensive, but it was also dirty.",
+     "Not only was the hotel expensive, it was also dirty.",
+     "Not only was the hotel expensive but it was also dirty."
+    ],
+    "why": "was تتقدم بنفسها بلا did."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "At no time ____ the passengers in danger.",
+    "answers": [
+     "were"
+    ],
+    "why": "جمع في الماضي وترتيب السؤال."
+   }
+  ]
+ },
+ "log": []
+}

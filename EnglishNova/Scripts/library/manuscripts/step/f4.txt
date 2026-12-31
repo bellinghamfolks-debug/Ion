@@ -16,7 +16,7 @@ P: Today, deep pumps and modern farms draw so much water that some old springs h
 ?Why are scientists interested in the oasis?|It may help people farm in hotter conditions.|It is the oldest place in the world.|It shows how wild animals find water in summer.|It proves that rain is not important.|يبحثون عن طرق لإنتاج الغذاء في عالم أشد حرًا.
 @f4-reading2|Living Without Up and Down
 P: On the International Space Station, astronauts float. It looks like freedom, but the body does not agree. On Earth, our legs and backs work against gravity from the moment we stand up. In space they have almost nothing to do, and the body, which never wastes effort, soon begins to take them apart.
-P: Muscles become smaller. Bones lose some of their minerals, roughly one percent a month in the parts that normally carry our weight. To slow this down, each astronaut exercises for about two hours a day. Ordinary weights would be useless, since nothing weighs anything there, so the crew use machines that push back. Runners are held onto a treadmill by straps, because otherwise the first step would send them to the ceiling.
+P: Muscles become smaller. Bones lose some of their minerals, roughly one percent a month in the parts that normally carry our weight. To slow this down, each astronaut exercises for about two hours a day. Ordinary weights would be useless, because they float along with the astronauts, so the crew use machines that push back. Runners are held onto a treadmill by straps, because otherwise the first step would send them to the ceiling.
 P: Small habits have to be learned again. Bread is avoided because crumbs drift into the equipment; flat bread is used instead. Water does not pour but forms wobbling balls, so people drink from bags. At night, sleeping bags are tied to the wall. Several astronauts have said that the strangest thing is that their arms rise in front of them while they sleep.
 P: The return is harder than the departure. After six months, many astronauts need help to walk on the first day. Some of them drop things, because they have grown used to leaving a cup in the air and expecting it to stay there. Most recover well within weeks or months, although the bones take longest of all.
 ?What is the main idea of the passage?|Life without weight changes the body and daily habits.|Astronauts enjoy more freedom than other people.|Exercise machines work better in space.|The space station is too dangerous to live in.|يصف النص أثر انعدام الوزن في الجسم والعادات.
@@ -52,7 +52,7 @@ P: The acceptable length of a pause is not the same everywhere. In some communit
 P: Learners of a foreign language suffer from this more than anyone. By the time they have found the right tense, the subject has changed. Teachers sometimes respond by urging them to speak faster, which usually produces more errors and less confidence. A more useful answer is to give them something to say while they think. Phrases such as "That's a good question" or "Let me see" carry almost no information, but they perform a vital service. They tell the listener that a turn has been taken and that the sentence is on its way.
 P: The other half of the solution belongs to everyone else. The next time a hesitant speaker stops in the middle of a sentence, count two seconds before you help. It will feel unnaturally long. It may also be the first time that day that he has been allowed to finish.
 ?What is the passage mainly about?|the timing of turns in conversation|the correct use of verb tenses|the reasons people forget names|the differences between written languages|يدور النص حول التوقيت والصمت بين المتحدثين.
-?What does the short gap between speakers prove?|Replies are planned while listening.|People do not listen to each other at all.|Some languages are faster than others.|The brain needs no time to plan a word.|التخطيط أطول من الفاصل، فلا بد أن يبدأ أثناء كلام الآخر.
+?What does the author infer from the gap between turns and the time needed to plan a word?|Replies are planned while listening.|Listeners usually start planning only once a speaker stops.|Some languages are faster than others.|Planning even one word usually takes less time than the gap.|التخطيط أطول من الفاصل، فلا بد أن يبدأ أثناء كلام الآخر.
 ?Why is forgetting a stranger's name mentioned?|as an effect of divided attention|as an example of bad manners|as proof of a weak memory|as a problem of older people|من ينشغل بإعداد رده يقل انتباهه لما يسمع.
 ?The phrase "loaded with meaning" suggests that silence|communicates something|is difficult to measure|should be avoided|makes people tired|الصمت يحمل رسالة، كتوقع الرفض.
 ?What happens when speakers with different ideas about pauses meet?|They may judge each other unfairly.|They quickly learn the same rhythm.|They speak in shorter sentences.|They agree to use a clock.|يخرج كل منهما برأي سيئ في الآخر.
@@ -62,21 +62,21 @@ P: The other half of the solution belongs to everyone else. The next time a hesi
 ?What does the writer ask listeners to do?|wait before helping|finish the speaker's sentence|ask an easier question|count the speaker's errors|يطلب عدّ ثانيتين قبل المساعدة.
 ?What is suggested by the final sentence?|Hesitant speakers are often interrupted.|Two seconds is too long for most people.|Learners should speak only once a day.|Listeners rarely have time to talk.|ربما كانت أول مرة ذلك اليوم يُسمح له بأن يكمل.
 @f4-structure1
-?I ____ my keys, so I can't open the door.|have lost|am losing|lose|had lose|حدث ماضٍ أثره حاضر الآن، فنستعمل المضارع التام.
+?I ____ my keys, so I can't open the door.|have lost|am losing|lose|will lose|حدث ماضٍ أثره حاضر الآن، فنستعمل المضارع التام.
 ?He is interested ____ old maps.|in|at|for|about|الصفة interested يتبعها in.
 ?Whose bag is this? It's ____.|mine|my|me|of me|ضمير الملكية المستقل mine لا يتبعه اسم.
 ?The children were ____ to sleep because of the storm.|unable|impossible|couldn't|disabled|التركيب be unable to يعني لا يستطيع، وimpossible لا تصف الأشخاص هنا.
 ?If I ____ you, I would accept the offer.|were|am|will be|have been|شرط غير حقيقي في الحاضر If I were you.
 ?He speaks three languages, ____ Turkish.|including|include|includes|included|نستعمل including لذكر مثال ضمن مجموعة.
 ?My sister and I ____ the same room when we were small.|shared|share|have shared|are sharing|زمن محدد في الماضي فنستعمل الماضي البسيط.
-?I've never bought ____ comfortable furniture.|such|so|such a|very|كلمة furniture غير معدودة فتأتي such دون a.
+?I've never bought ____ comfortable furniture.|such|so|such a|many|تأتي such قبل صفة واسم غير معدود مثل furniture، ولا تلزمه أداة نكرة، أما many فللمعدود الجمع.
 ?Please turn ____ the music; the baby is asleep.|down|up|over|into|لخفض الصوت turn down.
 ?The shop was closed, ____ we went home.|so|but|because|or|العودة نتيجة لإغلاق المتجر.
 ?There are two banks here; one is new and ____ is very old.|the other|another|other|others|عند ذكر الثاني من اثنين نستعمل the other.
 ?We watched the boats ____ into the harbor.|sail|to sail|sailed|sails|بعد watch ومفعولها يأتي الفعل المجرد.
 ?How long ____ this apartment?|have you had|do you have|are you having|did you have been|سؤال عن مدة مستمرة حتى الآن.
 ?She is the ____ of the three sisters.|tallest|taller|most tall|tall|بين ثلاث نستعمل صيغة التفضيل المطلق.
-?You ____ hurry; we have plenty of time.|don't have to|must not|have|cannot to|المعنى عدم الضرورة لا المنع.
+?There is no rush. You ____ hurry, but you can if you like.|don't have to|must not|have|cannot to|المعنى عدم الضرورة لا المنع.
 @f4-structure2
 ?Scarcely had the plane landed ____ people stood up.|when|than|that|until|التركيب الصحيح Scarcely ... when.
 ?The more ____ the exercise, the more you will learn.|difficult|difficulty|difficultly|difficulties|نحتاج إلى صفة بعد the more، والفعل محذوف.
@@ -106,18 +106,18 @@ Seller: That's thirty pounds altogether. The doors open at seven, and nobody is 
 ?Why are the front seats more expensive?|People can watch the player.|The seats are more comfortable.|The music sounds much better.|They include a free drink.|يحب الناس رؤية يدي العازف.
 ?What does the seller say about the back?|The sound is better there.|It is already full.|It is only for students.|It is very cold.|قال إن الصوت في الخلف أفضل من الأمام.
 ?How much does one ticket at the back cost?|fifteen pounds|thirty pounds|twelve pounds|sixty pounds|تذكرتان بثلاثين جنيهًا.
-?What happens at half past seven?|The doors are closed.|The concert ends.|The tickets become cheaper.|The box office opens.|لا يُسمح لأحد بالدخول بعد السابعة والنصف.
+?What happens after 7:30?|No one else is allowed in.|The concert ends.|The tickets become cheaper.|The box office opens.|لا يُسمح لأحد بالدخول بعد السابعة والنصف.
 #A Supermarket Announcement
 =Voice:usf
-Voice: Good evening, shoppers. The bakery section has just reduced all of today's bread by half. | مساء الخير أعزاءنا المتسوقين. خفّض قسم المخبز للتو كل خبز اليوم إلى النصف.
+Voice: Good evening, shoppers. The bakery section has just reduced all of today's bread by half. | مساء الخير أيها المتسوقون. خفّض قسم المخبوزات للتو سعر كل خبز اليوم إلى النصف.
 Voice: Please note that checkouts one to four are for customers with ten items or fewer. | يرجى الانتباه إلى أن الصناديق من واحد إلى أربعة لمن معهم عشر قطع أو أقل.
 Voice: If you need help reaching or finding a product, press the bell at the end of any aisle, and a member of staff will come to you. | إن احتجتم إلى مساعدة في الوصول إلى منتج أو إيجاده فاضغطوا الجرس في نهاية أي ممر، وسيأتي إليكم أحد الموظفين.
 Voice: A small boy called Adam is waiting at the information desk. He says his mother is lost. | هناك طفل صغير اسمه آدم ينتظر عند مكتب الاستعلامات. يقول إن أمه ضائعة.
 Voice: The store will close at nine. Thank you for shopping with us. | سيغلق المتجر في التاسعة. شكرًا لتسوقكم معنا.
 ?What is now half price?|bread baked today|everything in the store|ten different items|fresh fruit|خبز اليوم كله بنصف السعر.
-?Who should use checkout two?|customers buying only a few things|customers who need assistance|customers with small children|customers who pay in cash|الصناديق من واحد إلى أربعة لعشر قطع أو أقل.
+?Who should use checkout two?|customers buying ten items or fewer|customers who need assistance|customers with small children|customers who pay in cash|الصناديق من واحد إلى أربعة لعشر قطع أو أقل.
 ?How can a shopper get help?|by pressing a bell|by calling a number|by going to the bakery|by waiting at checkout one|الجرس في نهاية كل ممر.
-?What has really happened to Adam?|He has lost his mother.|He is looking for a job.|He has broken something.|He is paying for his bread.|هو الضائع، لكنه يقول إن أمه هي الضائعة.
+?What has really happened to Adam?|He has become separated from his mother.|He is looking for a job.|He has broken something.|He is paying for his bread.|هو الضائع، لكنه يقول إن أمه هي الضائعة.
 #The New Neighbor's Drums
 =Frank:ukm, Layla:usf
 Frank: Layla, have you met the boy who moved in upstairs? | ليلى، هل تعرفت إلى الفتى الذي سكن في الأعلى؟
@@ -161,8 +161,8 @@ Speaker: I haven't lost the keys since. I have, however, lost my telephone. It n
 ?Choose the best connector: "Some birds cannot fly. ____, the ostrich can run very fast but never leaves the ground."|For example|In contrast|Otherwise|Meanwhile|الجملة الثانية مثال على الأولى.
 ?Which sentence would best follow "My first day at work was a disaster"?|To begin with, I went to the wrong building.|In conclusion, I enjoyed every minute.|My uncle works in a bank in Tunis.|Work is important for young people.|الجملة المناسبة تبدأ بشرح ما حدث في ذلك اليوم.
 ?Which sentence is the shortest without losing any meaning?|He arrived early because of the snow.|He arrived early due to the fact that it was snowing at that time.|He arrived early for the reason that there was snow.|The reason why he arrived early was because of the snow.|العبارة because of تؤدي المعنى دون حشو.
-?In which sentence is a comma needed after the first word?|However I did not agree with him|Because I did not agree with him|Nobody agreed with him yesterday|Whoever agrees with him may leave|بعد However في أول الجملة نضع فاصلة.
-?Which is the best order? 1. Add the rice and stir. 2. Heat the oil in a deep pan. 3. Pour in the water and wait.|2, 1, 3|1, 2, 3|3, 1, 2|2, 3, 1|نسخّن الزيت أولًا ثم نضيف الأرز ثم الماء.
+?In which sentence is a comma needed after the first word?|However I did not agree with him|Because I did not agree with him|Nobody agreed with him yesterday|Whoever agrees with him may leave|هنا تفيد However الاستدراك بمعنى «مع ذلك» فتليها فاصلة. يختلف ذلك عن استعمالها في However hard you try.
+?Which is the best order? 1. Add the rice to the hot oil and stir. 2. Heat the oil in a deep pan. 3. Pour water over the rice and wait.|2, 1, 3|1, 2, 3|3, 1, 2|2, 3, 1|نسخّن الزيت أولًا ثم نضيف الأرز ثم الماء.
 ?Which sentence is NOT an opinion?|The bridge is two hundred meters long.|The bridge is ugly.|The bridge should be painted.|The bridge is better than the old one.|الطول حقيقة تُقاس، والبقية آراء.
 ?Which question matches the answer "For about two years"?|How long have you known her?|When did you meet her?|How often do you see her?|How far away does she live?|الجواب مدة، والسؤال عن المدة How long.
 ?Which sentence is best for a formal email?|I am writing to ask about the evening course.|Hey, what's up with the evening course?|Tell me everything about the course.|I need the course info now, thanks!|بداية رسمية واضحة تذكر سبب الكتابة.

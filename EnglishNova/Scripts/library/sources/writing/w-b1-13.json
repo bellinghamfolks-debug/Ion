@@ -1,0 +1,113 @@
+{
+ "doc": {
+  "level": "B1",
+  "title": "Commas, joins, and run-ons",
+  "titleAr": "الفواصل ووصل الجمل",
+  "goalAr": "تتخلص من الجملة الطويلة المفككة",
+  "plan": [
+   "اقرأ وضع خطًا حيث تتغير الفكرة",
+   "اختر لكل موضع: نقطة، أو رابطًا، أو فاصلة منقوطة",
+   "اقرأ بصوت عالٍ: أين تتنفس؟"
+  ],
+  "phrases": [
+   {
+    "en": "Although",
+    "ar": "مع أن"
+   },
+   {
+    "en": "which",
+    "ar": "وهو ما"
+   },
+   {
+    "en": "so",
+    "ar": "لذلك"
+   },
+   {
+    "en": "As soon as",
+    "ar": "ما إن"
+   }
+  ],
+  "good": [
+   "The bus left at six, so I got up at four. Although it was June, the driver had turned on the heating, which nobody could stop. The man beside me was eating onions; the woman behind me was singing. As soon as we reached the mountains, the road turned into a queue of trucks. We arrived after midnight. I had missed the dinner, the speech, and my patience."
+  ],
+  "weak": [
+   "The bus left at six, I got up at four, it was June, the driver turned on the heating, nobody could stop it, the man beside me was eating onions the woman was singing and we arrived late and I was angry."
+  ],
+  "differences": [
+   "وضع فاصلة بين جملتين كاملتين خطأ مشهور في الإنجليزية. النقطة أو الرابط يصلحه.",
+   "الفاصلة المنقوطة تجمع جملتين متوازيتين: رجل يأكل وامرأة تغني.",
+   "«We arrived after midnight» جملة قصيرة بعد جمل طويلة، فتقع بثقل."
+  ],
+  "produce": [
+   {
+    "kind": "pt",
+    "ask": "أصلحها بنقطة وحرف كبير",
+    "given": "The shop was closed, we went home.",
+    "answers": [
+     "The shop was closed. We went home."
+    ],
+    "why": "جملتان كاملتان."
+   },
+   {
+    "kind": "re",
+    "ask": "أصلحها بـ so",
+    "given": "The lift was broken, we took the stairs.",
+    "answers": [
+     "The lift was broken, so we took the stairs."
+    ],
+    "why": "رابط بعد الفاصلة."
+   },
+   {
+    "kind": "re",
+    "ask": "ابدأها بـ Although",
+    "given": "It was expensive, we bought it.",
+    "answers": [
+     "Although it was expensive, we bought it."
+    ],
+    "why": "تناقض."
+   },
+   {
+    "kind": "pt",
+    "ask": "اربطهما بفاصلة منقوطة",
+    "given": "Some people save money. Others spend it.",
+    "answers": [
+     "Some people save money; others spend it."
+    ],
+    "why": "جملتان متوازيتان، والثانية بحرف صغير."
+   },
+   {
+    "kind": "pt",
+    "ask": "أصلح النقطة التي قطعت الجملة",
+    "given": "Because I was late. I took a taxi.",
+    "answers": [
+     "Because I was late, I took a taxi."
+    ],
+    "why": "جملة because وحدها ناقصة، فتتبعها فاصلة."
+   }
+  ],
+  "checks": [
+   {
+    "test": "words 50-160",
+    "ar": "من 50 إلى 160 كلمة"
+   },
+   {
+    "test": "has although / because / which / so / as soon as / when",
+    "ar": "استعملت روابط"
+   },
+   {
+    "test": "sentences 5",
+    "ar": "خمس جمل على الأقل"
+   },
+   {
+    "test": "none and i was angry",
+    "ar": "لا ذيل طويل من and"
+   },
+   {
+    "test": "self",
+    "ar": "لا توجد فاصلة وحدها بين جملتين كاملتين"
+   }
+  ],
+  "task": "خذ نصًا قديمًا كتبته، أو اكتب فقرة سريعة عن أسوأ رحلة لك، ثم أصلح الجمل الملتصقة."
+ },
+ "log": []
+}

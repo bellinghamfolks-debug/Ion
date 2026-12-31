@@ -18,8 +18,8 @@
    {
     "speaker": "Samer",
     "voice": "young-male",
-    "text": "Even better. None of us knows what's in it. Hold the phone above the page, please.",
-    "ar": "هذا أفضل. لا أحد منا يعرف ما فيها. أمسكي الهاتف فوق الورقة من فضلك."
+    "text": "Even better. None of us knows what's in it. Open it, please, and hold the phone above the page.",
+    "ar": "هذا أفضل. لا أحد منا يعرف ما فيها. افتحيها من فضلك وأمسكي الهاتف فوق الورقة."
    },
    {
     "speaker": "Ms. Alvarez",
@@ -104,11 +104,11 @@
    {
     "q": "Why is Samer happy that the letter is sealed?",
     "choices": [
-     "It proves nothing was prepared.",
+     "His team can't have seen the text.",
      "It is easier to photograph.",
      "It belongs to a very famous bank."
     ],
-    "answer": "It proves nothing was prepared.",
+    "answer": "His team can't have seen the text.",
     "why": "لا أحد يعرف محتواها، فالتجربة حقيقية."
    },
    {

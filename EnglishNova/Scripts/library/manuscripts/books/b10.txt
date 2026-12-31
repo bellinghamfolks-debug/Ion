@@ -28,7 +28,7 @@ Layla: And I opened my mouth, and I had no idea how to say it. | ففتحت فم
 @b10-2|A Word for Trust|كلمة تعني الأمانة
 =Layla:ukf, Amani:usf, Sorel:usm, Henrik:ukm
 Amani: The river is an amana. We cannot sell what is an amana. | النهر أمانة. لا يمكننا أن نبيع ما هو أمانة.
-Layla: An amana is a thing left in your care by someone who trusts you. You may use it. You may not own it, and one day you'll be asked about it. | الأمانة شيء يتركه في رعايتك من يثق بك. لك أن تستعمله. وليس لك أن تملكه، وستُسأل عنه يومًا.
+Layla: An amana is a thing left in your care by someone who trusts you. You look after it; you don't own it, and one day you'll be asked about it. | الأمانة شيء يتركه في رعايتك من يثق بك. تحفظه ولا تملكه، وستُسأل عنه يومًا.
 Layla: English needs a sentence for it, and I had about a second and a half. | تحتاج الإنجليزية إلى جملة كاملة لها، وكان لدي نحو ثانية ونصف.
 Layla: I said, "The river is a trust. We cannot sell a trust." | قلت: «النهر أمانة موقوفة. لا يمكننا أن نبيع الموقوف».
 Layla: It was accurate. Any dictionary would have defended me. And I watched Mr. Sorel's lawyer lean over and write one word on his pad. | كان ذلك دقيقًا. كان أي قاموس سيدافع عني. ورأيت محامي السيد سوريل يميل ويكتب كلمة واحدة على دفتره.
@@ -43,7 +43,7 @@ Henrik: It's a perfectly good translation. It's what I'd have said. | إنها �
 Layla: That's what frightens me. We'd both have been right, and they'd still have been talking about two different rivers. | هذا ما يخيفني. كنا سنكون كلانا على حق، وكانا سيظلان يتحدثان عن نهرين مختلفين.
 Henrik: You can't fix it. You know that. The moment we start explaining, we're no longer interpreters; we're a third party. | لا يمكنك إصلاح ذلك. أنتِ تعرفين. لحظة نبدأ بالشرح لا نعود مترجمين، بل نصير طرفًا ثالثًا.
 Layla: I did know that. I'd taught it to students for six years. | كنت أعرف ذلك. درّسته للطلاب ست سنوات.
-?What does the word "amana" imply?|a duty to protect something for others|a legal contract between two banks|a valuable gift that can never be returned|شيء تُرك في رعايتك تستعمله ولا تملكه وستُسأل عنه.
+?What does the word "amana" imply?|a duty to protect something for others|a legal contract between two banks|a valuable gift that can never be returned|شيء تُرك في رعايتك تحفظه ولا تملكه وستُسأل عنه.
 ?How did Mr. Sorel understand the translation?|as a question of legal ownership|as a traditional religious greeting|as an offer to sell the river|سأل عن الأوصياء ومن يسيطر قانونيًا على الماء.
 ?What is Henrik's warning?|Explaining would break their neutrality.|The coffee is making her nervous.|Her translation was full of errors.|لحظة يبدآن بالشرح يصيران طرفًا ثالثًا.
 +accurate|دقيق
@@ -71,7 +71,7 @@ Layla: I took a sheet of paper, drew a line down the middle, and wrote down what
 Layla: When I'd finished, I read down the left-hand column, and the hair rose on the back of my neck. | حين انتهيت قرأت العمود الأيسر من أعلاه إلى أسفله، فاقشعر جلدي.
 Layla: They had agreed on everything on Tuesday, before lunch. | كانا قد اتفقا على كل شيء يوم الثلاثاء قبل الغداء.
 ?How do the two leaders view deadlines and penalties?|One sees respect, and the other sees suspicion.|Both see them as a waste of time.|Neither of them has mentioned them.|الموعد عنده احترام، والبدء بالغرامات عندها اتهام بالغش.
-?Why does Layla have a personal interest in the talks?|Her family comes from the river.|Her salary depends on the result.|She once worked for Mr. Sorel.|وُلدت جدتها في إحدى قرى النهر.
+?Why does Layla have a personal interest in the talks?|Her family comes from a village by the river.|Her salary depends on the result.|She once worked for Mr. Sorel.|وُلدت جدتها في إحدى قرى النهر.
 ?What does she discover from her notes?|The two sides already agree.|The translation had been recorded.|A page of the agreement is missing.|حين قرأت ما قيل فعلًا وجدت أنهما اتفقا منذ الثلاثاء.
 +timetable|جدول زمني
 +penalties|غرامات
@@ -112,9 +112,9 @@ Chair: If there are no further remarks, I propose to declare these talks closed.
 Layla: I translated the sentence. Then I left the microphone open, and I heard someone say, "Mr. Chairman, the interpreter requests the floor." | ترجمت الجملة. ثم تركت الميكروفون مفتوحًا، وسمعت أحدًا يقول: «سيدي الرئيس، المترجمة تطلب الكلمة».
 Layla: Sixty heads turned toward the glass. In nineteen years, I had never seen the front of a delegation. | التفت ستون رأسًا نحو الزجاج. في تسع عشرة سنة لم أرَ وجوه أي وفد من الأمام.
 Chair: This is most irregular. Is there a technical fault? | هذا غير مألوف إطلاقًا. هل هناك عطل فني؟
-Layla: In a way, sir. Under article nine of our code, I'm obliged to report that a term has been understood differently by the two parties. | بمعنى ما يا سيدي. بموجب المادة التاسعة من ميثاقنا عليّ أن أبلغ بأن الطرفين فهما مصطلحًا فهمًا مختلفًا.
+Layla: In a way, sir. Under article nine of our code, I may inform both parties that a term has been understood differently. | بمعنى ما يا سيدي. تجيز لي المادة التاسعة من ميثاقنا أن أبلغ الطرفين بأن مصطلحًا فُهم فهمًا مختلفًا.
 Sorel: Which term? | أي مصطلح؟
-Layla: "Trust." On Tuesday, Dr. Amani used the word amana. I rendered it as "trust". That was correct, and it was not enough. | «الأمانة». يوم الثلاثاء استعملت الدكتورة أماني كلمة «أمانة»، ونقلتها إلى كلمة إنجليزية لها معنى قانوني. كان ذلك صحيحًا، ولم يكن كافيًا.
+Layla: "Trust." On Tuesday, Dr. Amani used the word amana. I rendered it as "trust". That was correct, and it was not enough. | «الثقة». يوم الثلاثاء استعملت الدكتورة أماني كلمة «أمانة»، ونقلتها إلى كلمة trust. كان ذلك صحيحًا، ولم يكن كافيًا.
 Layla: My voice was shaking, so I did what I tell my students to do: I slowed down, and I let the consonants hold me up. | كان صوتي يرتجف، ففعلت ما أطلبه من طلابي: أبطأت وتركت الحروف الساكنة تسندني.
 Layla: It does not describe who owns the water. It describes what is owed by anyone who holds it. It is the strongest promise that the language has. | إنها لا تصف من يملك الماء، بل تصف ما يجب على كل من يحمله. إنها أقوى وعد في هذه اللغة.
 Layla: The second term is "penalty". Mr. Sorel's phrase was "we would accept penalties". I rendered it accurately. It may not have been clear that "we" came first. | المصطلح الثاني هو «الغرامة». كانت عبارة السيد سوريل «نحن نقبل الغرامات». نقلتها بدقة. وربما لم يتضح أن كلمة «نحن» جاءت أولًا.
@@ -126,11 +126,11 @@ Sorel: Of course ourselves. What did you think I... Oh. Oh, good Lord. | بال�
 Layla: It was Dr. Amani who laughed first. It was a very small laugh, and it seemed to surprise her as much as anyone. | كانت الدكتورة أماني أول من ضحك. كانت ضحكة صغيرة جدًا، وبدا أنها فاجأتها كما فاجأت غيرها.
 Sorel: Would you say that word again, please? The first one. I'd like to be able to pronounce it. | هل تقولين تلك الكلمة مرة أخرى من فضلك؟ الأولى. أود أن أستطيع نطقها.
 ?How does Layla justify speaking?|by citing a rule of her profession|by revealing her family history|by claiming a technical fault|استندت إلى المادة التاسعة من ميثاق المهنة.
-?What had Dr. Amani misunderstood about the penalties?|that his own side would pay them|that they had already been paid|that they applied only to farmers|قال إنهم هم من يقبلون الغرامات على أنفسهم.
+?What had Dr. Amani misunderstood about the penalties?|that Mr. Sorel's own side would pay them|that they had already been paid|that they applied only to farmers|قال سوريل إنه ووفده يقبلون أن تُفرض الغرامات عليهم، ففوجئت أماني.
 ?What does Mr. Sorel's final request show?|a new willingness to understand her|a wish to correct the interpreter|a doubt about the word's spelling|أراد أن يتعلم نطق الكلمة، وهذا انفتاح على فهمها.
 +propose|يقترح
 +irregular|غير مألوف
-+obliged|ملزم
++withdraws|ينسحب
 +accurately|بدقة
 +pronounce|ينطق
 @b10-6|The River in English|النهر بالإنجليزية

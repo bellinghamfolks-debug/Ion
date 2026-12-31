@@ -1,0 +1,248 @@
+{
+ "doc": {
+  "level": "A2",
+  "title": "The best, the most",
+  "titleAr": "التفضيل: الأفضل والأكثر",
+  "explain": [
+   "حين تختار واحدًا من مجموعة كاملة استعمل the مع est أو most: the tallest, the most famous.",
+   "بعد التفضيل نستعمل in مع الأماكن: in the world. وجملة مفيدة: the best … I've ever …"
+  ],
+  "forms": [
+   {
+    "form": "the + est",
+    "when": "the oldest"
+   },
+   {
+    "form": "the most + طويلة",
+    "when": "the most beautiful"
+   },
+   {
+    "form": "the best / the worst",
+    "when": "شاذتان"
+   },
+   {
+    "form": "one of the + est + جمع",
+    "when": "one of the biggest cities"
+   }
+  ],
+  "examples": [
+   {
+    "en": "This is the oldest tree in the park.",
+    "ar": "هذه أقدم شجرة في الحديقة."
+   },
+   {
+    "en": "What's the fastest way to the airport?",
+    "ar": "ما أسرع طريق إلى المطار؟"
+   },
+   {
+    "en": "It was the worst day of my life.",
+    "ar": "كان أسوأ يوم في حياتي."
+   },
+   {
+    "en": "She's the most patient teacher I know.",
+    "ar": "هي أكثر معلمة صبرًا أعرفها."
+   },
+   {
+    "en": "Cairo is one of the biggest cities in Africa.",
+    "ar": "القاهرة من أكبر مدن أفريقيا."
+   },
+   {
+    "en": "That's the best soup I've ever had.",
+    "ar": "هذه أفضل شوربة ذقتها."
+   }
+  ],
+  "mistakes": [
+   {
+    "wrong": "He is tallest boy in the class.",
+    "right": "He is the tallest boy in the class.",
+    "whyAr": "التفضيل يحتاج إلى the."
+   },
+   {
+    "wrong": "It is the most cheap shop.",
+    "right": "It is the cheapest shop.",
+    "whyAr": "الصفة القصيرة تأخذ est."
+   },
+   {
+    "wrong": "She is one of the best student.",
+    "right": "She is one of the best students.",
+    "whyAr": "بعد one of the يأتي جمع."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "It's ____ museum in the city.",
+    "choices": [
+     "the most interesting",
+     "the interestingest",
+     "most interesting"
+    ],
+    "answer": "the most interesting",
+    "why": "صفة طويلة مع the."
+   },
+   {
+    "q": "February is the ____ month of the year.",
+    "choices": [
+     "shortest",
+     "shorter",
+     "most short"
+    ],
+    "answer": "shortest",
+    "why": "واحد من اثني عشر."
+   },
+   {
+    "q": "Who is the ____ player on the team?",
+    "choices": [
+     "best",
+     "better",
+     "goodest"
+    ],
+    "answer": "best",
+    "why": "تفضيل good شاذ."
+   }
+  ],
+  "produce": [
+   {
+    "kind": "tr",
+    "ask": "ترجم: هو أطول رجل في العائلة.",
+    "given": "",
+    "answers": [
+     "He's the tallest man in the family.",
+     "He is the tallest man in the family."
+    ],
+    "why": "صفة قصيرة مع the."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ the وابدأ بـ This is",
+    "given": "No room in the hotel is bigger.",
+    "answers": [
+     "This is the biggest room in the hotel."
+    ],
+    "why": "يتكرر حرف g."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "This is the most easy question.",
+    "answers": [
+     "This is the easiest question."
+    ],
+    "why": "تتحول y إلى iest."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ما أرخص تذكرة؟",
+    "given": "",
+    "answers": [
+     "What's the cheapest ticket?",
+     "What is the cheapest ticket?",
+     "Which is the cheapest ticket?"
+    ],
+    "why": "صفة قصيرة."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب تفضيل bad",
+    "given": "That was the ____ movie of the year.",
+    "answers": [
+     "worst"
+    ],
+    "why": "تفضيل bad شاذ."
+   },
+   {
+    "kind": "say",
+    "ask": "في متجر، اسأل البائع عن أفضل هاتف عندهم",
+    "given": "",
+    "answers": [
+     "What's the best phone you have?",
+     "What is the best phone you have?",
+     "Which is the best phone you have?",
+     "What's your best phone?"
+    ],
+    "why": "تفضيل good."
+   },
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "London is one of the most expensive city.",
+    "answers": [
+     "London is one of the most expensive cities."
+    ],
+    "why": "جمع بعد one of the."
+   },
+   {
+    "kind": "re",
+    "ask": "أكمل المعنى نفسه وابدأ بـ It's the best",
+    "given": "I've never read a better book.",
+    "answers": [
+     "It's the best book I've ever read.",
+     "It's the best book I have ever read."
+    ],
+    "why": "تركيب best مع ever."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: أمي أهم شخص في حياتي.",
+    "given": "",
+    "answers": [
+     "My mother is the most important person in my life.",
+     "My mom is the most important person in my life."
+    ],
+    "why": "صفة طويلة."
+   },
+   {
+    "kind": "fill",
+    "ask": "اكتب تفضيل noisy",
+    "given": "We live on the ____ street in town.",
+    "answers": [
+     "noisiest"
+    ],
+    "why": "تتحول y إلى iest."
+   }
+  ],
+  "later": [
+   {
+    "kind": "fix",
+    "ask": "صحح الجملة",
+    "given": "It's the more famous restaurant in town.",
+    "answers": [
+     "It's the most famous restaurant in town."
+    ],
+    "why": "واحد من مجموعة كاملة."
+   },
+   {
+    "kind": "tr",
+    "ask": "ترجم: ما أسهل طريقة؟",
+    "given": "",
+    "answers": [
+     "What's the easiest way?",
+     "What is the easiest way?",
+     "Which is the easiest way?"
+    ],
+    "why": "تتحول y إلى iest."
+   },
+   {
+    "kind": "re",
+    "ask": "أعد كتابتها بـ the وابدأ بـ Sara is",
+    "given": "No one in the team is faster.",
+    "answers": [
+     "Sara is the fastest in the team.",
+     "Sara is the fastest on the team.",
+     "Sara is the fastest person in the team.",
+     "Sara is the fastest person on the team."
+    ],
+    "why": "صفة قصيرة."
+   },
+   {
+    "kind": "fill",
+    "ask": "أكمل بكلمة واحدة",
+    "given": "It was one of ____ happiest days of my life.",
+    "answers": [
+     "the"
+    ],
+    "why": "التفضيل يحتاج إلى the."
+   }
+  ]
+ },
+ "log": []
+}

@@ -21,11 +21,9 @@ enum Journey {
     /// The project waits this long for the learner. After that the test comes without it.
     static let projectDays = 10
 
-    static func skipID(_ lessonID: String) -> String { "skip:" + lessonID }
+    static func skipID(_ lessonID: String) -> String { UserProgressSnapshot.skipID(lessonID) }
 
-    static func isOver(_ lesson: Lesson, _ progress: UserProgressSnapshot) -> Bool {
-        progress.lessons[lesson.id]?.completedAt != nil || progress.knowledgeStates[skipID(lesson.id)] != nil
-    }
+    static func isOver(_ lesson: Lesson, _ progress: UserProgressSnapshot) -> Bool { progress.isOver(lesson.id) }
 
     static func projectID(_ level: CEFRLevel, _ part: String) -> String { "project:\(level.rawValue)-\(part)" }
 

@@ -85,6 +85,13 @@ struct UserProgressSnapshot: Codable {
 }
 
 /// One placement test in the learner's history.
+extension UserProgressSnapshot {
+    static func skipID(_ lessonID: String) -> String { "skip:" + lessonID }
+
+    /// Finished, or not needed: its unit's test was passed before studying it.
+    func isOver(_ lessonID: String) -> Bool { lessons[lessonID]?.completedAt != nil || knowledgeStates[Self.skipID(lessonID)] != nil }
+}
+
 struct PlacementHistoryEntry: Codable, Hashable, Identifiable {
     var id: Date { date }
     let date: Date

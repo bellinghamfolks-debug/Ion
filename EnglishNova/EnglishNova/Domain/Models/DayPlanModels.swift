@@ -5,6 +5,8 @@ struct StepReason: Codable, Hashable {
     enum Kind: String, Codable {
         case due, nextLesson, firstHalf, secondHalf, target, mistakes, check, lessonReview
         case weakest, rested, untried, balance, returning, words, daily, recall, tutor, light, added, chosen, exam
+        /// The way through the course, and what the learner's coach decided (`detail` is the coach's own sentence).
+        case challenge, project, levelTest, measure, coach
     }
     var kind: Kind
     var count = 0
@@ -39,6 +41,14 @@ struct StepReason: Codable, Hashable {
         case .added: return LfE("إضافة طلبتها. اخترنا لها %@.", "The extra step you asked for. We chose %@.", skill)
         case .chosen: return LE("اخترناها بدل الخطوة التي غيّرتها، وللمهارة نفسها.", "Chosen in place of the step you changed, for the same skill.")
         case .exam: return LE("من خطة IELTS اليومية.", "From the daily IELTS plan.")
+        case .challenge:
+            return LfE("نتائجك ممتازة. إن أجبت عن 90 بالمئة تجاوزت دروس هذه الوحدة، وعددها %@.", "Your results are excellent. Get 90 percent right and you skip this unit's lessons: %@ of them.", number)
+        case .project:
+            return LfE("أنهيت دروس مستواك. بقي من مشروعه %@، ونكتفي بواحدة في اليوم.", "You finished your level's lessons. What is left of its project: %@. One a day is enough.",
+                       LE(ArabicCount.phrase(count, one: "مهمة", two: "مهمتان", few: "مهام", many: "مهمة"), count == 1 ? "1 task" : "\(count) tasks"))
+        case .levelTest: return LfE("أنهيت دروس %@. هذا الاختبار يقرر انتقالك إلى المستوى التالي.", "You finished the lessons of %@. This test decides whether you move up.", detail)
+        case .measure: return LfE("مرّ %@ يومًا على آخر قياس لمستواك. نقيس من جديد لتعرف ما تغيّر، ولتبقى أيامك مناسبة لك.", "It has been %@ days since your level was measured. We measure again so you hear what changed and your days still suit you.", number)
+        case .coach: return detail
         }
     }
 }
@@ -93,6 +103,8 @@ struct DayPlan: Codable, Equatable {
     var feedback: DayFeedback?
     /// Study on a day off, because the learner asked for it.
     var asked = false
+    /// The coach's advice it was made with.
+    var coach: String?
     var updatedAt = Date.now
 
     var isExam: Bool { steps.contains { $0.item.kind == .exam } }
@@ -148,6 +160,10 @@ struct PlanMemory: Codable, Equatable {
 
     static let kept = 60
     private(set) var days: [Day] = []
+    /// Levels finished and left behind. The learner is moved out of each of them once.
+    private(set) var moved: [String]?
+
+    mutating func move(from level: String) { moved = Array(Set(moved ?? []).union([level])).sorted() }
 
     mutating func record(_ day: Day) {
         days.removeAll { $0.day == day.day }
@@ -184,6 +200,7 @@ struct PlanMemory: Codable, Equatable {
             let mine = days.first { $0.day == day.day }
             if mine == nil || (mine?.done ?? 0) < day.done { result.record(day) }
         }
+        for level in other.moved ?? [] { result.move(from: level) }
         return result
     }
 }

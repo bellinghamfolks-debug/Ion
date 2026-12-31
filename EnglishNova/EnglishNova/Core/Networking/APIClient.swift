@@ -32,7 +32,7 @@ struct EmptyBody: Encodable {}
 /// the app before it leaves. Debug builds only; release builds always return false.
 enum PaidRequestGuard {
     static let paidPaths = ["ai/", "coach/", "fun/", "ielts/", "speech/", "library/", "placement/writing",
-                            "placement/report", "voice/speak", "live"]
+                            "placement/report", "voice/speak", "live", "guide"]
 
     static func isPaid(_ path: String) -> Bool {
         path != "ai/quota" && paidPaths.contains { path.hasPrefix($0) }

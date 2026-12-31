@@ -3,7 +3,7 @@ import WidgetKit
 
 /// The card that tells returning learners about a large update.
 enum WhatsNew {
-    static let key = "whatsNew.seen", version = "3.3"
+    static let key = "whatsNew.seen", version = "3.4"
     static func markSeen(_ defaults: UserDefaults = .standard) { defaults.set(version, forKey: key) }
 }
 
@@ -16,6 +16,7 @@ struct TodayView: View {
     @State private var flow: DayFlow?
     @State private var busy = false
     @AppStorage(WhatsNew.key) private var seenVersion = ""
+    @AppStorage(JourneyNews.key) private var news = ""
     @AppStorage("today.advice") private var adviceSeen = false
     @AppStorage(FirstWeek.seenKey) private var seenDoor = ""
     @AppStorage(ItemStats.askedKey) private var qualityAsked = false
@@ -27,6 +28,7 @@ struct TodayView: View {
                 welcome
                 if let plan = store.plan {
                     day(plan)
+                    CoachCard()
                     extraCard
                 } else if store.failed {
                     InfoCard(title: LE("تعذر تجهيز يومك", "Your day could not be prepared"), systemImage: "exclamationmark.triangle.fill", tint: AppTheme.streak) {
@@ -152,18 +154,10 @@ struct TodayView: View {
 
     @ViewBuilder
     private var extraCard: some View {
-        if seenVersion != WhatsNew.version, !store.progress.lessons.isEmpty {
+        if !news.isEmpty {
+            journeyNews
+        } else if seenVersion != WhatsNew.version, !store.progress.lessons.isEmpty {
             whatsNew
-        } else if store.isReadyForNextLevel {
-            InfoCard(title: LE("أنهيت معظم مستواك", "You finished most of your level"), systemImage: "flag.checkered", tint: AppTheme.gold) {
-                Text(LfE("أكملت أكثر دروس %@. اختبر مستواك لتعرف هل تنتقل إلى المستوى التالي.", "You finished most lessons of %@. Take the level test to see whether to move up.", session.selectedLevel.rawValue))
-                NavigationLink(LE("ابدأ الاختبار", "Start the test")) { PlacementTestView(startingLevel: session.selectedLevel) }.frame(minHeight: 44)
-            }
-        } else if ProgressMeasure.isDue(store.progress) {
-            InfoCard(title: LE("قس تقدمك", "Measure your progress"), systemImage: "ruler.fill", tint: AppTheme.gold) {
-                Text(LfE("مرّ %@ يومًا على آخر اختبار لمستواك. أعده الآن وستسمع ما الذي تغيّر.", "%@ days since your last level test. Take it again now and hear what changed.", "\(ProgressMeasure.daysSinceLast(store.progress) ?? 0)"))
-                NavigationLink(LE("ابدأ الاختبار", "Start the test")) { PlacementTestView(startingLevel: session.selectedLevel) }.frame(minHeight: 44)
-            }
         } else if let id = FirstWeek.newDoor(), seenDoor != id.rawValue {
             let door = PracticeCatalog.door(id)
             InfoCard(title: LfE("جديد اليوم: %@", "New today: %@", door.title), systemImage: door.icon, tint: door.tint) {
@@ -188,11 +182,34 @@ struct TodayView: View {
         }
     }
 
+    /// The learner moved up, or finished the course.
+    @ViewBuilder
+    private var journeyNews: some View {
+        if news == JourneyNews.finished {
+            InfoCard(title: LE("أنهيت المنهج كله", "You finished the whole course"), systemImage: "trophy.fill", tint: AppTheme.gold) {
+                Text(LE("من أول درس إلى آخر مستوى. أيامك تستمر لتبقى لغتك حيّة: مراجعة، واستماع، وكتابة، وكلام مع مدرّسك.",
+                        "From the first lesson to the last level. Your days go on so that your English stays alive: review, listening, writing, and talks with your tutor."))
+                newsButtons
+            }
+        } else {
+            InfoCard(title: LfE("انتقلت إلى المستوى %@", "You moved up to level %@", news), systemImage: "flag.checkered", tint: AppTheme.gold) {
+                Text(LE("أحسنت. دروسك وأيامك صارت من مستواك الجديد، ونُبقي مراجعة ما سبق.", "Well done. Your lessons and days are at your new level, and we keep reviewing what came before."))
+                newsButtons
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var newsButtons: some View {
+        NavigationLink(LE("شهاداتي", "My certificates")) { CertificatesView() }.frame(minHeight: 44)
+        Button(LE("رائع، أخفِ هذه البطاقة", "Great, hide this card")) { news = "" }.frame(minHeight: 44)
+    }
+
     private var whatsNew: some View {
-        InfoCard(title: LE("التطبيق صار أسهل", "The app is simpler now"), systemImage: "sparkles", tint: AppTheme.gold) {
-            Text(LE("زر واحد يقود يومك خطوة بعد خطوة، ويخبرك لماذا اختيرت كل خطوة. وكل ما كان في التطبيق ما زال فيه: ثمانية أبواب في «تدرّب»، والبحث يصل إلى كل شيء.",
-                    "One button leads your day step by step and tells you why each step was chosen. Everything that was here still is: eight doors in Practice, and search reaches all of it."))
-            NavigationLink(LE("اختر أيام دراستك", "Choose your study days")) { WeekSettingsView() }.frame(minHeight: 44)
+        InfoCard(title: LE("مدرّبك صار يقود الطريق كله", "Your coach now leads the whole way"), systemImage: "sparkles", tint: AppTheme.gold) {
+            Text(LE("يقرأ نتائجك، ويعرف سبب أخطائك، ويكتب لك تدريبًا عليها، ويبني أيامك. وحين تنهي مستوى يختبرك وينقلك إلى التالي وحده.",
+                    "It reads your results, finds out why your mistakes happen, writes practice for them, and builds your days. When you finish a level, it tests you and moves you up by itself."))
+            NavigationLink(LE("أخبر مدرّبك عن هدفك", "Tell your coach about your goal")) { CoachFileView() }.frame(minHeight: 44)
             NavigationLink(LE("اقرأ دليل الاستخدام", "Read the guide")) { UsageGuideView() }.frame(minHeight: 44)
             Button(LE("فهمت، أخفِ هذه البطاقة", "Got it, hide this card")) { seenVersion = WhatsNew.version }.frame(minHeight: 44)
         }
@@ -264,6 +281,7 @@ struct DayEndCard: View {
     @State private var nothingLeft = false
 
     private var done: [DayStep] { plan.steps.filter { plan.done.contains($0.id) } }
+    @ObservedObject private var coach = CoachGuideStore.shared
 
     var body: some View {
         InfoCard(title: LE("انتهى يومك", "Your day is done"), systemImage: "trophy.fill", tint: AppTheme.success) {
@@ -275,7 +293,9 @@ struct DayEndCard: View {
                 .accessibilityElement(children: .combine)
             }
             if let tomorrow = store.tomorrow { Text(DayText.next(tomorrow)).fontWeight(.semibold) }
+            if coach.isStudying { Text(LE("مدرّبك يقرأ نتائج يومك الآن ليجهّز ما بعده. لا تحتاج إلى الانتظار.", "Your coach is reading today's results to prepare what comes next. You don't need to wait.")) }
         }
+        .task { await coach.follow(container) }
         if !done.isEmpty {
             InfoCard(title: LE("كيف كان يومك؟", "How was your day?"), systemImage: "slider.horizontal.3") {
                 if let feedback = plan.feedback {

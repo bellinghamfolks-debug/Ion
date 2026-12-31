@@ -100,7 +100,7 @@ struct MainTabView: View {
         let dueCount = (await due).count
         let loadedMemory = await memory
         let lessons = catalog?.levels.first { $0.level == session.selectedLevel }?.units.flatMap(\.lessons) ?? []
-        let next = lessons.first { loadedProgress.lessons[$0.id]?.completedAt == nil }
+        let next = lessons.first { !Journey.isOver($0, loadedProgress) }
         let studiedToday = session.lastStudyDate.map(Calendar.current.isDateInToday) ?? false
         let context = ReminderPlanner.Context(
             hour: settings.reminderHour,

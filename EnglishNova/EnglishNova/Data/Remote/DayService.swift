@@ -35,6 +35,7 @@ final class DayService {
         await store.refresh(container)
         await share(container)
         await quality()
+        await CoachGuideStore.shared.follow(container)
         await tomorrow(container)
     }
 
@@ -86,7 +87,7 @@ final class DayService {
             if let lesson = store.lessons[item.id] {
                 for word in lesson.vocabulary { add(word.english, voice); add(word.example, voice) }
                 for exercise in ExerciseSynthesizer.sequence(for: lesson) { if let text = exercise.speechText { add(text, voice) } }
-            } else if let piece = await LibraryStore.shared.piece(for: item) {
+            } else if item.kind != .mytext, let piece = await LibraryStore.shared.piece(for: item) {
                 for line in piece.lines { add(line.text, line.voice, line.voice == "narrator" ? "story" : "dialogue") }
             }
         }

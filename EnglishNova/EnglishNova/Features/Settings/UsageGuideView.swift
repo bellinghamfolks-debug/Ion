@@ -312,8 +312,10 @@ struct UsageGuideView: View {
             points: [
                 LE("«اختبار تحديد المستوى» في «تدرّب ثم الاختبارات» يتكيّف مع إجاباتك ويحدد مستواك ومستوى كل مهارة في 10 إلى 15 دقيقة. اختر «لا أعرف» بدل التخمين لنتيجة أدق، ويمكنك إضافة قسمي التحدّث والكتابة. بعده تختار أن تبدأ من مستواك، فتُعلَّم المستويات الأقل في الدروس على أنك تجاوزتها، ويكتب لك المدرّب تقريرًا وخطة لأسبوعين.",
                    "The placement test in Practice › Tests adapts to your answers and finds your level and each skill's level in 10 to 15 minutes. Choose “I don't know” instead of guessing for a more accurate result, and add the speaking and writing parts if you like. Afterwards you can start at your level, the lower levels are marked as passed in your path, and your coach writes a report and a two-week plan."),
-                LE("كل ثمانية أسابيع يذكّرك التطبيق بإعادة الاختبار، ثم يقارن النتيجة بالسابقة: مستواك، وكل مهارة، وكم درست بينهما.",
-                   "Every eight weeks the app reminds you to retake it, then compares the result with the last one: your level, each skill, and how much you studied in between."),
+                LE("الطريق تلقائي من أول درس حتى ختام المنهج. إذا كانت نتائجك ممتازة عرضنا عليك اختبار الوحدة قبل دروسها، ومن 90 بالمئة تتجاوزها. وحين تنهي دروس مستواك يدخل مشروعه في أيامك مهمةً مهمة، ثم اختباره، ثم تنتقل وحدك إلى المستوى التالي. وإن قال الاختبار «ليس بعد» ركزت أيامك على ما نقص، ثم نختبرك مرة أخرى بعد أسبوعين.",
+                   "The way is automatic from the first lesson to the end of the course. If your results are excellent, you are offered a unit's test before its lessons, and from 90 percent you skip them. When you finish a level's lessons, its project joins your days one task at a time, then its test, and then you move up without asking. If the test says not yet, your days work on what was missing and you are tested again after two weeks."),
+                LE("كل ثمانية أسابيع يدخل الاختبار في يومك من جديد، ثم يقارن النتيجة بالسابقة: مستواك، وكل مهارة، وكم درست بينهما.",
+                   "Every eight weeks the test joins your day again, then compares the result with the last one: your level, each skill, and how much you studied in between."),
                 LE("«اختبار IELTS تجريبي» يقدّم اختبارين كاملين لكل من IELTS Listening وReading بالشكل الحقيقي: أربعة أجزاء أو ثلاثة نصوص وأربعون سؤالًا ووقت حقيقي، بلا تصحيح حتى التسليم، مع خيار وقت إضافي 25٪. أسئلته لا تظهر في التدريب، وأول محاولة لكل اختبار هي التي تُحتسب.",
                    "The IELTS mock test offers two complete IELTS Listening and Reading tests in the real format: four parts or three passages, 40 questions and real timing, no marking until you submit, and an optional 25% extra time. Its questions never appear in practice, and only your first attempt at each test counts."),
                 LE("في Listening يتكلم كل متحدث بصوت طبيعي خاص بلهجة بريطانية أو أمريكية، وتكتب إجابات الإكمال بنفسك مع الالتزام بحد الكلمات كما في الاختبار.",
@@ -373,18 +375,22 @@ struct UsageGuideView: View {
             ]
         ),
         .init(
-            title: LE("المدرّب الفوري", "Instant coach"),
+            title: LE("مدرّبك", "Your coach"),
             icon: "chart.line.uptrend.xyaxis",
             tint: AppTheme.accentTeal,
             steps: [
                 .init(icon: "lightbulb.fill", title: LE("نصيحة بعد الدرس", "Tip after a lesson")),
-                .init(icon: "chart.bar.doc.horizontal.fill", title: LE("تحليل تقدّمك", "Progress analysis"))
+                .init(icon: "chart.bar.doc.horizontal.fill", title: LE("يعرف سبب أخطائك", "Finds the cause of mistakes"))
             ],
             points: [
                 LE("بعد كل درس يكتب لك المدرّب نصيحة قصيرة مبنية على إجاباتك في هذا الدرس، ليست جملًا جاهزة.",
                    "After each lesson the coach writes a short tip based on your answers in that lesson, not canned text."),
-                LE("«تحليل المدرّب» في «أنا ثم تقدّمي» يقرأ تقدّمك كله مرة في الأسبوع، ويخبرك بنقاط قوتك وضعفك وما تفعله. ويمكنك طلب تحليل جديد متى شئت.",
-                   "The coach's analysis in Me › My progress reads all your progress once a week and tells you your strengths, weaknesses and what to do. You can ask for a fresh one at any time.")
+                LE("حين تنهي يومك يقرأ مدرّبك نتائجك، ويبحث عن السبب وراء أخطائك لا عن الخطأ وحده، ثم يكتب لك تدريبًا على هذا السبب، ويراجعه مرة ثانية قبل أن يصل إليك. يدخل التدريب في أيامك حتى تنجح فيه مرتين. ويعرف مدرّسك في المكالمة ما تعملان عليه اليوم.",
+                   "When you finish your day, your coach reads your results and looks for the reason behind your mistakes, not only the mistake. It then writes practice for that reason and checks it a second time before you see it. The practice joins your days until you get it right twice. On a call, your tutor knows what you are working on."),
+                LE("من بطاقة «مدرّبك يقول لك» في «اليوم»، أو من «أنا ثم تقدّمي ثم مدرّبك»، ترى كل ما يعرفه عنك. واكتب له ما يهمك: هدفك، أو موعد مقابلة، أو ما تحب أن تقرأ عنه. ولحذف ما قلته اسحب السطر، أو اختر «احذف» من إجراءات VoiceOver.",
+                   "The Your coach says card in Today, or Me › My progress › Your coach, shows everything it knows about you. Write to it: your goal, the date of an interview, or what you like to read about. To delete something you said, swipe the line, or choose Delete from the VoiceOver actions."),
+                LE("يقرأ مدرّبك مرة في اليوم على الأكثر، وفقط إذا كان لديك جديد. ودون إنترنت أو حساب تسير أيامك بقواعد التطبيق كما هي.",
+                   "Your coach reads once a day at most, and only if there is something new. Without the internet or an account, your days follow the app's own rules as before.")
             ]
         ),
         .init(

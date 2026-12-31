@@ -264,6 +264,9 @@ struct PlacementTestView: View {
     @State private var history: [PlacementHistoryEntry] = []
     @State private var comparison: ProgressMeasure.Comparison?
     @State private var applied = false
+    /// The level the app moved the learner to after this test.
+    @State private var movedTo: CEFRLevel?
+    @State private var fromPlan = false
 
     init(startingLevel: CEFRLevel = .a1) {
         _model = StateObject(wrappedValue: AdaptivePlacementViewModel(startingLevel: startingLevel))
@@ -570,7 +573,15 @@ struct PlacementTestView: View {
 
                 coachReport
 
-                applyCard(result)
+                if let movedTo {
+                    InfoCard(title: LfE("انتقلت إلى %@", "You moved up to %@", movedTo.rawValue), systemImage: "flag.checkered", tint: AppTheme.success) {
+                        Text(LE("أيامك القادمة ودروسك من مستواك الجديد، ونُبقي مراجعة ما سبق.", "Your next days and lessons are at your new level, and we keep reviewing what came before."))
+                    }
+                } else if fromPlan, result.recommendedLevel.rawValue <= session.selectedLevel.rawValue {
+                    InfoCard(title: LfE("نكمل في %@", "We go on at %@", session.selectedLevel.rawValue), systemImage: "arrow.forward.circle.fill") {
+                        Text(LE("أيامك القادمة تركز على ما أظهره الاختبار، ولا تحتاج إلى اختيار شيء.", "Your next days work on what the test showed. You don't need to choose anything."))
+                    }
+                } else { applyCard(result) }
 
                 if !model.mistakes.isEmpty {
                     InfoCard(title: LfE("راجع أخطاءك (%@)", "Review your mistakes (%@)", "\(model.mistakes.count)"), systemImage: "arrow.uturn.backward") {
@@ -597,7 +608,16 @@ struct PlacementTestView: View {
             .padding(AppTheme.screenPadding)
         }
         .task {
+            let before = session.selectedLevel, first = await container.progressRepository.snapshot()
             await model.save(using: container)
+            if first.placementHistory.isEmpty, first.lessons.values.allSatisfy({ $0.completedAt == nil }) {
+                // The first test of a new learner decides where the course begins.
+                await apply(result)
+            } else {
+                await DayPlanStore.shared.refresh(container)
+                fromPlan = DayPlanStore.shared.plan?.steps.contains { $0.item.kind == .levelTest } ?? false
+                if session.selectedLevel != before { movedTo = session.selectedLevel }
+            }
             let progress = await container.progressRepository.snapshot()
             history = progress.placementHistory
             comparison = ProgressMeasure.compare(progress, cards: await container.vocabularyRepository.allCards())
@@ -641,6 +661,16 @@ struct PlacementTestView: View {
         }
     }
 
+    private func apply(_ result: PlacementResult) async {
+        session.selectedLevel = result.recommendedLevel
+        await session.save()
+        await container.progressRepository.setTestedOutLevels(Array(CEFRLevel.allCases.prefix(AdaptivePlacementEngine.index(of: result.recommendedLevel))))
+        if container.accountService.isAuthenticated { _ = await container.progressSyncService.push(showFeedback: false) }
+        applied = true
+        AccessibilityNotification.Announcement(LfE("أصبح مستواك %@", "Your level is now %@", result.recommendedLevel.rawValue)).post()
+        await DayPlanStore.shared.refresh(container)
+    }
+
     private func applyCard(_ result: PlacementResult) -> some View {
         let below = Array(CEFRLevel.allCases.prefix(AdaptivePlacementEngine.index(of: result.recommendedLevel)))
         return InfoCard(title: LE("ابدأ من مستواك", "Start at your level"), systemImage: "flag.checkered") {
@@ -656,20 +686,13 @@ struct PlacementTestView: View {
                                          : LfE("ابدأ من مستوى %@", "Start at %@", result.recommendedLevel.rawValue),
                           systemImage: applied ? "checkmark.seal.fill" : "arrow.forward.circle.fill",
                           isDisabled: applied) {
-                Task {
-                    session.selectedLevel = result.recommendedLevel
-                    await session.save()
-                    await container.progressRepository.setTestedOutLevels(below)
-                    if container.accountService.isAuthenticated {
-                        _ = await container.progressSyncService.push(showFeedback: false)
-                    }
-                    applied = true
-                    AccessibilityNotification.Announcement(LfE("أصبح مستواك %@", "Your level is now %@", result.recommendedLevel.rawValue)).post()
-                }
+                Task { await apply(result) }
             }
             .accessibilityIdentifier("placement.apply")
-            Button(LE("ارجع دون تغيير مستواي", "Go back without changing my level")) { dismiss() }
-                .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
+            if !applied {
+                Button(LE("ارجع دون تغيير مستواي", "Go back without changing my level")) { dismiss() }
+                    .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight)
+            }
         }
     }
 

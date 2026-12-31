@@ -167,7 +167,7 @@ struct HonestBoardView: View {
                     if let date = board.nextLevelDate {
                         Text(LfE("إن واصلت بهذه السرعة تنهي دروس مستواك قرابة %@.", "At this pace you finish this level's lessons around %@.", date.formatted(date: .long, time: .omitted))).font(.headline)
                     } else if board.lessonsLeft == 0 {
-                        Text(LE("أنهيت دروس مستواك. خذ اختبار تحديد المستوى لتتأكد.", "You finished this level's lessons. Take the placement test to confirm.")).font(.headline)
+                        Text(LE("أنهيت دروس مستواك. مشروعه واختباره يدخلان في أيامك، ثم تنتقل.", "You finished this level's lessons. Its project and test join your days, and then you move up.")).font(.headline)
                     } else {
                         Text(LE("لا أستطيع توقع موعد بصدق حتى تنهي ثلاثة دروس على الأقل خلال أربعة أسابيع.", "I can't give you an honest date until you finish at least three lessons in four weeks."))
                     }

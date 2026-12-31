@@ -13,7 +13,7 @@ enum LearningPlanner {
         date: Date = .now
     ) -> DailyLearningPlan {
         let lessons = catalog.levels.first(where: { $0.level == level })?.units.flatMap(\.lessons) ?? []
-        let incomplete = lessons.filter { progress.lessons[$0.id]?.completedAt == nil }
+        let incomplete = lessons.filter { !Journey.isOver($0, progress) }
         let nextLesson = incomplete.first ?? lessons.first
 
         // The IELTS 6 pathway is an intensive programme. Its daily contract is

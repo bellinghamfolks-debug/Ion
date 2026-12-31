@@ -42,15 +42,20 @@ enum DayPlanner {
         var load = 0
         var canCall = false
         var rejected: Set<String> = []
+        /// The next big step on the way: a unit to test out of, a level's project or its test.
+        var milestone: DayStep?
+        var coach: CoachGuide?
         var rules = PlanRules.standard
         var now = Date.now
 
-        var weighing: StudyPlanEngine.Input { StudyPlanEngine.Input(level: level, mode: mode, progress: progress, now: now) }
+        var weighing: StudyPlanEngine.Input { StudyPlanEngine.Input(level: level, mode: mode, progress: progress, now: now, push: coach?.skillWeights ?? [:]) }
     }
 
     static let speech: Set<StudyItem.Kind> = [.mission, .drill, .talk, .say, .tutor, .career]
 
     static func plan(_ input: Input) -> (steps: [DayStep], breaks: [Int]) {
+        // A short day can't hold a long test and anything else.
+        if let milestone = input.milestone, input.kind == .study, input.minutes < 25, milestone.item.minutes * 3 > input.minutes * 2 { return ([milestone], []) }
         let (slots, breaks) = Self.slots(input)
         var builder = Builder(input, goal: max(5, input.minutes) - breaks.reduce(0, +))
         for slot in slots { builder.fill(slot) }
@@ -135,6 +140,8 @@ enum DayPlanner {
         var checks: [StudyItem]
         var targets: [LearningTarget]
         var newWords: Int
+        var milestone: DayStep?
+        let wishes: [String: (rank: Int, reason: String)]
         let topics: [String: LearningTarget]
 
         init(_ input: Input, goal: Int) {
@@ -146,6 +153,8 @@ enum DayPlanner {
             checks = input.checks.filter { !input.rejected.contains($0.key) }
             targets = input.targets
             newWords = input.newWords
+            milestone = input.kind == .study ? input.milestone.flatMap { input.rejected.contains($0.id) ? nil : $0 } : nil
+            wishes = input.coach?.wishes ?? [:]
             topics = Dictionary(input.targets.flatMap { target in target.topic.content.map { ($0, target) } }, uniquingKeysWith: { first, _ in first })
         }
 
@@ -200,7 +209,8 @@ enum DayPlanner {
             case .tutor:
                 guard input.canCall else { choose([.speaking], nil, minutes: slot.minutes, block: slot.block); return }
                 add(StudyItem(id: "call", kind: .tutor, skill: .speaking, level: input.level.rawValue, title: "Talk to your tutor", titleAr: "تكلّم مع مدرّسك", minutes: slot.minutes),
-                    StepReason(kind: .tutor), block: slot.block)
+                    input.coach?.call.flatMap { $0.goalAr.isEmpty ? nil : StepReason(kind: .coach, detail: LfE("هدف المكالمة: %@", "The goal of the call: %@", $0.goalAr)) }
+                        ?? StepReason(kind: .tutor), block: slot.block)
             case .recall:
                 guard steps.contains(where: { $0.item.kind == .lesson }) else { choose([.writing], [.produce], minutes: slot.minutes, block: slot.block, limit: 1); return }
                 add(StudyItem(id: "today", kind: .recall, skill: .writing, level: input.level.rawValue, title: "Today's lesson from memory", titleAr: "درس اليوم من ذاكرتك", minutes: slot.minutes),
@@ -216,6 +226,19 @@ enum DayPlanner {
         private mutating func fillLessons(_ slot: PlanRules.Slot) {
             guard !light else { return }
             var left = slot.minutes, first = true
+            if let step = milestone {
+                milestone = nil
+                add(step.item, step.reason, block: slot.block)
+                left -= step.item.minutes
+                // If the unit turns out to be known, its lessons are not needed.
+                if step.reason.kind == .challenge || left < 5 { lessons = []; return }
+                first = false
+            }
+            // A short day has no room of its own for the coach's practice, so it takes turns with the lesson.
+            if input.minutes < 30, input.yesterday.contains(StudyItem.Kind.lesson.rawValue), let made = input.library.first(where: { $0.kind == .made && !taken.contains($0.key) }) {
+                add(made, reason(for: made), block: slot.block)
+                return
+            }
             while let lesson = lessons.first, first || left >= lesson.minutes * 3 / 4 {
                 lessons.removeFirst()
                 if first, lesson.part == nil, slot.minutes < lesson.minutes * 3 / 4 {
@@ -270,7 +293,8 @@ enum DayPlanner {
             }
             for skill in order {
                 if let item = StudyPlanEngine.best(open(skill, room + (stretch ? room / 2 + 2 : 3)), input: input.weighing, kinds: kinds,
-                                                   first: Set(topics.keys), tired: input.yesterday, harder: input.load > 0 && [.listening, .reading].contains(skill)) { return item }
+                                                   first: Set(topics.keys), tired: input.yesterday, harder: input.load > 0 && [.listening, .reading].contains(skill),
+                                                   wanted: wishes.mapValues(\.rank)) { return item }
             }
             guard stretch else { return nil }
             // Nothing that short is left: the shortest of what there is.
@@ -278,6 +302,7 @@ enum DayPlanner {
         }
 
         func reason(for item: StudyItem) -> StepReason {
+            if let wish = wishes[item.key] { return StepReason(kind: .coach, detail: wish.reason) }
             if let target = topics[item.id] { return StepReason(kind: .target, count: target.count, detail: target.topic.rawValue) }
             let sessions = input.progress.practiceSessions.filter { $0.domain == item.skill }
             guard let last = sessions.map(\.createdAt).max() else { return StepReason(kind: .untried, detail: item.skill.rawValue) }
@@ -313,7 +338,7 @@ enum DayPlanner {
                 let speaking = steps.filter { DayPlanner.speech.contains($0.item.kind) }
                 let extra = steps.indices.filter { index in
                     let step = steps[index]
-                    guard ![.review, .lesson, .target].contains(step.item.kind), total - step.item.minutes >= floor else { return false }
+                    guard ![.review, .lesson, .target, .project, .levelTest].contains(step.item.kind), step.reason.kind != .challenge, total - step.item.minutes >= floor else { return false }
                     return !(speaking.count == 1 && speaking[0].id == step.id)
                 }
                 guard let index = extra.max(by: { steps[$0].item.minutes < steps[$1].item.minutes }) else { break }
@@ -331,7 +356,7 @@ enum DayPlanner {
             func rank(_ step: DayStep) -> Int {
                 switch step.item.kind {
                 case .review: return 0
-                case .lesson: return 1
+                case .lesson, .project, .levelTest: return 1
                 case .talk, .say, .mission, .career: return 3
                 case .tutor: return 4
                 case .recall: return 5
@@ -360,6 +385,24 @@ enum DayPlanner {
         let item = builder.pick([step.item.skill], others, room: step.item.minutes, stretch: true)
             ?? builder.pick([step.item.skill], [step.item.kind], room: step.item.minutes, stretch: true)
         return item.map { DayStep(item: $0, reason: StepReason(kind: .chosen), block: step.block) }
+    }
+
+    /// The IELTS plan with the level test, and the coach's practice on long days. Something shorter gives up its place.
+    static func joined(_ steps: [DayStep], _ input: Input) -> [DayStep] {
+        var result = steps
+        let start = steps.first?.item.kind == .review ? 1 : 0
+        func add(_ step: DayStep) {
+            guard !input.rejected.contains(step.id), !result.contains(where: { $0.id == step.id }) else { return }
+            var step = step
+            step.block = result.indices.contains(start) ? result[start].block : 0
+            result.insert(step, at: min(start, result.count))
+        }
+        if input.minutes >= 45, let made = input.library.first(where: { $0.kind == .made }) { add(DayStep(item: made, reason: Builder(input, goal: input.minutes).reason(for: made), block: 0)) }
+        if let step = input.milestone, step.item.kind == .levelTest { add(step) }
+        let most = max(input.minutes * 23 / 20, input.minutes + 5)
+        while result.reduce(0, { $0 + $1.item.minutes }) > most,
+              let index = result.lastIndex(where: { [.grammar, .words, .lesson].contains($0.item.kind) || $0.item.id == "correction" }) { result.remove(at: index) }
+        return result
     }
 
     /// One more step, for whoever has time.
@@ -414,7 +457,7 @@ extension StudyItem {
 
     var isFromLibrary: Bool {
         switch kind {
-        case .review, .lesson, .check, .unitTest, .unitCheck, .lessonReview, .target, .mistakes, .say, .tutor, .recall, .exam: return false
+        case .review, .lesson, .check, .unitTest, .unitCheck, .lessonReview, .target, .mistakes, .say, .tutor, .recall, .exam, .project, .levelTest: return false
         default: return true
         }
     }

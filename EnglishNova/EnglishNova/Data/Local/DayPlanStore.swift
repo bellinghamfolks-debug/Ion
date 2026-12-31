@@ -15,8 +15,12 @@ final class DayPlanStore: ObservableObject {
     @Published private(set) var level: CEFRLevel = .a1
     /// Minutes of study today, inside the plan and outside it.
     @Published private(set) var minutesToday = 0
-    /// Nearly every lesson of the level is finished, and the level hasn't been tested for a while.
+    /// The level's lessons are finished, and its test is next.
     @Published private(set) var isReadyForNextLevel = false
+    /// The learner finished the last level.
+    @Published private(set) var isComplete = false
+    /// The day is on the screen: nothing changes under the learner's hands.
+    var isOpen = false
     /// The first thing on the next study day.
     @Published private(set) var tomorrow: Tomorrow?
 
@@ -117,6 +121,8 @@ final class DayPlanStore: ObservableObject {
             // Other days of the week, or another pathway, were chosen in the settings.
             if !old.started, old.kind != kind { stale = true }
             if old.kind == .study || old.kind == .comeback, old.isExam != exam { stale = true }
+            // The coach has read the last results since the day was made.
+            if !old.started, !isOpen, old.kind == .study, old.coach != CoachGuideStore.shared.current?.stamp { stale = true }
         }
         if stale {
             let asked = old?.asked ?? false
@@ -127,6 +133,7 @@ final class DayPlanStore: ObservableObject {
         markDone(facts, now: now)
         preview(container, facts, now: now)
         save()
+        if await advance(container, facts, now: now) { again = true }
     }
 
     private func facts(_ container: AppContainer, now: Date) async -> Facts? {
@@ -153,9 +160,11 @@ final class DayPlanStore: ObservableObject {
             let exam = LearningPlanner.makePlan(catalog: facts.catalog, progress: facts.progress, dueCards: facts.due, level: level, targetMinutes: goal,
                                                 reducePressure: false, studyMode: .exam, pathway: .academicIELTS, date: now)
             (plan.steps, plan.breaks) = Self.examSteps(exam, input: input)
+            plan.steps = DayPlanner.joined(plan.steps, input)
         } else {
             (plan.steps, plan.breaks) = DayPlanner.plan(input)
         }
+        plan.coach = CoachGuideStore.shared.current?.stamp
         return plan
     }
 
@@ -169,6 +178,8 @@ final class DayPlanStore: ObservableObject {
         input.now = now
         input.rules = PlanRulesStore.current(defaults)
         input.load = memory.load
+        input.coach = CoachGuideStore.shared.current
+        if kind == .study { input.milestone = place(container, facts, now: now).step }
         let words = reviewLoad(facts, minutes: Self.reviewMinutes(input), goal: minutes, kind: kind, now: now)
         input.dueWords = words.ids.count
         input.newWords = words.newWords
@@ -176,7 +187,7 @@ final class DayPlanStore: ObservableObject {
         input.targets = targets
         input.lessons = Self.nextLessons(facts.catalog, facts.progress, level: level, limit: input.load < 0 ? 1 : 5)
         input.checks = await StudyPlanEngine.checks(progress: facts.progress, catalog: facts.catalog, now: now)
-        input.library = await StudyPlanEngine.library(progress: facts.progress, cards: facts.cards, level: level)
+        input.library = await StudyPlanEngine.library(progress: facts.progress, cards: facts.cards, level: level) + (input.coach?.items(facts.progress, now: now) ?? [])
         input.yesterday = Set(memory.days.last { $0.day < Self.dayKey(now) && $0.done > 0 }?.activities ?? [])
         let online = container.accountService.isAuthenticated && container.networkMonitor.isConnected && !PaidFeatures.areOff
         input.canCall = online
@@ -189,6 +200,7 @@ final class DayPlanStore: ObservableObject {
 
     private func reviewLoad(_ facts: Facts, minutes: Int, goal: Int, kind: DayPlan.Kind, now: Date) -> ReviewLoad {
         var cap = Double(PlanRulesStore.current(defaults).newWords(for: goal)) * (1 + 0.2 * Double(memory.load))
+        cap *= min(1.3, max(0.5, CoachGuideStore.shared.current?.newWords ?? 1))
         if kind == .comeback || kind == .short { cap /= 2 }
         if kind == .review { cap = 0 }
         return ReviewLoad.pick(due: facts.due, all: facts.cards, minutes: minutes, cap: max(0, Int(cap.rounded())), now: now)
@@ -204,7 +216,7 @@ final class DayPlanStore: ObservableObject {
 
     static func nextLessons(_ catalog: CourseCatalog, _ progress: UserProgressSnapshot, level: CEFRLevel, limit: Int, places: [String: LessonPlace] = LessonPlaces.all()) -> [StudyItem] {
         let path = catalog.levels.first { $0.level == level }?.units.flatMap(\.lessons) ?? []
-        return path.filter { progress.lessons[$0.id]?.completedAt == nil }.prefix(limit).map { lesson in
+        return path.filter { !Journey.isOver($0, progress) }.prefix(limit).map { lesson in
             let minutes = LessonDuration.minutes(for: lesson)
             var item = StudyItem(id: lesson.id, kind: .lesson, skill: .grammar, level: level.rawValue, title: lesson.titleEn, titleAr: lesson.titleAr, minutes: minutes)
             if let place = places[lesson.id], place.index >= place.half {
@@ -258,7 +270,7 @@ final class DayPlanStore: ObservableObject {
         let finished = old.steps.filter { old.done.contains($0.id) }
         guard !finished.isEmpty else { return fresh }
         var result = fresh
-        let ids = Set(finished.map(\.id)), once: Set<StudyItem.Kind> = [.review, .lesson, .say, .mistakes, .target, .tutor, .recall, .talk]
+        let ids = Set(finished.map(\.id)), once: Set<StudyItem.Kind> = [.review, .lesson, .say, .mistakes, .target, .tutor, .recall, .talk, .project, .levelTest]
         let kinds = Set(finished.map(\.item.kind)).intersection(once)
         var left = max(0, fresh.goal - finished.reduce(0) { $0 + $1.item.minutes })
         var rest: [DayStep] = []
@@ -296,10 +308,46 @@ final class DayPlanStore: ObservableObject {
             return Tomorrow(days: offset, weekday: calendar.component(.weekday, from: date), kind: kind,
                             lesson: kind == .study ? next.map { LE($0.titleAr, $0.title) } : nil, secondHalf: next?.part == 2)
         }.first
-        let path = facts.catalog.levels.first { $0.level == level }?.units.flatMap(\.lessons) ?? []
-        let done = path.filter { (facts.progress.lessons[$0.id]?.completedAt) != nil }.count
-        let tested = ProgressMeasure.daysSinceLast(facts.progress, now: now) ?? 999
-        isReadyForNextLevel = level != .c1 && !path.isEmpty && Double(done) >= Double(path.count) * 0.85 && tested >= 21
+        let place = self.place(container, facts, now: now)
+        isReadyForNextLevel = place.step?.reason.kind == .levelTest
+        isComplete = place.isComplete
+    }
+
+    // MARK: - From level to level
+
+    private func place(_ container: AppContainer, _ facts: Facts, now: Date) -> Journey.Place {
+        let level = container.session.selectedLevel
+        let tested = plan.map { plan in plan.day == Self.dayKey(now) && plan.steps.contains { $0.item.kind == .levelTest && plan.done.contains($0.id) } } ?? false
+        return Journey.place(level: facts.catalog.levels.first { $0.level == level }, progress: facts.progress, moved: Set(memory.moved ?? []),
+                             canCall: container.accountService.isAuthenticated && container.networkMonitor.isConnected && !PaidFeatures.areOff,
+                             coachSaysReady: CoachGuideStore.shared.current?.ready ?? false, tested: tested, now: now)
+    }
+
+    /// Moves the learner up as soon as they have earned it. Nobody has to ask, and it happens once for each level.
+    private func advance(_ container: AppContainer, _ facts: Facts, now: Date) async -> Bool {
+        guard let next = place(container, facts, now: now).move else { return false }
+        let old = container.session.selectedLevel
+        memory.move(from: old.rawValue)
+        save()
+        if next == old {
+            defaults.set(JourneyNews.finished, forKey: JourneyNews.key)
+        } else {
+            container.session.selectedLevel = next
+            await container.session.save()
+            await container.progressRepository.setTestedOutLevels(Array(CEFRLevel.allCases.prefix(AdaptivePlacementEngine.index(of: next))))
+            defaults.set(next.rawValue, forKey: JourneyNews.key)
+        }
+        if container.accountService.isAuthenticated { Task { _ = await container.progressSyncService.push(showFeedback: false) } }
+        return true
+    }
+
+    /// What the coach may choose from, nearest to the learner's level first.
+    func candidates(_ container: AppContainer) async -> [StudyItem] {
+        guard let facts = await self.facts(container, now: .now) else { return [] }
+        let level = container.session.selectedLevel, here = max(1, AdaptivePlacementEngine.index(of: level))
+        func distance(_ item: StudyItem) -> Int { abs((CEFRLevel(rawValue: item.level).map(AdaptivePlacementEngine.index(of:)) ?? here) - here) }
+        let items = await StudyPlanEngine.library(progress: facts.progress, cards: facts.cards, level: level).filter { distance($0) <= 1 && $0.kind != .words }
+        return Array(items.enumerated().sorted { (distance($0.element), $0.offset) < (distance($1.element), $1.offset) }.map(\.element).prefix(140))
     }
 
     /// The lesson finished today; before that, the one in today's plan or the next on the path.

@@ -12,6 +12,8 @@ struct UnitTestView: View {
     @State private var score: Double?
     @State private var missed: Set<String> = []
     @State private var stage: DelayedMastery.Stage = .new
+    /// The unit was not studied, and this test showed that it need not be.
+    @State private var skipped = false
 
     private var paper: UnitMastery.Paper { UnitMastery.paper(for: unit, attempt: attempt) }
 
@@ -72,6 +74,9 @@ struct UnitTestView: View {
     private func result(_ score: Double) -> some View {
         let passed = score >= UnitMastery.passMark
         return InfoCard(title: LfE("نتيجتك %@٪", "Your score: %@%", "\(Int((score * 100).rounded()))"), systemImage: passed ? "checkmark.seal.fill" : "arrow.uturn.backward.circle.fill", tint: passed ? AppTheme.success : AppTheme.warning) {
+            if skipped {
+                Text(LE("تعرف هذه الوحدة، فتجاوزنا دروسها. تبقى مفتوحة لك في «الدروس»، ونتأكد منها بعد أيام.", "You know this unit, so its lessons are skipped. They stay open in Lessons, and we check again in a few days.")).font(.headline)
+            }
             Text(passed ? (stage == .mastered ? LE("أتقنت هذه الوحدة: نجحت فيها مرتين تفصل بينهما أيام.", "You have mastered this unit: you passed it twice, days apart.")
                                               : LE("نجحت. نعيد اختبارها بأسئلة أخرى بعد ثلاثة أيام، فإن نجحت حُسبت متقنة.", "Passed. In three days we test it again with other questions; pass that and it counts as mastered."))
                         : LE("لم تُتقن بعد. راجع هذه الدروس ثم أعد الاختبار بأسئلة أخرى.", "Not yet. Go over these lessons, then take it again with other questions."))
@@ -100,6 +105,11 @@ struct UnitTestView: View {
             await container.progressRepository.recordPracticeSession(.init(
                 id: UUID().uuidString, domain: .vocabulary, sourceID: stage == .due ? DelayedMastery.laterID(id) : id, titleAr: unit.titleAr,
                 level: level, score: counted, minutes: 8, createdAt: .now, details: []))
+            if value >= Journey.skipMark {
+                let progress = await container.progressRepository.snapshot(), known = unit.lessons.filter { !Journey.isOver($0, progress) }
+                for lesson in known { await container.progressRepository.recordKnowledge(itemID: Journey.skipID(lesson.id), score: value) }
+                skipped = !known.isEmpty
+            }
             await refresh()
             await container.session.award(points: 10 + Int(value * 20))
         }
@@ -169,11 +179,11 @@ struct LevelProjectView: View {
         .navigationBarTitleDisplayMode(.inline)
         .task {
             let states = await container.progressRepository.snapshot().knowledgeStates
-            done = Set(["call", "story", "writing"].filter { states[id($0)] != nil })
+            done = Set(Journey.projectParts.filter { states[id($0)] != nil })
         }
     }
 
-    private func id(_ part: String) -> String { "project:\(level.rawValue)-\(part)" }
+    private func id(_ part: String) -> String { Journey.projectID(level, part) }
     private func task(_ title: String, _ part: String) -> String { done.contains(part) ? title + LE(" (مكتملة)", " (done)") : title }
 
     private func finish(_ part: String, _ score: Double) {

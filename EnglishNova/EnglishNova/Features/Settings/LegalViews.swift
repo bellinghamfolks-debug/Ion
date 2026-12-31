@@ -74,7 +74,8 @@ struct PrivacyView: View {
                 "عند استخدام ميزة تعمل بالذكاء الاصطناعي عبر الإنترنت (المدرّب، الكتابة، الشرح، المدرّب الفوري ونصائحه، القصص التفاعلية، حلقة اليوم)، يُرسل المحتوى اللازم لتنفيذ طلبك إلى خادم EnglishNova، ثم إلى مزوّد ذكاء اصطناعي سحابي يتعامل معه الخادم لإنشاء الرد. لا يُستخدم محتواك لإعلانات.",
                 "بحسب الميزة، قد يتضمن الطلب نصك، مستواك، والسياق التعليمي المطلوب. وإذا كنت مسجلًا وتستخدم المزامنة، قد يضيف الخادم ملخصًا محدودًا من ملف تعلّمك، مثل المهارات الأضعف، أخطاء غير محسومة، مؤشرات نطق، عدد مراجعات مستحقة، ونتائج تدريب حديثة.",
                 "لا يضع EnglishNova كلمة مرورك أو بريدك الإلكتروني في ملخص التعلّم المرسل إلى الذكاء الاصطناعي.",
-                "يمكنك إيقاف التخصيص من «الإعدادات ثم الخصوصية»؛ عندها لا يُستخدم تقدّمك في الردود، ولا يعمل تحليل المدرّب الفوري."
+                "يمكنك إيقاف التخصيص من «الإعدادات ثم الخصوصية»؛ عندها لا يُستخدم تقدّمك في الردود، ويُحذف ما استنتجه مدرّبك، وتسير أيامك بقواعد التطبيق وحدها.",
+                "مدرّبك: إذا كنت مسجلًا والتخصيص مفعّلًا، يقرأ الخادم تقدّمك المتزامن بعد أيام دراستك: نتائجك، وإجاباتك الخاطئة وصوابها، وملاحظات مدرّسك من المكالمات، وما كتبته أنت لمدرّبك. ومنه يعرف سبب أخطائك، ويكتب لك تدريبات ونصوصًا، ويوجّه أيامك، ويقترح مستواك. هذه نتائج تعليمية يصنعها الذكاء الاصطناعي وقد يخطئ. تراها كلها في «مدرّبك»، وتحذفها من «الخصوصية»، وتحذف ما قلته له من الصفحة نفسها."
             ]),
             .init(title: "المدرّس المباشر (المكالمة)", paragraphs: [
                 "أثناء المكالمة يُبث صوتك مباشرة إلى خادم EnglishNova ومنه إلى خدمة الذكاء الاصطناعي ليفهمه المدرّس ويرد بصوت. لا يُحفظ التسجيل الصوتي للمكالمة على الخادم.",
@@ -130,7 +131,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "مكان الحفظ ومدته", paragraphs: [
                 "تُحفظ بيانات الحساب والتقدّم المتزامن في خوادم سحابية في أوروبا الغربية (هولندا).",
-                "تنتهي جلسة تسجيل الدخول بعد 30 يومًا، وتُحذف أحداث التشغيل بعد 180 يومًا، وعدادات رصيد الذكاء الاصطناعي بعد 3 أيام، وتقارير التشخيص بعد 30 يومًا. يبقى تقدّمك المتزامن وذاكرة المدرّس وتحليل المدرّب إلى أن تحذفها أو تحذف حسابك."
+                "تنتهي جلسة تسجيل الدخول بعد 30 يومًا، وتُحذف أحداث التشغيل بعد 180 يومًا، وعدادات رصيد الذكاء الاصطناعي بعد 3 أيام، وتقارير التشخيص بعد 30 يومًا. يبقى تقدّمك المتزامن وذاكرة المدرّس وما يعرفه مدرّبك عنك إلى أن تحذفها أو تحذف حسابك."
             ]),
             .init(title: "بيانات تبقى على جهازك", paragraphs: [
                 "صورة الملف الشخصي المختارة داخل التطبيق تبقى على الجهاز ولا تُرفع إلى خادم EnglishNova.",
@@ -150,7 +151,7 @@ struct PrivacyView: View {
                 "قد تمر بيانات الخدمة عبر مزودي الاستضافة والبنية التحتية اللازمين لتشغيل الخادم."
             ]),
             .init(title: "حذف الحساب والبيانات", paragraphs: [
-                "يمكنك حذف حسابك من شاشة الحساب. يؤدي ذلك إلى حذف الحساب والتقدّم وذاكرة المدرّس وتحليل المدرّب والشهادات وعضوية المجموعات وإعدادات الخصوصية المرتبطة به من خادم EnglishNova.",
+                "يمكنك حذف حسابك من شاشة الحساب. يؤدي ذلك إلى حذف الحساب والتقدّم وذاكرة المدرّس وما يعرفه مدرّبك عنك والشهادات وعضوية المجموعات وإعدادات الخصوصية المرتبطة به من خادم EnglishNova.",
                 "حذف الحساب لا يمحو تلقائيًا كل نسخة محلية موجودة على جهازك. لحذف البيانات المحلية بالكامل يمكنك حذف التطبيق وبياناته من الجهاز."
             ]),
             .init(title: "المشاركة والبيع", paragraphs: [
@@ -179,7 +180,8 @@ struct PrivacyView: View {
                 "When you use an online AI feature (tutor, writing, explanations, the instant coach and its tips, interactive stories, the daily episode), the content needed for your request is sent to the EnglishNova server and then to a cloud AI provider the server works with to generate a response. Your content is not used for advertising.",
                 "Depending on the feature, this may include your text, level, and relevant learning context. If you are signed in and syncing, the server may add a limited learning summary such as weaker skills, unresolved learning mistakes, pronunciation indicators, due-review counts, and recent practice results.",
                 "EnglishNova does not include your password or email address in the learning summary sent to the AI.",
-                "You can turn personalisation off in Settings › Privacy; your progress is then not used in replies and the instant coach's analysis is unavailable."
+                "You can turn personalisation off in Settings › Privacy; your progress is then not used in replies what your coach concluded is deleted, and your days follow the app's own rules.",
+                "Your coach: if you are signed in and personalisation is on, the server reads your synced progress after your study days: your results, your wrong answers and the right ones, your tutor's notes from calls, and what you wrote to your coach. From these it finds out why your mistakes happen, writes practice and texts for you, guides your days and suggests your level. These are educational results made by AI and can be wrong. You see all of them on the Your coach page, delete them in Privacy, and take back what you told your coach on the same page."
             ]),
             .init(title: "Live tutor (calls)", paragraphs: [
                 "During a call your voice is streamed live to the EnglishNova server and from there to the AI service so the tutor can understand you and reply by voice. The call's audio recording is not stored on the server.",
@@ -235,7 +237,7 @@ struct PrivacyView: View {
             ]),
             .init(title: "Where and how long data is kept", paragraphs: [
                 "Account data and synced progress are stored on cloud servers in Western Europe (the Netherlands).",
-                "Sign-in sessions expire after 30 days, operational events are deleted after 180 days, AI allowance counters after 3 days, and diagnostic reports after 30 days. Synced progress, tutor memory and the coach's analysis are kept until you delete them or your account."
+                "Sign-in sessions expire after 30 days, operational events are deleted after 180 days, AI allowance counters after 3 days, and diagnostic reports after 30 days. Synced progress, tutor memory and what your coach knows about you are kept until you delete them or your account."
             ]),
             .init(title: "Data on your device", paragraphs: [
                 "Your in-app profile photo remains on your device. The sign-in session token is stored in Keychain. Tutor history and local backup files may also remain in the app's local storage until removed.",
@@ -246,7 +248,7 @@ struct PrivacyView: View {
                 "The log is sent only when you tap Send the diagnostics report in Settings › Diagnostics and support, or turn on Send diagnostics automatically when a problem happens. A sent report is kept for 30 days and gets a code you can share with support. You can turn recording off entirely or clear the log on the same screen."
             ]),
             .init(title: "What you can and cannot control", paragraphs: [
-                "In Settings › Privacy you control tutor memory, personalisation from your progress, call summaries and automatic diagnostics, and you can delete the tutor's memory and the coach's analysis at any time.",
+                "In Settings › Privacy you control tutor memory, personalisation from your progress, call summaries and automatic diagnostics, and you can delete the tutor's memory and what your coach knows about you at any time.",
                 "What the service needs to work cannot be turned off: account data and sign-in session, the progress you choose to sync, daily allowance counters, security and abuse-prevention records, and limited technical events. You can always delete your account and everything about it."
             ]),
             .init(title: "Operational data", paragraphs: [
@@ -254,7 +256,7 @@ struct PrivacyView: View {
                 "Service data may pass through hosting and infrastructure providers required to operate the server."
             ]),
             .init(title: "Account deletion", paragraphs: [
-                "You can delete your account from the Account screen. This deletes the account, synced progress, tutor memory, the coach's analysis, certificates, group memberships and privacy settings from the EnglishNova server.",
+                "You can delete your account from the Account screen. This deletes the account, synced progress, tutor memory, what your coach knows about you, certificates, group memberships and privacy settings from the EnglishNova server.",
                 "Deleting the account does not automatically erase every local copy on your device. Deleting the app and its data removes the app's local storage."
             ]),
             .init(title: "Sharing and sale", paragraphs: [

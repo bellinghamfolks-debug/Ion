@@ -41,6 +41,10 @@ struct StudyItemScreen: View {
             for level in (try? await container.courseRepository.catalog())?.levels ?? [] {
                 if let unit = level.units.first(where: { $0.id == item.id }) { return AnyView(UnitTestView(unit: unit, level: level.level)) }
             }
+        case .project: if let level = CEFRLevel(rawValue: item.id) { return AnyView(LevelProjectView(level: level)) }
+        case .levelTest: return AnyView(PlacementTestView(startingLevel: CEFRLevel(rawValue: item.id) ?? container.session.selectedLevel))
+        case .made: if let set = CoachGuideStore.shared.guide?.sets?.first(where: { $0.id == item.id }) { return AnyView(MadeSetView(set: set)) }
+        case .mytext: if let text = CoachGuideStore.shared.guide?.texts?.first(where: { $0.id == item.id }) { return AnyView(PieceView(piece: text.library, domain: .reading)) }
         case .foundation: if let x = await store.foundation().first(where: { $0.id == item.id }) { return AnyView(FoundationLessonView(lesson: x)) }
         case .grammar: if let x = await store.grammar().first(where: { $0.id == item.id }) { return AnyView(GrammarLessonView(lesson: x)) }
         case .contrast: if let x = await store.contrast().first(where: { $0.id == item.id }) { return AnyView(ContrastLessonView(lesson: x)) }
@@ -94,6 +98,10 @@ extension StudyItem.Kind {
         case .tutor: return LE("مكالمة", "A call")
         case .recall: return LE("من ذاكرتك", "From memory")
         case .exam: return "IELTS"
+        case .project: return LE("مشروع المستوى", "Level project")
+        case .levelTest: return LE("اختبار المستوى", "Level test")
+        case .made: return LE("كتبه لك مدرّبك", "Written by your coach")
+        case .mytext: return LE("نص لك أنت", "A text for you")
         case .foundation: return LE("الحروف والأصوات", "Letters and sounds")
         case .grammar: return LE("قواعد", "Grammar")
         case .contrast: return LE("بين العربية والإنجليزية", "Arabic and English")
@@ -124,6 +132,10 @@ extension StudyItem.Kind {
         case .tutor: return "phone.bubble.fill"
         case .recall: return "brain.head.profile"
         case .exam: return "graduationcap.fill"
+        case .project: return "flag.checkered"
+        case .levelTest: return "ruler.fill"
+        case .made: return "person.crop.circle.badge.checkmark"
+        case .mytext: return "heart.text.square.fill"
         case .foundation: return "textformat.abc"
         case .grammar: return "textformat"
         case .contrast: return "arrow.left.arrow.right"

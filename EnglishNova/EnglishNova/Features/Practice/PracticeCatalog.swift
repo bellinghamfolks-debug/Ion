@@ -70,7 +70,7 @@ enum PracticeCatalog {
             option("tutor", LE("محادثة مكتوبة", "Written chat"), LE("اكتب واسأل، والتصحيح فوري", "Write, ask, and get corrections at once"), "bubble.left.and.bubble.right.fill") { TutorView() },
             option("scenarios", L("مواقف محادثة"), LE("مطعم، مطار، عمل، وغيرها", "Restaurant, airport, work and more"), "person.2.wave.2.fill") { ConversationStudioView() },
             option("custom", LE("تمارين من أخطائك", "Exercises from your mistakes"), LE("تُصنع الآن لمستواك وأخطائك", "Made now for your level and mistakes"), "wand.and.stars") { AIExerciseView() },
-            option("coach", LE("تحليل المدرّب", "The coach's analysis"), LE("أين أنت، وأين تتعثّر، وماذا تفعل", "Where you are, where you get stuck, and what to do"), "sparkles", covers: ["me.coach"]) { CoachAnalysisView() }
+            option("coach", LE("مدرّبك", "Your coach"), LE("سبب أخطائك وعلاجها، ومكان تخبره فيه عن هدفك", "Why your mistakes happen, the cure, and a place to say what you want"), "sparkles", covers: ["me.coach"]) { CoachFileView() }
         ])
     }
 

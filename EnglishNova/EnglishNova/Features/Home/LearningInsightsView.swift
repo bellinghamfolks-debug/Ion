@@ -30,9 +30,9 @@ struct LearningInsightsView: View {
                         .foregroundStyle(.secondary)
 
                     NavigationLink {
-                        CoachAnalysisView()
+                        CoachFileView()
                     } label: {
-                        Label(LE("اقرأ تحليل مدرّبك الشخصي وخطتك للأسبوع", "Read your coach's analysis and your plan for the week"),
+                        Label(LE("ماذا يقول مدرّبك عن نتائجك؟", "What does your coach say about your results?"),
                               systemImage: "sparkles")
                             .font(.headline)
                             .frame(maxWidth: .infinity, minHeight: AppTheme.minimumTapHeight, alignment: .leading)

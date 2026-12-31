@@ -100,6 +100,7 @@ final class AccountService: ObservableObject {
         keychain.delete(tokenAccount)
         currentUser = nil
         isAuthenticated = false
+        CoachGuideStore.shared.forget()
         if showMessage { ToastCenter.shared.show(L("تم تسجيل الخروج"), style: .info) }
     }
 

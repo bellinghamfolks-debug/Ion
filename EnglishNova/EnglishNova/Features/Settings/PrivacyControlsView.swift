@@ -31,8 +31,8 @@ struct PrivacyControlsView: View {
                            LE("يحفظ ملاحظات قصيرة وأخطاءك ليكمل معك من حيث توقفتما. إيقافه يحذف ما حُفظ.",
                               "Keeps short notes and your mistakes to pick up where you left off. Turning it off deletes what was kept."))
                     toggle("personalization", LE("التخصيص من تقدّمي", "Personalise from my progress"),
-                           LE("يقرأ المدرّب والمدرّس تقدّمك المتزامن ليكتبا نصائح وتحليلًا خاصًا بك. عند إيقافه لا يُستخدم تقدّمك ولا يعمل تحليل المدرّب.",
-                              "The coach and tutor read your synced progress to write tips and an analysis for you. Off: your progress is not used and the coach's analysis is unavailable."))
+                           LE("يقرأ المدرّب والمدرّس تقدّمك المتزامن ليعرفا سبب أخطائك، ويكتبا لك تدريبًا، ويوجّها أيامك. عند إيقافه لا يُستخدم تقدّمك، ويُحذف ما استنتجه مدرّبك، وتسير أيامك بقواعد التطبيق وحدها.",
+                              "The coach and tutor read your synced progress to find out why your mistakes happen, write practice for you and guide your days. Off: your progress is not used, what the coach concluded is deleted, and your days follow the app's own rules."))
                     toggle("callSummaries", LE("حفظ ملخّصات المكالمات", "Keep call summaries"),
                            LE("يحفظ ملخّصًا قصيرًا لكل مكالمة.", "Keeps a short summary of each call."))
                 } header: {
@@ -44,7 +44,7 @@ struct PrivacyControlsView: View {
                         Text(LE("احذف ذاكرة المدرّس عنّي", "Delete my tutor's memory"))
                     }
                     Button(role: .destructive) { confirm = .coach } label: {
-                        Text(LE("احذف تحليل المدرّب ونصائحه", "Delete my coach's analysis and tips"))
+                        Text(LE("احذف ما يعرفه مدرّبك عنّي", "Delete what my coach knows about me"))
                     }
                 }
             }
@@ -140,6 +140,8 @@ struct PrivacyControlsView: View {
                                               response: PrivacyResponse.self, bearerToken: token)
             settings = response.settings
             UserDefaults.standard.set(response.settings["diagnosticsAutoSend"] ?? false, forKey: DiagnosticsCenter.autoSendKey)
+            // The server has deleted it; the phone forgets it too.
+            if response.settings["personalization"] == false { CoachGuideStore.shared.forget() }
             AccessibilityNotification.Announcement(LE("حُفظ", "Saved")).post()
         } catch {
             problem = LE("تعذر حفظ الإعداد. حاول مرة أخرى.", "The setting could not be saved. Try again.")
@@ -152,6 +154,7 @@ struct PrivacyControlsView: View {
         do {
             _ = try await api.send(path: "privacy/\(what.rawValue)", method: "DELETE", body: Optional<EmptyBody>.none,
                                    response: Deleted.self, bearerToken: token)
+            if what == .coach { CoachGuideStore.shared.forget() }
             AccessibilityNotification.Announcement(LE("حُذف", "Deleted")).post()
         } catch {
             problem = LE("تعذر الحذف الآن.", "Could not delete right now.")

@@ -68,7 +68,7 @@ struct PathView: View {
     }
 
     private var unfinished: [Lesson] {
-        (model.selectedCourse?.units.flatMap(\.lessons) ?? []).filter { model.progress.lessons[$0.id]?.completedAt == nil }
+        (model.selectedCourse?.units.flatMap(\.lessons) ?? []).filter { !Journey.isOver($0, model.progress) }
     }
 
     private var levelPicker: some View {
@@ -83,7 +83,7 @@ struct PathView: View {
 
     private func levelHeader(_ course: CourseLevel) -> some View {
         let lessons = course.units.flatMap(\.lessons)
-        let done = lessons.filter { model.progress.lessons[$0.id]?.completedAt != nil }.count
+        let done = lessons.filter { Journey.isOver($0, model.progress) }.count
         return VStack(alignment: .leading, spacing: 8) {
             Text(L(course.titleAr))
                 .font(.largeTitle.bold())
@@ -222,8 +222,8 @@ struct PathView: View {
 
     private func state(for lesson: Lesson, in course: CourseLevel) -> LessonState {
         if model.progress.lessons[lesson.id]?.completedAt != nil { return .done }
-        if model.progress.testedOutLevels.contains(course.level) { return .testedOut }
-        let firstOpen = course.units.flatMap(\.lessons).first { model.progress.lessons[$0.id]?.completedAt == nil }
+        if model.progress.testedOutLevels.contains(course.level) || Journey.isOver(lesson, model.progress) { return .testedOut }
+        let firstOpen = course.units.flatMap(\.lessons).first { !Journey.isOver($0, model.progress) }
         return firstOpen?.id == lesson.id ? .next : .ahead
     }
 

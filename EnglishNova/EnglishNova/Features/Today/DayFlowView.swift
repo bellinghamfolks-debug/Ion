@@ -26,6 +26,8 @@ struct DayFlowView: View {
                     DayStepScreen(step: step) { next in path = next.map { [$0] } ?? [] }.id(step.id)
                 }
         }
+        .onAppear { DayPlanStore.shared.isOpen = true }
+        .onDisappear { DayPlanStore.shared.isOpen = false }
     }
 }
 

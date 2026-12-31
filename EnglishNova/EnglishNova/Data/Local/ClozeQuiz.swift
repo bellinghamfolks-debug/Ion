@@ -75,8 +75,7 @@ enum ProgressForecast {
     static func board(cards: [ReviewCard], course: CourseLevel?, progress: UserProgressSnapshot, now: Date = .now) -> Board {
         let mastered = cards.filter(isMastered).count
         let shaky = cards.filter { !isMastered($0) && $0.lapses >= 2 }.count
-        let ids = course?.units.flatMap(\.lessons).map(\.id) ?? []
-        let left = ids.filter { progress.lessons[$0]?.completedAt == nil }.count
+        let left = (course?.units.flatMap(\.lessons) ?? []).filter { !Journey.isOver($0, progress) }.count
         let start = now.addingTimeInterval(-28 * 86_400)
         let recent = progress.lessons.values.filter { ($0.completedAt ?? .distantPast) >= start }.count
         let pace = Double(recent) / 4

@@ -28,8 +28,8 @@ struct AIExerciseView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
-                InfoCard(title: L("تمارين مخصصة"), systemImage: "wand.and.stars") {
-                    Text(L("اكتب موضوعًا تريد التدرب عليه، أو دع المدرّب يختار تمرينًا من أدائك وأخطائك الأخيرة."))
+                InfoCard(title: LE("تمارين في موضوع تختاره", "Exercises on your own topic"), systemImage: "wand.and.stars") {
+                    Text(LE("اكتب موضوعًا تريد التدرب عليه، أو اختر تمرينًا من أخطائك الأخيرة. وما يكتبه لك مدرّبك يدخل أيامك وحده.", "Type a topic to practise, or take an exercise from your latest mistakes. What your coach writes for you joins your days by itself."))
                         .font(.footnote)
                         .foregroundStyle(.secondary)
 
@@ -119,7 +119,7 @@ struct AIExerciseView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
-        .navigationTitle(L("تمارين مخصصة"))
+        .navigationTitle(LE("تمارين في موضوع تختاره", "Exercises on your own topic"))
         .navigationBarTitleDisplayMode(.inline)
         .task {
             guard startAdaptive, !autoStarted else { return }
@@ -242,7 +242,7 @@ struct AIExerciseView: View {
         let domain = mappedDomain(generatedDomain)
         let title = focusAr?.isEmpty == false
             ? focusAr!
-            : (trimmed.isEmpty ? L("تدريب مخصص") : trimmed)
+            : (trimmed.isEmpty ? LE("تمارين في موضوع تختاره", "Exercises on your own topic") : trimmed)
 
         let record = PracticeSessionRecord(
             id: UUID().uuidString,

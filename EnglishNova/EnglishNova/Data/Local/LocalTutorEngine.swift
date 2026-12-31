@@ -41,7 +41,7 @@ struct LocalTutorEngine {
             suggestions = ["Can you explain the past tense?", "Give me another past-tense example."]
         } else if clean.hasSuffix("?") || startsLikeQuestion(lower) {
             reply = LfE(
-                "أنا المدرّب المحلي الاحتياطي في EnglishNova. الاتصال بالخادم يعطيك تدريبًا أذكى، أما هنا فأستطيع مساعدتك في تصحيح الجمل الإنجليزية الشائعة ومواصلة تدريب قصير على مستوى %@.",
+                "أنا مدرّس الجهاز في EnglishNova. الاتصال بالخادم يعطيك تدريبًا أذكى، أما هنا فأستطيع مساعدتك في تصحيح الجمل الإنجليزية الشائعة ومواصلة تدريب قصير على مستوى %@.",
                 "I’m EnglishNova’s local backup tutor. The server provides smarter coaching, while locally I can help correct common English sentences and continue short practice at level %@.",
                 level.rawValue
             )
@@ -77,14 +77,14 @@ struct LocalTutorEngine {
 
         if normalized.contains("من انت") || normalized.contains("من أنت") || normalized.contains("مين انت") || normalized.contains("مين أنت") {
             return LE(
-                "أنا المدرّب المحلي الاحتياطي في EnglishNova. أعمل داخل الجهاز عندما لا تصل خدمة المدرّب عبر الإنترنت. أستطيع مساعدتك في تدريب قصير وتصحيح بعض الأخطاء الشائعة، لكن الردود المتقدمة تأتي من المدرّب الذكي عند توفر الاتصال.",
-                "I’m EnglishNova’s local backup tutor. I run on the device when the online tutor service cannot be reached. I can help with short practice and some common corrections, while advanced responses come from the smart tutor when available."
+                "أنا مدرّس الجهاز في EnglishNova. أعمل داخل الجهاز عندما لا تصل خدمة المدرّس عبر الإنترنت. أستطيع مساعدتك في تدريب قصير وتصحيح بعض الأخطاء الشائعة، لكن الردود المتقدمة تأتي من المدرّس عبر الإنترنت عند توفر الاتصال.",
+                "I’m EnglishNova’s local backup tutor. I run on the device when the online tutor service cannot be reached. I can help with short practice and some common corrections, while advanced responses come from the online tutor when available."
             )
         }
 
         return LfE(
-            "فهمت رسالتك العربية. المدرّب المحلي لا يحوّل النص العربي إلى جملة إنجليزية عشوائيًا. إذا أردت التعلّم، اكتب الجملة الإنجليزية التي تريد تصحيحها، أو اطلب تمرينًا قصيرًا مناسبًا لمستوى %@.",
-            "I understood your Arabic message. The local tutor will not turn Arabic text into an unrelated English sentence. To practise, write the English sentence you want corrected or ask for a short exercise suitable for level %@.",
+            "فهمت رسالتك العربية. مدرّس الجهاز لا يحوّل النص العربي إلى جملة إنجليزية عشوائيًا. إذا أردت التعلّم، اكتب الجملة الإنجليزية التي تريد تصحيحها، أو اطلب تمرينًا قصيرًا مناسبًا لمستوى %@.",
+            "I understood your Arabic message. The on-device tutor will not turn Arabic text into an unrelated English sentence. To practise, write the English sentence you want corrected or ask for a short exercise suitable for level %@.",
             level.rawValue
         )
     }
@@ -110,7 +110,7 @@ struct LocalTutorEngine {
             )
         case .b1, .b2, .c1:
             return LfE(
-                "وصلتني الجملة: “%@”. في الوضع المحلي أستطيع إعطاء ملاحظة عامة فقط. طوّر الفكرة بتفصيل مرتبط بالمعنى، ثم راجع الدقة والترابط. للحصول على تحليل لغوي كامل استخدم المدرّب عبر الإنترنت.",
+                "وصلتني الجملة: “%@”. في الوضع المحلي أستطيع إعطاء ملاحظة عامة فقط. طوّر الفكرة بتفصيل مرتبط بالمعنى، ثم راجع الدقة والترابط. للحصول على تحليل لغوي كامل استخدم المدرّس عبر الإنترنت.",
                 "I received the sentence: “%@”. In local mode I can provide only general guidance. Develop the idea with a relevant detail, then review accuracy and cohesion. Use the online tutor for full language analysis.",
                 sentence
             )

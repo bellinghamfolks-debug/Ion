@@ -54,7 +54,7 @@ struct DictationChallengeView: View {
                     if result != nil { count = 0; score = 0 }
                     Task {
                         if !correct {
-                            await container.keep(L("الاستماع"), source: L("تحدي الإملاء"), prompt: sentence.translationAr, answer: written, right: sentence.sentence,
+                            await container.keep(L("الاستماع"), source: LE("إملاء", "Dictation"), prompt: sentence.translationAr, answer: written, right: sentence.sentence,
                                                  why: LE("قارن ما كتبته بما قيل، كلمة كلمة.", "Compare what you wrote with what was said, word by word."))
                         }
                         if let result { await container.practiced("dictation", title: L("إملاء"), domain: .listening, score: result, minutes: 5) }
@@ -63,7 +63,7 @@ struct DictationChallengeView: View {
             }
             .disabled(answer.isEmpty)
         }
-        .navigationTitle(L("تحدي الإملاء"))
+        .navigationTitle(LE("إملاء", "Dictation"))
     }
 }
 
@@ -115,7 +115,7 @@ struct FiveMinuteChallengeView: View {
         }
         .padding(AppTheme.screenPadding)
         .screenBackground()
-        .navigationTitle(L("تحدي خمس دقائق"))
+        .navigationTitle(LE("خمس دقائق", "Five minutes"))
         .onReceive(timer) { _ in
             guard isRunning else { return }
             if remainingSeconds > 0 { remainingSeconds -= 1 }
@@ -172,15 +172,12 @@ struct AdvancedPreparationHubView: View {
     var body: some View {
         List {
             Section {
-                Text(L("وحدات متخصصة لاختبارات اللغة والمقابلات. تحفظ النتائج والأخطاء محليًا حتى تتغير الخطة بناءً على أدائك الفعلي."))
+                Text(LE("تدريب على اختبار STEP ومقابلات العمل ومحادثة IELTS. تُحسب نتائجك في أيامك، وتعود إليك أخطاؤك.", "Practice for STEP, job interviews and IELTS speaking. Your results count in your days, and your mistakes come back to you."))
                     .font(.subheadline).foregroundStyle(.secondary)
             }
             Section(L("الاختبارات")) {
-                NavigationLink { IELTSBandSixView() } label: {
-                    Label(L("منهج IELTS Academic إلى 6.0"), systemImage: "scope")
-                }
                 NavigationLink { IELTSSpeakingSimulatorView() } label: {
-                    Label(L("محاكي IELTS Speaking"), systemImage: "person.wave.2.fill")
+                    Label(LE("محادثة IELTS", "IELTS speaking"), systemImage: "person.wave.2.fill")
                 }
                 NavigationLink { STEPPracticeView() } label: {
                     Label(L("تدريب STEP"), systemImage: "doc.text.magnifyingglass")
@@ -188,16 +185,11 @@ struct AdvancedPreparationHubView: View {
             }
             Section(L("العمل")) {
                 NavigationLink { InterviewCoachView() } label: {
-                    Label(L("مدرب مقابلات العمل"), systemImage: "briefcase.fill")
-                }
-            }
-            Section(L("الذاكرة التعليمية")) {
-                NavigationLink { MistakeNotebookView() } label: {
-                    Label(L("دفتر الأخطاء"), systemImage: "exclamationmark.bubble.fill")
+                    Label(LE("مقابلات العمل", "Job interviews"), systemImage: "briefcase.fill")
                 }
             }
         }
-        .navigationTitle(L("الاستعداد المتقدم"))
+        .navigationTitle(LE("STEP والمقابلات والمحادثة", "STEP, interviews and speaking"))
     }
 }
 
@@ -345,7 +337,7 @@ struct InterviewCoachView: View {
                 }
             }
         }
-        .navigationTitle(L("مدرب المقابلات"))
+        .navigationTitle(LE("مقابلات العمل", "Job interviews"))
     }
 }
 

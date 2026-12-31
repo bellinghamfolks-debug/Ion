@@ -1,0 +1,85 @@
+# Takes the pictures of EnglishNova's user guide from the real app, in Arabic
+# and English, and keeps them on the ui-results/guide branch.
+name: EnglishNova guide pictures
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/englishnova-google-server-signin"]
+    paths:
+      - "EnglishNova/EnglishNovaUITests/GuideScreenshots.swift"
+      - ".github/workflows/englishnova-guide-pictures.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: englishnova-guide-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pictures:
+    name: Pictures of the guide
+    runs-on: macos-26
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: EnglishNova
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+      - run: brew install xcodegen
+      - run: xcodegen generate
+      - name: Boot an iPhone with a tidy status bar
+        id: sim
+        run: |
+          UDID=$(xcrun simctl list devices available --json | python3 -c "
+          import json, sys
+          data = json.load(sys.stdin)
+          devices = [d for devs in data['devices'].values() for d in devs if d.get('isAvailable') and 'iPhone' in d['name']]
+          pro = [d for d in devices if d['name'].endswith('Pro')]
+          print((pro or devices)[-1]['udid'])
+          ")
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl ui "$UDID" appearance light
+          xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularMode active --cellularBars 4 --wifiBars 3
+          xcrun simctl privacy "$UDID" grant microphone com.englishnova.app || true
+          xcrun simctl privacy "$UDID" grant speech-recognition com.englishnova.app || true
+      - name: Take the pictures
+        run: |
+          set -o pipefail
+          xcodebuild test -project EnglishNova.xcodeproj -scheme EnglishNovaUITests \
+            -destination "id=${{ steps.sim.outputs.udid }}" \
+            -only-testing:EnglishNovaUITests/GuideScreenshots \
+            -derivedDataPath build-guide -resultBundlePath guide.xcresult \
+            CODE_SIGNING_ALLOWED=NO COMPILER_INDEX_STORE_ENABLE=NO 2>&1 | tee guide.log | grep -E "error:|Test Case|passed|failed"
+      - name: Keep them on the results branch
+        if: always()
+        working-directory: .
+        run: |
+          set -e
+          mkdir -p shots; OUT="$RUNNER_TEMP/guide"; mkdir -p "$OUT"
+          xcrun xcresulttool export attachments --path EnglishNova/guide.xcresult --output-path shots || true
+          python3 - "$OUT" <<'PY'
+          import json, subprocess, sys
+          from pathlib import Path
+          out, src = Path(sys.argv[1]), Path("shots")
+          manifest = src / "manifest.json"
+          for test in json.loads(manifest.read_text()) if manifest.exists() else []:
+              for a in test.get("attachments", []):
+                  f = src / a["exportedFileName"]
+                  # "today-ar_0_<uuid>.png" → "today-ar"
+                  name = Path(a.get("suggestedHumanReadableName", f.name)).stem.split("_")[0]
+                  if f.suffix.lower() in {".png", ".jpg", ".jpeg", ".heic"}:
+                      subprocess.run(["sips", "-s", "format", "png", str(f), "--out", str(out / f"{name}.png")], check=False, capture_output=True)
+          PY
+          grep -E "error:|Test Case" EnglishNova/guide.log > "$OUT/errors.txt" || true
+          cd "$OUT"
+          git init -q
+          git config user.name "ui-results"; git config user.email "ui-results@users.noreply.github.com"
+          git add -A && git commit -qm "EnglishNova guide pictures ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/ui-results/guide

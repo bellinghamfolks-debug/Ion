@@ -132,7 +132,7 @@ struct AccountView: View {
             VStack(spacing: 8) {
                 Image(systemName: "person.crop.circle.badge.checkmark").font(.system(size: 44)).foregroundStyle(AppTheme.brand)
                 Text(L("زامن تقدّمك بين أجهزتك")).font(.title3.bold())
-                Text(L("الحساب اختياري للتعلّم المحلي، ومفيد للمزامنة وميزات المدرّب عبر الإنترنت."))
+                Text(LE("التعلّم يعمل دون حساب. الحساب يحفظ تقدّمك، ويتيح المدرّس ومدرّبك وميزات الذكاء الاصطناعي.", "Learning works without an account. An account saves your progress and gives you the tutor, your coach and the AI features."))
                     .font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
 

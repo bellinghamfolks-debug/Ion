@@ -416,7 +416,7 @@ enum DayPlanner {
         let builder = Builder(input, goal: input.minutes)
         if input.minutes >= 45, let made = input.library.first(where: { $0.kind == .made }) { add(DayStep(item: made, reason: builder.reason(for: made), block: 0)) }
         // What the coach wants most, beside the exam's own practice.
-        if input.minutes >= 60, let wish = input.library.filter({ $0.kind != .made && $0.minutes <= 16 && (builder.wishes[$0.key]?.rank ?? 99) < 9 })
+        if input.minutes >= 60, let wish = input.library.filter({ ![.made, .mytext].contains($0.kind) && $0.minutes <= 16 && (builder.wishes[$0.key]?.rank ?? 99) < 9 })
             .min(by: { (builder.wishes[$0.key]?.rank ?? 99) < (builder.wishes[$1.key]?.rank ?? 99) }) { add(DayStep(item: wish, reason: builder.reason(for: wish), block: 0)) }
         if let step = input.milestone, step.item.kind == .levelTest { add(step) }
         let most = max(input.minutes * 23 / 20, input.minutes + 5)

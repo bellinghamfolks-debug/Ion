@@ -95,7 +95,7 @@ struct PronunciationLabView: View {
                 }
             }
         }
-        .navigationTitle(L("تدريب النطق"))
+        .navigationTitle(LE("قل جملة من عندك", "Say a sentence of your own"))
         .onDisappear { speechService.stop() }
     }
 

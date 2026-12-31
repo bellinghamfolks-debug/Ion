@@ -7,8 +7,8 @@ enum TutorRemoteError: LocalizedError {
         switch self {
         case .notSignedIn:
             return LE(
-                "سجّل الدخول لاستخدام المدرّب الذكي عبر الإنترنت.",
-                "Sign in to use the smart tutor online."
+                "سجّل الدخول لاستخدام المدرّس عبر الإنترنت عبر الإنترنت.",
+                "Sign in to use the online tutor online."
             )
         }
     }

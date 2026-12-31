@@ -21,9 +21,9 @@ enum TutorProvider: String, Codable, CaseIterable, Identifiable {
     var detailAr: String {
         switch self {
         case .smart, .gemini:
-            return L("يستخدم المدرّب عبر الإنترنت عندما تكون الخدمة متاحة، ويرجع إلى المدرّب المحلي عند تعذر الاتصال.")
+            return LE("يرد المدرّس عبر الإنترنت حين يتوفر الاتصال، ومدرّس الجهاز حين ينقطع.", "The online tutor answers when there is a connection, and the on-device tutor when there isn't.")
         case .device:
-            return L("يبقي المحادثة داخل الجهاز ولا يستخدم خدمة المدرّب عبر الإنترنت.")
+            return LE("تبقى المحادثة على جهازك. الردود محدودة، وتصحح أخطاء شائعة فقط.", "The chat stays on your device. Replies are limited and correct only common mistakes.")
         }
     }
 }

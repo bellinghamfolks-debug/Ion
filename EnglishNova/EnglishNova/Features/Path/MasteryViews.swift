@@ -79,7 +79,11 @@ struct UnitTestView: View {
 
     private func writing(_ item: Exercise, number: Int) -> some View {
         InfoCard(title: LfE("السؤال %@", "Question %@", "\(number)"), systemImage: "text.cursor") {
-            Text(item.promptAr).font(.body.weight(.semibold))
+            if let tokens = item.tokens, item.type == .arrangeWords {
+                SpokenEnglish(LfE("اكتب جملة من هذه الكلمات: %@", "Write a sentence with these words: %@", tokens.joined(separator: ", "))).font(.body.weight(.semibold))
+            } else {
+                Text(item.promptAr).font(.body.weight(.semibold))
+            }
             TextField(LE("إجابتك", "Your answer"), text: Binding(get: { typed[item.id] ?? "" }, set: { typed[item.id] = $0 }), axis: .vertical)
                 .textFieldStyle(.roundedBorder).autocorrectionDisabled()
                 .environment(\.layoutDirection, .leftToRight).disabled(score != nil)

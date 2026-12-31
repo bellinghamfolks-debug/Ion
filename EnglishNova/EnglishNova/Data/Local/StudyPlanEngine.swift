@@ -186,7 +186,7 @@ enum StudyPlanEngine {
         for x in ConversationLibrary.scenarios where open(x.id) {
             items.append(StudyItem(id: x.id, kind: .scenario, skill: .speaking, level: x.level.rawValue, title: x.titleEn, titleAr: x.titleAr, minutes: 8))
         }
-        for (id, level, title, titleAr) in InteractiveStoryLibrary.stories.map({ ($0.id, $0.level, $0.titleEn, $0.titleAr) }) + ReferenceLibrary.stories.map({ ($0.id, $0.level, $0.titleEn, $0.titleAr) })
+        for (id, level, title, titleAr) in InteractiveStoryLibrary.stories.map({ ($0.id, $0.level, $0.titleEn, $0.titleAr) }) + ReferenceLibrary.stories.map({ ($0.recordID, $0.level, $0.titleEn, $0.titleAr) })
         where progress.stories[id]?.completedAt == nil && open(id) {
             items.append(StudyItem(id: id, kind: .story, skill: .reading, level: level.rawValue, title: title, titleAr: titleAr, minutes: 8))
         }

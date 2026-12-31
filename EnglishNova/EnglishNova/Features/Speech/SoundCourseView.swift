@@ -142,7 +142,7 @@ struct RhythmCourseView: View {
             }
         }
         .diagnosticsScreen("Rhythm")
-        .navigationTitle(LE("إيقاع الكلام", "Rhythm of speech"))
+        .navigationTitle(LE("النبر والنغمة والكلام السريع", "Stress, tune and fast speech"))
         .task {
             stress = await LibraryStore.shared.stress()
             fast = await LibraryStore.shared.fastSpeech()

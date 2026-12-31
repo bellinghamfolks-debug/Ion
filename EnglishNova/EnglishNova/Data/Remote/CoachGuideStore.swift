@@ -93,10 +93,7 @@ final class CoachGuideStore: ObservableObject {
             let answer = try await api.send(path: "guide/study", method: "POST", body: body, response: Answer.self, bearerToken: token)
             if let guide = answer.guide { set(guide) }
             defaults.set(false, forKey: Self.toldKey)
-            if let needs = answer.needs, needs.practice || needs.text {
-                let made = try await api.send(path: "guide/make", method: "POST", body: Empty(), response: Answer.self, bearerToken: token)
-                if let guide = made.guide { set(guide) }
-            }
+            try await make(answer.needs, token)
         } catch {
             // It may still be written after the phone stopped waiting: look again next time.
             lastRead = nil
@@ -104,11 +101,20 @@ final class CoachGuideStore: ObservableObject {
         }
     }
 
+    /// The server writes only what is missing, and says so itself.
+    private func make(_ needs: Answer.Needs?, _ token: String) async throws {
+        guard let needs, needs.practice || needs.text else { return }
+        let made = try await api.send(path: "guide/make", method: "POST", body: Empty(), response: Answer.self, bearerToken: token)
+        if let guide = made.guide { set(guide) }
+    }
+
     private func read(_ token: String) async {
         do {
             let answer = try await api.get(path: "guide", response: Answer.self, bearerToken: token)
             lastRead = .now
             set(answer.guide)
+            // The connection was lost after a study: its practice is still to be written.
+            try? await make(answer.needs, token)
         } catch APIError.server(let status, _) where status == 403 {
             // The learner turned personalisation off.
             lastRead = .now

@@ -190,12 +190,12 @@ require("EnglishNova-source-latest" in workflow, "CI does not publish a source s
 
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 server_readme = (REPO / "server" / "README.md").read_text(encoding="utf-8")
-legal_copy = (APP / "Features" / "Settings" / "LegalViews.swift").read_text(encoding="utf-8")
+legal_copy = (APP / "Features" / "Settings" / "LegalDocuments.swift").read_text(encoding="utf-8")
 require("لا توجد مكتبات خارجية" not in readme, "README still claims there are no external dependencies")
 require("Sign in with Apple" not in server_readme, "Server README still documents removed Apple auth")
 require("Sign in with Apple" not in legal_copy and "تسجيل الدخول باستخدام Apple" not in legal_copy,
         "Privacy copy still documents removed Apple sign-in")
-require("Google ID token" in legal_copy and "رمز هوية صادرًا من Google" in legal_copy,
+require("identity token needed for verification" in legal_copy and "رمز الهوية اللازم للتحقق" in legal_copy,
         "Privacy copy does not accurately document Google sign-in")
 
 import subprocess as _subprocess

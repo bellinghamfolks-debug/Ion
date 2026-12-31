@@ -147,7 +147,7 @@ struct MyProgressView: View {
                 }
             }
             Section {
-                NavigationLink { SkillsDashboardView() } label: { PracticeRow(title: LE("مهاراتي ومستواي", "My skills and level"), detail: LE("المهارات الست وتقدير مستواك", "Six skills and your estimated level"), icon: "hexagon.fill", tint: AppTheme.brand) }
+                NavigationLink { SkillsDashboardView() } label: { PracticeRow(title: LE("مهاراتي ومستواي", "My skills and level"), detail: LE("المهارات الست وتقدير مستواك", "Six skills and your estimated level"), icon: "hexagon.fill", tint: AppTheme.brand) }.accessibilityIdentifier("progress.skills")
                 NavigationLink { HonestBoardView() } label: { PracticeRow(title: LE("أين أنا بصدق؟", "Where am I, honestly?"), detail: LE("كلمات متقنة، وأخرى على وشك أن تُنسى، وموعد المستوى التالي", "Words mastered, words slipping, and when the next level comes"), icon: "scope", tint: AppTheme.accentTeal) }
                 NavigationLink { WeeklyProgressReportView() } label: { PracticeRow(title: L("التقرير الأسبوعي"), detail: LE("ملخص أسبوعك", "Your week at a glance"), icon: "doc.text.image.fill", tint: AppTheme.success) }
                 NavigationLink { LearningInsightsView() } label: { PracticeRow(title: L("تحليل التقدّم"), detail: LE("نقاط قوتك وما يحتاج تدريبًا", "Your strengths and what needs practice"), icon: "chart.xyaxis.line", tint: AppTheme.success) }
@@ -172,7 +172,7 @@ struct MyWordsView: View {
                 PracticeRow(title: L("دفتر المفردات"), detail: LE("الكلمات التي تعلمتها، بملاحظاتك", "Words you have learned, with your notes"), icon: "character.book.closed.fill", tint: AppTheme.brand)
             }
             NavigationLink { ExtraWordsView() } label: {
-                PracticeRow(title: LE("كلمات جديدة", "New words"), detail: LE("الأكثر استخدامًا، عشر في كل مجموعة", "The most used, ten in each set"), icon: "text.book.closed.fill", tint: AppTheme.accentTeal)
+                PracticeRow(title: LE("الكلمات الأكثر استخدامًا", "Most-used words"), detail: LE("عشر كلمات في كل مجموعة", "Ten words in each set"), icon: "text.book.closed.fill", tint: AppTheme.accentTeal)
             }
             if let word {
                 Section(LE("كلمة اليوم", "Word of the day")) {

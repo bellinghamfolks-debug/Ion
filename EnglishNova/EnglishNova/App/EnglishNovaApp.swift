@@ -5,6 +5,9 @@ struct EnglishNovaApp: App {
     @StateObject private var container = AppContainer.live()
 
     init() {
+        #if DEBUG
+        GuideShots.setUp()
+        #endif
         DiagnosticsCenter.shared.start()
     }
 

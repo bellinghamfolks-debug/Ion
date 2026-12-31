@@ -310,7 +310,7 @@ struct PlacementTestView: View {
                 Toggle(LE("قسم الكتابة (حتى 6 دقائق)", "Writing part (up to 6 minutes)"), isOn: $model.includeWriting)
                     .disabled(!model.canRate)
                 if !model.canRate {
-                    Text(LE("قسم الكتابة وتقرير المدرّب يحتاجان تسجيل الدخول.", "The writing part and the coach's report need you to sign in."))
+                    Text(LE("قسم الكتابة وتقرير مدرّبك يحتاجان تسجيل الدخول.", "The writing part and the coach's report need you to sign in."))
                         .font(.footnote).foregroundStyle(.secondary)
                 }
                 Text(LfE("سنبدأ قرب مستوى %@ بحسب مستواك الحالي.", "We will start around %@, based on your current level.", model.startingLevel.rawValue))
@@ -422,7 +422,7 @@ struct PlacementTestView: View {
                         .environment(\.layoutDirection, .leftToRight)
                     recordButton { transcript, _ in Task { await model.finishSpokenAnswer(transcript: transcript) } }
                 case .rating:
-                    ProgressView(LE("يقيّم الممتحن إجابتك…", "The examiner is rating your answer…"))
+                    ProgressView(LE("يقيّم المصحّح إجابتك…", "The examiner is rating your answer…"))
                 case .done:
                     if let result = model.speakingResult {
                         InfoCard(title: LfE("مستوى التحدّث: %@", "Speaking level: %@", result.level.rawValue), systemImage: "waveform") {
@@ -504,7 +504,7 @@ struct PlacementTestView: View {
                 LabeledContent(LE("عدد الكلمات", "Words"),
                                value: LfE("%@ من نحو %@", "%@ of about %@", "\(model.writingWords)", "\(model.writingTask.minimumWords)"))
                 if model.isRatingWriting {
-                    ProgressView(LE("يقيّم الممتحن كتابتك…", "The examiner is rating your writing…"))
+                    ProgressView(LE("يقيّم المصحّح كتابتك…", "The examiner is rating your writing…"))
                 }
                 PrimaryButton(title: LE("سلّم الكتابة", "Submit writing"), systemImage: "paperplane.fill",
                               isLoading: model.isRatingWriting, isDisabled: model.writingWords < 3) {
@@ -638,16 +638,7 @@ struct PlacementTestView: View {
                     Text(LE("ما تعمل عليه", "What to work on")).font(.headline)
                     ForEach(report.weaknesses, id: \.self) { Label($0, systemImage: "target") }
                 }
-                if !report.plan.isEmpty {
-                    Text(LE("خطة أول أسبوعين", "Your first two weeks")).font(.headline)
-                    ForEach(report.plan) { day in
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text("\(day.day): \(day.focus)").font(.subheadline.bold())
-                            Text(day.activity).font(.footnote).foregroundStyle(.secondary)
-                        }
-                        .accessibilityElement(children: .combine)
-                    }
-                }
+                Text(LE("أيامك القادمة تُبنى على هذه النتيجة، ولا تحتاج إلى خطة أخرى.", "Your next days are built on this result. You don't need another plan.")).font(.footnote)
                 if !report.skip.isEmpty { Text(report.skip).font(.footnote) }
             }
         } else if model.isLoadingReport {

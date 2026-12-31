@@ -133,6 +133,18 @@ enum GoalFocus {
         }
     }
 
+    /// Said to the learner on the goal page. It describes the weights and kinds here, so change them together.
+    static func summary(_ goal: LearningPathwayID) -> String {
+        switch goal {
+        case .foundations: return LE("أيام متوازنة: درس ومراجعة وكل المهارات، بقدر ما تحتاجه نتائجك.", "Balanced days: a lesson, review and every skill, as much as your results call for.")
+        case .dailyFluency: return LE("كلام واستماع أكثر، ومحادثات ومواقف ومهمات تكلم أولًا.", "More speaking and listening, with conversations, situations and speaking missions first.")
+        case .academicIELTS: return LE("أيام من ثلاث ساعات على الأقل، بأقسام الاختبار الأربعة وتصحيح أخطائك.", "Days of at least three hours, with the four parts of the test and work on your mistakes.")
+        case .stepMastery: return LE("قواعد وقراءة أكثر، وعشرة أسئلة STEP كل يومين، ونموذج كامل كل ثلاثة أسابيع في الأيام من ساعتين فأكثر.", "More grammar and reading, ten STEP questions every other day, and a full test every three weeks on days of two hours or more.")
+        case .careerEnglish: return LE("كلام وكتابة أكثر، ومواقف من العمل وأسئلة مقابلات.", "More speaking and writing, with work situations and interview questions.")
+        case .legalGovernance: return LE("قراءة وكتابة أكثر، ومواقف من العمل وأسئلة مقابلات في القانون والحوكمة.", "More reading and writing, with work situations and interview questions on law and governance.")
+        }
+    }
+
     /// Kinds that belong to the goal. They go first every other day, so the rest of the course keeps its place.
     static func kinds(_ goal: LearningPathwayID) -> Set<StudyItem.Kind> {
         switch goal {

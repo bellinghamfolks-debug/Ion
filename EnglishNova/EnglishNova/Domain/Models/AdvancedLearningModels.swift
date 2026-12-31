@@ -15,17 +15,17 @@ enum StudyMode: String, Codable, CaseIterable, Identifiable, Hashable {
         case .exam: return L("استعداد للاختبارات")
         case .conversation: return L("محادثة وطلاقة")
         case .career: return L("عمل ومقابلات")
-        case .calm: return L("هادئ ومختصر")
+        case .calm: return LE("هادئ", "Calm")
         }
     }
 
     var detailAr: String {
         switch self {
-        case .balanced: return L("يمزج الدروس والمراجعة والاستماع والكتابة دون تغليب مهارة واحدة.")
-        case .exam: return L("يرفع أولوية القراءة والقواعد والكتابة وأسئلة IELTS وSTEP.")
-        case .conversation: return L("يركز على الاستماع والنطق والرد السريع في المواقف اليومية.")
-        case .career: return L("يركز على البريد المهني والاجتماعات والمقابلات والقانون والحوكمة.")
-        case .calm: return L("يختار أقل عدد من الأنشطة مع الحفاظ على الاستمرارية.")
+        case .balanced: return LE("كل مهارة تأخذ من الوقت بقدر ما تحتاجه نتائجك.", "Each skill gets as much time as your results call for.")
+        case .exam: return LE("وقت أكثر للقراءة والقواعد والمفردات.", "More time for reading, grammar and vocabulary.")
+        case .conversation: return LE("وقت أكثر للكلام والاستماع.", "More time for speaking and listening.")
+        case .career: return LE("وقت أكثر للكلام والكتابة.", "More time for speaking and writing.")
+        case .calm: return LE("وقت أكثر للاستماع والقراءة. ولأيام أقصر استخدم الخيار التالي.", "More time for listening and reading. For shorter days, use the option below.")
         }
     }
 }

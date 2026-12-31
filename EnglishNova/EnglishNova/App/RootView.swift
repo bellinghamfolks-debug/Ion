@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct RootView: View {
+    @EnvironmentObject private var container: AppContainer
     @EnvironmentObject private var session: UserSession
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var showSplash = true
@@ -22,7 +23,12 @@ struct RootView: View {
             }
         }
         .toastLayer()
-        .task { await session.load() }
+        .task {
+            #if DEBUG
+            await GuideShots.fill(container)
+            #endif
+            await session.load()
+        }
         .task { await Localizer.shared.refreshFromServer() }
         .task {
             let delay: UInt64 = reduceMotion ? 120_000_000 : 700_000_000

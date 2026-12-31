@@ -74,7 +74,7 @@ enum ReminderPlanner {
         let options: [(String, String)] = [
             (LE("موعد إنجليزيتك اليوم", "Your English time"), LE("خمس دقائق تكفي لخطوة جديدة.", "Five minutes is enough for a new step.")),
             (LE("يومك جاهز", "Your day is ready"), LE("زر واحد يقودك خطوة بعد خطوة.", "One button leads you step by step.")),
-            (LE("قل جملة بالإنجليزية", "Say a sentence in English"), LE("جرّب مدرّب النطق لدقيقتين.", "Try the pronunciation coach for two minutes.")),
+            (LE("قل جملة بالإنجليزية", "Say a sentence in English"), LE("جملتان بصوتك تكفيان اليوم.", "Two sentences aloud are enough today.")),
             (LE("يومك ينتظرك", "Your day is waiting"), LE("اختيرت خطواته من نتائجك.", "Its steps were chosen from your results.")),
             (LE("اكتب ثلاث جمل من ذاكرتك", "Write three sentences from memory"), LE("دون خيارات جاهزة، وسترى الجواب وسببه.", "Nothing to choose from, and you see the answer and the reason.")),
             (LE("كلمة اليوم بانتظارك", "Your word of the day"), LE("تعلّم كلمة واحدة واستخدمها في جملة.", "Learn one word and use it in a sentence."))

@@ -15,7 +15,7 @@ struct SettingsView: View {
             row(LE("لغة التطبيق", "App language"), settings.interfaceLanguage.title, "globe", AppTheme.brandSecondary, id: "settings.language") { LanguageSettingsView() }
             row(LE("الخصوصية", "Privacy"), LE("ما يُحفظ عنك، وحذفه", "What is kept about you, and deleting it"), "hand.raised.fill", AppTheme.success, id: "settings.privacy") { PrivacyControlsView() }
             row(LE("الدليل والمساعدة", "Guide and help"), LE("كيف تستخدم التطبيق، وكيف تصل إلينا", "How to use the app, and how to reach us"), "questionmark.circle.fill", AppTheme.gold, id: "settings.help") { HelpSettingsView() }
-            row(LE("إعدادات متقدمة", "Advanced settings"), LE("اسمك، والدروس، والمدرّب، والنسخ الاحتياطي", "Your name, lessons, the coach and backups"), "gearshape.2.fill", .gray, id: "settings.advanced") { AdvancedSettingsView() }
+            row(LE("إعدادات متقدمة", "Advanced settings"), LE("اسمك، والدروس، والمحادثة، والنسخ الاحتياطي", "Your name, lessons, the coach and backups"), "gearshape.2.fill", .gray, id: "settings.advanced") { AdvancedSettingsView() }
         }
         .diagnosticsScreen("Settings")
         .navigationTitle(L("الإعدادات"))
@@ -136,7 +136,7 @@ struct HelpSettingsView: View {
             helpSection
             Section(LE("المستندات", "Documents")) {
                 NavigationLink(L("سياسة الخصوصية")) { PrivacyView() }
-                NavigationLink(L("شروط الاستخدام")) { TermsOfUseView() }
+                NavigationLink(LE("الشروط والأحكام", "Terms and Conditions")) { TermsOfUseView() }
                 NavigationLink(L("بيان الوصولية")) { AccessibilityStatementView() }
             }
             aboutSection
@@ -159,8 +159,8 @@ struct HelpSettingsView: View {
     private var aboutSection: some View {
         Section(L("عن EnglishNova")) {
             LabeledContent(L("الإصدار"), value: appVersion)
-            Text(LE("زر واحد يقود يومك: مراجعة، ثم درس، ثم تدريب تختاره نتائجك، ثم كلام. تعمل الدروس والمراجعة والخطة دون إنترنت، والمدرّس اختياري برصيد يومي. صُمم ليعمل كله مع VoiceOver.",
-                    "One button leads your day: review, a lesson, practice chosen by your results, then speaking. Lessons, review and the plan work offline; the tutor is optional, with a daily allowance. Built to work fully with VoiceOver."))
+            Text(LE("EnglishNova يعلّمك الإنجليزية من أول درس حتى مستوى C1. زر واحد يقود يومك، وخطواته تُختار من نتائجك من التطبيق كله. تعمل الدروس والمراجعة والخطة دون إنترنت، ومع حساب يقرأ مدرّبك نتائجك ويكلّمك المدرّس. صُمم ليعمل كله مع VoiceOver.",
+                    "EnglishNova teaches you English from the first lesson to level C1. One button leads your day, and its steps are chosen from your results out of the whole app. Lessons, review and the plan work offline; with an account, your coach reads your results and the tutor talks with you. Everything is made to work with VoiceOver."))
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }
@@ -252,14 +252,12 @@ struct AdvancedSettingsView: View {
             .disabled(!settings.soundEffectsEnabled)
 
             Toggle(L("الاهتزازات"), isOn: $settings.hapticsEnabled)
-
-            NavigationLink(L("إدارة الأصوات المحمّلة")) { AudioPacksView() }
         }
     }
 
     private var tutorSection: some View {
-        Section(L("المدرّب والذكاء الاصطناعي")) {
-            Picker(L("طريقة عمل المدرّب"), selection: $settings.tutorProvider) {
+        Section(LE("المحادثة المكتوبة", "Written chat")) {
+            Picker(LE("من يرد عليك", "Who answers"), selection: $settings.tutorProvider) {
                 ForEach(TutorProvider.allCases.filter { $0 != .gemini }) { provider in
                     Text(provider.titleAr).tag(provider)
                 }
@@ -268,8 +266,7 @@ struct AdvancedSettingsView: View {
                 .font(.caption)
                 .foregroundStyle(.secondary)
 
-            Toggle(L("خصّص الاقتراحات من أدائي"), isOn: $settings.adaptiveCoachEnabled)
-            Toggle(L("اقرأ ردود المدرّب تلقائيًا"), isOn: $settings.autoSpeakTutorReplies)
+            Toggle(LE("اقرأ ردود المدرّس تلقائيًا", "Read the tutor's replies aloud"), isOn: $settings.autoSpeakTutorReplies)
 
             Label(
                 network.isConnected ? L("الاتصال بالإنترنت متاح") : L("لا يوجد اتصال بالإنترنت الآن"),
@@ -278,7 +275,7 @@ struct AdvancedSettingsView: View {
             .font(.caption)
             .foregroundStyle(.secondary)
 
-            Text(L("عند استخدام المدرّب عبر الإنترنت، يمكن أن يستفيد من ملخص تعلّمك المتزامن، مثل مستواك وأخطائك ونتائجك الأخيرة. عند انقطاع الاتصال يبقى التدريب المحلي متاحًا."))
+            Text(LE("تتحكم في استخدام تقدّمك من «الإعدادات ثم الخصوصية».", "You control how your progress is used in Settings › Privacy."))
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }

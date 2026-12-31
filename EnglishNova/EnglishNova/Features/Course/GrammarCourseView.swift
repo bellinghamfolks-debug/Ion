@@ -9,7 +9,7 @@ struct GrammarCourseView: View {
             if let lesson = lessons.first(where: { $0.id == id }) { GrammarLessonView(lesson: lesson) }
         }
         .diagnosticsScreen("GrammarCourse")
-        .navigationTitle(LE("القواعد خطوة خطوة", "Grammar step by step"))
+        .navigationTitle(LE("دروس القواعد", "Grammar lessons"))
         .task { lessons = await LibraryStore.shared.grammar() }
     }
 }

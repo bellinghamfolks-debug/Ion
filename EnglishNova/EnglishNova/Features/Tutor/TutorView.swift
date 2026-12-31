@@ -11,7 +11,7 @@ struct TutorView: View {
     var body: some View {
         VStack(spacing: 0) {
             if !networkMonitor.isConnected && container.settings.tutorProvider != .device {
-                Label(L("لا يوجد اتصال بالإنترنت. سيستخدم التطبيق المدرّب المحلي."), systemImage: "wifi.slash")
+                Label(LE("لا يوجد إنترنت. يرد عليك مدرّس الجهاز، وردوده محدودة.", "No internet. The on-device tutor answers, with limited replies."), systemImage: "wifi.slash")
                     .font(.caption)
                     .padding(8)
                     .frame(maxWidth: .infinity)
@@ -20,7 +20,7 @@ struct TutorView: View {
 
             HStack(spacing: 10) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(LE("المستوى الذي يستخدمه المدرّب", "Level used by the tutor"))
+                    Text(LE("المستوى الذي يستخدمه المدرّس", "Level used by the tutor"))
                         .font(.caption)
                         .foregroundStyle(.secondary)
                     Text("\(session.selectedLevel.rawValue) • \(session.selectedLevel.titleAr)")
@@ -45,7 +45,7 @@ struct TutorView: View {
                 }
                 ToastCenter.shared.show(
                     LfE(
-                        "سيستخدم المدرّب الآن المستوى %@.",
+                        "سيستخدم المدرّس الآن المستوى %@.",
                         "The tutor will now use level %@.",
                         "\(newLevel.rawValue)"
                     ),
@@ -68,7 +68,7 @@ struct TutorView: View {
 
                         if model.isSending {
                             ProgressView(L("جارٍ إعداد الرد"))
-                                .accessibilityLabel(L("المدرّب يجهز الرد"))
+                                .accessibilityLabel(LE("المدرّس يكتب الرد", "The tutor is writing"))
                         }
                     }
                     .padding()
@@ -100,7 +100,7 @@ struct TutorView: View {
             .padding()
         }
         .screenBackground()
-        .navigationTitle(L("المدرّب"))
+        .navigationTitle(LE("محادثة مكتوبة", "Written chat"))
         .toolbar {
             ToolbarItemGroup(placement: .topBarTrailing) {
                 Button {
@@ -197,14 +197,14 @@ private struct MessageBubble: View {
         .frame(maxWidth: .infinity, alignment: isAssistant ? .leading : .trailing)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(accessibilityText)
-        .accessibilityAction(named: isAssistant ? L("سماع رد المدرّب") : L("سماع الرسالة")) {
+        .accessibilityAction(named: isAssistant ? LE("سماع رد المدرّس", "Hear the tutor's reply") : L("سماع الرسالة")) {
             onSpeak()
         }
     }
 
     private var accessibilityText: String {
         var parts: [String] = [
-            isAssistant ? L("رد المدرّب:") : L("رسالتك:"),
+            isAssistant ? LE("رد المدرّس:", "Tutor's reply:") : L("رسالتك:"),
             message.text
         ]
 
@@ -238,7 +238,7 @@ struct ConversationHistoryView: View {
                     ContentUnavailableView(
                         L("لا توجد محادثات محفوظة"),
                         systemImage: "bubble.left.and.bubble.right",
-                        description: Text(L("ستظهر هنا محادثاتك السابقة مع المدرّب على هذا الجهاز."))
+                        description: Text(LE("ستظهر هنا محادثاتك السابقة مع المدرّس على هذا الجهاز.", "Your earlier chats with the tutor on this device appear here."))
                     )
                 } else {
                     List {

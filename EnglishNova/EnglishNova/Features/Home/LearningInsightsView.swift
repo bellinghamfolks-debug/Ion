@@ -68,8 +68,8 @@ struct LearningInsightsView: View {
                     if let focus = insights.focusSkill {
                         InfoCard(title: L("مهارة تستحق تدريبًا إضافيًا"), systemImage: "location.fill") {
                             Text(L(focus.skill.titleAr)).font(.title2.bold())
-                            Text(L("اختر تدريبًا قصيرًا لهذه المهارة، ثم عد إلى خطتك الأساسية."))
-                            NavigationLink(L("فتح مركز التدريب")) { PracticeView() }
+                            Text(LE("أيامك تعطيها وقتًا أكثر حتى تتحسن. ويمكنك التدرب عليها الآن أيضًا.", "Your days give it more time until it improves. You can also practise it now."))
+                            NavigationLink(LE("افتح «تدرّب»", "Open Practice")) { PracticeView() }
                         }
                     }
                 }

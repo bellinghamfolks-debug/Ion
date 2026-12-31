@@ -68,6 +68,7 @@ jobs:
             -project EnglishNova.xcodeproj \
             -scheme EnglishNovaUITests \
             -destination "id=${{ steps.sim.outputs.udid }}" \
+            -skip-testing:EnglishNovaUITests/GuideScreenshots \
             -derivedDataPath build-ui \
             -resultBundlePath ui.xcresult \
             CODE_SIGNING_ALLOWED=NO \

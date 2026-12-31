@@ -40,6 +40,8 @@ enum PaidRequestGuard {
 
     static func blocks(_ path: String) -> Bool {
         #if DEBUG
+        // The guide's pictures are taken with an example learner that exists only on that simulator.
+        if GuideShots.isOn { return true }
         return ProcessInfo.processInfo.environment["ENGLISHNOVA_UITEST_FREE"] == "1" && isPaid(path)
         #else
         return false

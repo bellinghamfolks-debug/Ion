@@ -142,11 +142,11 @@ enum LearningPlanner {
 
         var cards: [LearningInsight] = [
             LearningInsight(id: "consistency", titleAr: "الاستمرارية", valueAr: "\(activeDays) يومًا", detailAr: "عدد الأيام النشطة خلال آخر 30 يومًا.", systemImage: "calendar.badge.checkmark"),
-            LearningInsight(id: "lessons", titleAr: "الدروس المكتملة", valueAr: "\(completed.count)", detailAr: "كل درس مكتمل هو لبنة في طلاقتك.", systemImage: "checkmark.seal.fill"),
+            LearningInsight(id: "lessons", titleAr: "الدروس المكتملة", valueAr: "\(completed.count)", detailAr: "كل الدروس التي أنهيتها حتى الآن.", systemImage: "checkmark.seal.fill"),
             LearningInsight(id: "minutes", titleAr: "وقت التعلّم", valueAr: "\(totalMinutes) دقيقة", detailAr: "الوقت المسجل داخل الأنشطة التعليمية.", systemImage: "clock.fill")
         ]
         if let focus {
-            cards.append(LearningInsight(id: "focus", titleAr: "بوصلة التركيز", valueAr: focus.skill.titleAr, detailAr: "دقتها الحالية \(Int(focus.accuracy * 100))٪، لذا تستحق نشاطًا إضافيًا قصيرًا.", systemImage: focus.skill.systemImage))
+            cards.append(LearningInsight(id: "focus", titleAr: "أضعف مهارة الآن", valueAr: focus.skill.titleAr, detailAr: "دقتها الحالية \(Int(focus.accuracy * 100))٪، وأيامك تعطيها وقتًا أكثر.", systemImage: focus.skill.systemImage))
         }
 
         return LearningInsights(

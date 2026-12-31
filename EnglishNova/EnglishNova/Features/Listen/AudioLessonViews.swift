@@ -63,7 +63,7 @@ struct AudioLessonsView: View {
             }
         }
         .diagnosticsScreen("AudioLessons")
-        .navigationTitle(LE("دروس صوتية", "Audio lessons"))
+        .navigationTitle(LE("دروس والهاتف مقفل", "Lessons with the phone locked"))
         .fullScreenCover(isPresented: $car) { CarModeView { playNext() } }
         .accessibilityAction(.magicTap) { player.isPlaying ? player.toggle() : playNext() }
         .task {

@@ -19,6 +19,8 @@ struct BilingualExample: Identifiable, Hashable {
 
 struct GradedStory: Identifiable, Hashable {
     let id: String
+    /// One graded story shares its id with an interactive one, so its result is kept under its own name.
+    var recordID: String { "graded-" + id }
     let level: CEFRLevel
     let titleAr: String
     let titleEn: String

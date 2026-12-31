@@ -69,7 +69,7 @@ struct IELTSBandSixView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
-        .navigationTitle("IELTS 6.0")
+        .navigationTitle(LE("الوصول إلى 6.0 في IELTS", "Reach 6.0 in IELTS"))
         .navigationBarTitleDisplayMode(.inline)
         .task { await reload() }
         .refreshable { await reload() }
@@ -86,9 +86,9 @@ struct IELTSBandSixView: View {
     }
 
     private var activationCard: some View {
-        InfoCard(title: L("فعّل المسار الجاد"), systemImage: "scope") {
-            Text(L("سيضبط الهدف اليومي على 180 دقيقة على الأقل، وستة أيام أسبوعيًا، ويوقف وضع الخطة المختصرة."))
-            PrimaryButton(title: L("اختيار مسار IELTS 6.0"), systemImage: "checkmark.seal.fill") {
+        InfoCard(title: LE("اجعل IELTS هدفك", "Make IELTS your goal"), systemImage: "scope") {
+            Text(LE("يصبح يومك 180 دقيقة على الأقل، وأسبوعك ستة أيام على الأقل، وتُبنى أيامك من خطة IELTS.", "Your day becomes at least 180 minutes and your week at least six days, and your days are built from the IELTS plan."))
+            PrimaryButton(title: LE("اختر هدف IELTS 6.0", "Choose IELTS 6.0"), systemImage: "checkmark.seal.fill") {
                 settings.selectLearningPathway(.academicIELTS)
                 Task { await reload() }
             }
@@ -121,13 +121,13 @@ struct IELTSBandSixView: View {
 
     private var dailyBlocks: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text(L("خطة اليوم: 180 دقيقة على الأقل"))
+            Text(LE("أقسام اليوم: 180 دقيقة على الأقل", "Today's parts: at least 180 minutes"))
                 .font(.title2.bold())
                 .accessibilityAddTraits(.isHeader)
             ForEach(Array(model.blocks.enumerated()), id: \.element.id) { index, block in
                 destinationLink(for: block, number: index + 1)
             }
-            Text(L("الاستراحات خارج وقت الدراسة: خذ خمس دقائق بعد كل كتلة، ولا تخصمها من 180 دقيقة."))
+            Text(LE("هي نفسها خطوات يومك في «اليوم». والاستراحات خارج وقت الدراسة.", "These are the same steps as your day in Today. Rests are outside study time."))
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }
@@ -147,7 +147,7 @@ struct IELTSBandSixView: View {
 
         switch block.area {
         case .course:
-            NavigationLink { CurriculumView() } label: { card }.buttonStyle(.plain)
+            NavigationLink { PathView() } label: { card }.buttonStyle(.plain)
         case .vocabulary:
             NavigationLink { ReviewView() } label: { card }.buttonStyle(.plain)
         case .listening:
@@ -329,7 +329,7 @@ struct IELTSWritingPracticeView: View {
                 .disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || isMarking)
 
                 if isMarking {
-                    ProgressView(LE("المصحح يقرأ إجابتك…", "The examiner is reading your answer…"))
+                    ProgressView(LE("المصحّح يقرأ إجابتك…", "The examiner is reading your answer…"))
                         .frame(maxWidth: .infinity)
                 }
                 if let examiner {
@@ -398,15 +398,15 @@ struct IELTSWritingPracticeView: View {
                     examiner = report
                     band = report.band
                     details = report.priorities
-                    AccessibilityNotification.Announcement(LfE("تقدير المصحح Band %@", "Examiner's band %@", String(format: "%.1f", report.band))).post()
+                    AccessibilityNotification.Announcement(LfE("تقدير المصحّح Band %@", "Examiner's band %@", String(format: "%.1f", report.band))).post()
                 case .failure(let error):
                     examinerNote = error == .limit
                         ? LE("بلغت حد التقييم اليوم؛ هذا تقييم الجهاز السريع.", "Today's marking limit is reached; this is the quick on-device check.")
-                        : LE("تعذر الوصول إلى المصحح؛ هذا تقييم الجهاز السريع.", "The examiner is unavailable; this is the quick on-device check.")
+                        : LE("تعذر الوصول إلى المصحّح؛ هذا تقييم الجهاز السريع.", "The examiner is unavailable; this is the quick on-device check.")
                 }
                 isMarking = false
             } else {
-                examinerNote = LE("سجّل الدخول ليقيّم المصحح إجابتك بالتفصيل. هذا تقييم الجهاز السريع.",
+                examinerNote = LE("سجّل الدخول ليقيّم المصحّح إجابتك بالتفصيل. هذا تقييم الجهاز السريع.",
                                   "Sign in for the examiner's detailed marking. This is the quick on-device check.")
             }
             await container.progressRepository.recordPracticeSession(.init(

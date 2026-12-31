@@ -43,7 +43,7 @@ struct MockExamHubView: View {
                     .foregroundStyle(.secondary)
             }
         }
-        .navigationTitle(LE("اختبار تجريبي كامل", "Full mock test"))
+        .navigationTitle(LE("اختبار IELTS تجريبي", "IELTS mock test"))
     }
 }
 

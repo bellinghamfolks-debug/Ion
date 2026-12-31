@@ -64,7 +64,7 @@ final class TutorViewModel: ObservableObject {
                 speak(reply, container: container)
             }
         } catch {
-            errorMessage = (error as? LocalizedError)?.errorDescription ?? L("تعذر الحصول على رد من المدرّب.")
+            errorMessage = (error as? LocalizedError)?.errorDescription ?? LE("تعذر الحصول على رد من المدرّس.", "The tutor could not reply.")
             FeedbackSoundEngine.shared.play(.failure)
             await persist(container: container)
         }

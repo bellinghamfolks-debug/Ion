@@ -26,7 +26,7 @@ struct SkillsDashboardView: View {
             .padding(AppTheme.screenPadding)
         }
         .screenBackground()
-        .navigationTitle(LE("مهاراتي", "My skills"))
+        .navigationTitle(LE("مهاراتي ومستواي", "My skills and level"))
         .task { await load() }
         .refreshable { await load() }
     }
@@ -99,10 +99,10 @@ struct SkillsDashboardView: View {
 
     private func focusCard(_ skill: DashboardSkill) -> some View {
         NavigationLink { destination(for: skill) } label: {
-            InfoCard(title: LE("اقتراح للتركيز", "Suggested focus"), systemImage: "scope", tint: AppTheme.streak) {
-                Text(LfE("ركّز هذا الأسبوع على %@", "Focus on %@ this week", skill.title))
+            InfoCard(title: LE("تأخذ وقتًا أكثر الآن", "Getting more time now"), systemImage: "scope", tint: AppTheme.streak) {
+                Text(LfE("%@: أيامك تعطيها وقتًا أكثر حتى تتحسن", "%@: your days give it more time until it improves", skill.title))
                     .font(.title3.bold())
-                Text(LE("افتح تدريبًا مناسبًا الآن", "Open a matching practice now"))
+                Text(LE("تدرّب عليها الآن أيضًا", "Practise it now as well"))
                     .font(.subheadline)
                     .foregroundStyle(AppTheme.brand)
             }

@@ -513,10 +513,10 @@ final class EnglishNova34Tests: XCTestCase {
         for level in try BundledContentLoader().loadCatalog().levels {
             for unit in level.units {
                 let sentences = UnitMastery.sentences(for: unit, attempt: 1)
-                XCTAssertFalse(sentences.isEmpty, unit.id)
+                guard let first = sentences.first else { XCTFail("no sentence in \(unit.id)"); continue }
                 XCTAssertEqual(Set(sentences.map(\.id)).count, sentences.count, unit.id)
                 XCTAssertTrue(sentences.allSatisfy { $0.isCorrect($0.answer) && !$0.isCorrect("") }, unit.id)
-                XCTAssertEqual(UnitMastery.lessons(teaching: [sentences[0].answer], in: unit).isEmpty, false, unit.id)
+                XCTAssertEqual(UnitMastery.lessons(teaching: [first.answer], in: unit).isEmpty, false, unit.id)
             }
         }
     }

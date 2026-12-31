@@ -16,7 +16,7 @@ struct ExplainView: View {
         ScrollView {
             VStack(spacing: 16) {
                 InfoCard(title: L("شرح كلمة أو قاعدة"), systemImage: "text.book.closed.fill") {
-                    Text(L("اكتب كلمة أو قاعدة بالإنجليزية. سيشرحها المدرّب بالعربية بما يناسب مستواك، مع مثال بالإنجليزية."))
+                    Text(LE("اكتب كلمة أو قاعدة بالإنجليزية. يشرحها المساعد بالعربية بما يناسب مستواك، مع مثال بالإنجليزية.", "Type an English word or rule. The assistant explains it for your level, with an example."))
                         .font(.footnote)
                         .foregroundStyle(.secondary)
 

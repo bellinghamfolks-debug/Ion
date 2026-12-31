@@ -44,7 +44,7 @@ struct StudyItemScreen: View {
         case .scenario: if let x = ConversationLibrary.scenarios.first(where: { $0.id == item.id }) { return AnyView(ConversationSessionView(scenario: x)) }
         case .story:
             if let x = InteractiveStoryLibrary.stories.first(where: { $0.id == item.id }) { return AnyView(InteractiveStoryPlayerView(story: x)) }
-            if let x = ReferenceLibrary.stories.first(where: { $0.id == item.id }) { return AnyView(StoryReaderView(story: x)) }
+            if let x = ReferenceLibrary.stories.first(where: { $0.recordID == item.id }) { return AnyView(StoryReaderView(story: x)) }
         case .sound: if let x = await store.sounds().first(where: { $0.id == item.id }) { return AnyView(SoundLessonView(lesson: x)) }
         case .rhythm:
             if let x = await store.stress().first(where: { $0.id == item.id }) { return AnyView(StressLessonView(lesson: x)) }

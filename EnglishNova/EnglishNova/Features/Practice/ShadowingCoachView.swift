@@ -30,7 +30,7 @@ struct ShadowingCoachView: View {
             }
         }
         .screenBackground()
-        .navigationTitle(LE("مدرّب النطق", "Pronunciation coach"))
+        .navigationTitle(LE("قلّد النطق", "Imitate the pronunciation"))
         .navigationBarTitleDisplayMode(.inline)
         .task { await load() }
         .onDisappear {
@@ -238,7 +238,7 @@ struct ShadowingCoachView: View {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,
                     category: L("النطق"),
-                    source: LE("مدرّب النطق", "Pronunciation coach"),
+                    source: LE("قلّد النطق", "Imitate the pronunciation"),
                     prompt: word.expected,
                     learnerAnswer: word.recognized ?? "",
                     correction: word.expected,
@@ -265,7 +265,7 @@ struct ShadowingCoachView: View {
                     id: "shadowing-\(UUID().uuidString)",
                     domain: .speaking,
                     sourceID: "shadowing",
-                    titleAr: LE("مدرّب النطق", "Pronunciation coach"),
+                    titleAr: LE("قلّد النطق", "Imitate the pronunciation"),
                     level: session.selectedLevel,
                     score: average,
                     minutes: max(1, reports.count / 2),

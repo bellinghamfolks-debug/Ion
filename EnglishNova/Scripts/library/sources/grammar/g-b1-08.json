@@ -152,12 +152,11 @@
    {
     "kind": "fix",
     "ask": "صحح الجملة",
-    "given": "The museum is close on Mondays by the owners.",
+    "given": "The rooms are clean every morning by two women.",
     "answers": [
-     "The museum is closed on Mondays by the owners.",
-     "The museum is closed on Mondays."
+     "The rooms are cleaned every morning by two women."
     ],
-    "why": "التصريف الثالث closed."
+    "why": "التصريف الثالث cleaned، والفاعل بعد by."
    },
    {
     "kind": "fill",

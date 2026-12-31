@@ -78,8 +78,7 @@
     "ask": "صحح الجملة",
     "given": "The study was lack of a control group.",
     "answers": [
-     "The study lacked a control group.",
-     "There was a lack of a control group in the study."
+     "The study lacked a control group."
     ],
     "why": "lack فعل بلا was."
    },

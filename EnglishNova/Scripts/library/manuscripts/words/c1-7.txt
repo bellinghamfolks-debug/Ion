@@ -32,7 +32,7 @@ confound|verb|يخالف التوقعات فيربكها|confound the critics|ي
 conglomerate|noun|مجموعة شركات ضخمة|a media conglomerate|مجموعة إعلامية ضخمة|A media conglomerate owns both of the "rival" newspapers.|تملك مجموعة إعلامية ضخمة الصحيفتين «المتنافستين» كلتيهما.
 contraband|noun|بضائع مهربة|smuggle contraband|يهرّب الممنوعات|Customs officers found the contraband inside a coffin.|عثر رجال الجمارك على البضائع المهربة داخل تابوت.
 correlate|verb|يترابط إحصائيًا|correlate with income|يترابط مع الدخل|Height at age two correlates with adult height.|يترابط الطول في سن الثانية مع الطول عند البلوغ.
-counterfeit|adjective|مزوّر|counterfeit money|نقود مزورة|Our cashier can feel a counterfeit note at once.|تستطيع أمينة صندوقنا أن تميز الورقة المزورة باللمس فورًا.
+counterfeit|adjective|مزوّر|counterfeit money|نقود مزورة|Our cashier can feel a counterfeit bill at once.|تستطيع أمينة صندوقنا أن تميز الورقة المزورة باللمس فورًا.
 cryptic|adjective|مبهم كأنه شفرة|a cryptic message|رسالة مبهمة|He left a cryptic message: "Not the blue one."|ترك رسالة مبهمة: «ليس الأزرق».
 curator|noun|أمين متحف|the museum's curator|أمينة المتحف|The curator let blind visitors touch the statues.|سمحت أمينة المتحف للزوار المكفوفين بلمس التماثيل.
 cursory|adjective|متعجل سطحي|a cursory glance|نظرة متعجلة|After a cursory glance at my ticket, he let me in.|سمح لي بالدخول بعد نظرة متعجلة إلى تذكرتي.
@@ -44,7 +44,7 @@ defamation|noun|تشهير وتشويه سمعة|sue for defamation|يقاضي �
 demographic|adjective|سكاني|demographic change|تغير سكاني|Demographic change has emptied many village schools.|أفرغ التغير السكاني كثيرًا من مدارس القرى.
 derivation|noun|أصل الكلمة واشتقاقها|the derivation of a word|اشتقاق كلمة|Do you know the derivation of the word "salary"?|هل تعرف أصل كلمة «راتب» بالإنجليزية؟
 detachment|noun|تجرد من العاطفة|professional detachment|تجرد مهني|Surgeons need a certain professional detachment.|يحتاج الجراحون إلى قدر من التجرد المهني.
-dichotomy|noun|ثنائية متضادة|a false dichotomy|ثنائية زائفة|"Talent or work" is a false dichotomy.|«الموهبة أو العمل» ثنائية زائفة عند من جرّب الاثنين.
+dichotomy|noun|ثنائية متضادة|a false dichotomy|ثنائية زائفة|"Talent or hard work" is a false dichotomy, because you need both.|«الموهبة أو الاجتهاد» ثنائية زائفة، لأنك تحتاج إلى الاثنين.
 digression|noun|استطراد|a long digression|استطراد طويل|After a long digression about bees, he returned to taxes.|بعد استطراد طويل عن النحل عاد إلى الضرائب.
 diligence|noun|اجتهاد وعناية|reward her diligence|يكافئ اجتهادها|Her diligence was rewarded with a room of her own.|كوفئ اجتهادها بغرفة خاصة بها.
 discretion|noun|كتمان وحسن تصرف|at your discretion|حسب تقديرك|Tips are entirely at your discretion.|الإكرامية متروكة تمامًا لتقديرك وحدك.
@@ -60,7 +60,7 @@ fiscal|adjective|متعلق بمالية الدولة|the fiscal year|السنة
 fluctuation|noun|تذبذب|price fluctuations|تذبذب الأسعار|Small farmers suffer most from price fluctuations.|صغار المزارعين هم الأكثر تضررًا من تذبذب الأسعار.
 foreclosure|noun|حجز العقار لعدم السداد|face foreclosure|يواجه حجز بيته|After missing four payments, they faced foreclosure.|بعد أربع دفعات متأخرة واجهوا حجز البيت.
 formality|noun|إجراء شكلي|a mere formality|مجرد إجراء شكلي|He was told the interview was a mere formality.|قيل له إن المقابلة مجرد إجراء شكلي.
-generalization|noun|تعميم|a sweeping generalization|تعميم جارف|"Cats are cold" is a sweeping generalization.|«القطط باردة المشاعر» تعميم جارف، وقطتي دليل على ذلك.
+generalization|noun|تعميم|a sweeping generalization|تعميم جارف|"Cats are cold" is a sweeping generalization, and my cat proves it.|«القطط باردة المشاعر» تعميم جارف، وقطتي دليل على ذلك.
 heir|noun|وريث|the sole heir|الوريث الوحيد|To general surprise, the gardener was the sole heir.|لدهشة الجميع كان البستاني الوريث الوحيد.
 immerse|verb|ينغمس|immerse yourself in the language|انغمس في اللغة|She immersed herself in the language by working in a bakery.|انغمست في اللغة بالعمل في مخبز.
 impartiality|noun|حياد ونزاهة في الحكم|question his impartiality|يشكك في حياده|Fans questioned the referee's impartiality after he hugged the coach.|شكك المشجعون في حياد الحكم بعد أن عانق المدرب.
@@ -92,7 +92,7 @@ motif|noun|عنصر متكرر في عمل فني|a recurring motif|عنصر م�
 neurological|adjective|متعلق بالجهاز العصبي|a neurological disorder|اضطراب عصبي|Migraine is a neurological disorder, not just a headache.|الشقيقة اضطراب عصبي لا مجرد صداع.
 novelty|noun|جِدّة وطرافة|the novelty of snow|جِدّة الثلج|For children from the desert, snow was a delightful novelty.|كان الثلج لأطفال الصحراء طرافة ممتعة.
 nutrient|noun|عنصر غذائي|essential nutrients|عناصر غذائية أساسية|Boiling vegetables too long washes out their nutrients.|غلي الخضار طويلًا يذهب بعناصرها الغذائية.
-outcry|noun|احتجاج شعبي غاضب|a public outcry|احتجاج شعبي|A public outcry saved the old cinema.|أنقذ احتجاج شعبي السينما القديمة من الهدم.
+outcry|noun|احتجاج شعبي غاضب|a public outcry|احتجاج شعبي|A public outcry saved the old cinema from demolition.|أنقذ احتجاج شعبي السينما القديمة من الهدم.
 outlay|noun|نفقات أولية|the initial outlay|النفقات الأولية|Solar panels repay the initial outlay in about eight years.|تسترد الألواح الشمسية نفقاتها الأولية في نحو ثماني سنوات.
 overdue|adjective|متأخر عن موعده|an overdue library book|كتاب مكتبة متأخر|He returned a book that was sixty years overdue.|أعاد كتابًا متأخرًا عن موعده ستين سنة.
 parity|noun|تكافؤ|pay parity|تكافؤ الأجور|Players on the women's team finally won pay parity.|حصلت لاعبات فريق السيدات أخيرًا على تكافؤ الأجور.
@@ -129,27 +129,27 @@ stereotype|noun|صورة نمطية|challenge a stereotype|يتحدى صورة �
 stimulus|noun|محفز خارجي|respond to a stimulus|يستجيب لمحفز|Newborns respond to any stimulus that sounds like a voice.|يستجيب المواليد لأي محفز يشبه الصوت البشري.
 subpoena|noun|أمر قضائي بالحضور|issue a subpoena|يصدر أمرًا بالحضور|He ignored the first subpoena and regretted it.|تجاهل أول أمر قضائي بالحضور ثم ندم.
 subsistence|noun|كفاف العيش|subsistence farming|زراعة الكفاف|Most families there live by subsistence farming.|تعيش معظم الأسر هناك على زراعة الكفاف.
-succession|noun|تعاقب، خلافة في منصب|in quick succession|في تعاقب سريع|Three guests sneezed in quick succession.|عطس ثلاثة ضيوف في تعاقب سريع كأنهم اتفقوا.
+succession|noun|تعاقب، خلافة في منصب|in quick succession|في تعاقب سريع|Three guests sneezed in quick succession, as if they had agreed to.|عطس ثلاثة ضيوف في تعاقب سريع كأنهم اتفقوا.
 suffrage|noun|حق التصويت|women's suffrage|حق المرأة في التصويت|New Zealand granted women's suffrage in 1893.|منحت نيوزيلندا المرأة حق التصويت عام 1893.
 surcharge|noun|رسم إضافي|a fuel surcharge|رسم وقود إضافي|There's a surcharge for paying by card.|هناك رسم إضافي على الدفع بالبطاقة.
 symmetry|noun|تناظر|perfect symmetry|تناظر تام|Run your hand over the vase and feel its symmetry.|مرر يدك على المزهرية وتحسس تناظرها.
-tariff|noun|تعرفة جمركية|impose a tariff|يفرض تعرفة|A tariff on steel raised the price of tins.|رفعت تعرفة على الفولاذ سعر العلب.
+tariff|noun|تعرفة جمركية|impose a tariff|يفرض تعرفة|A tariff on steel raised the price of cans.|رفعت تعرفة على الفولاذ سعر العلب.
 tenure|noun|مدة شغل المنصب|during her tenure|أثناء توليها المنصب|During her tenure, the library never closed on a Sunday.|أثناء توليها المنصب لم تغلق المكتبة يوم أحد قط.
 terrain|noun|طبيعة الأرض|rough terrain|أرض وعرة|My guide dog handles rough terrain better than I do.|يتعامل كلبي المرشد مع الأرض الوعرة أفضل مني.
 testament|noun|دليل حي على|a testament to her patience|دليل على صبرها|The garden is a testament to thirty years of patience.|الحديقة دليل حي على ثلاثين سنة من الصبر.
 threshold|noun|عتبة وحد أدنى|a low pain threshold|قدرة قليلة على احتمال الألم|Families below the income threshold pay nothing.|لا تدفع الأسر التي دخلها تحت الحد الأدنى شيئًا.
 treason|noun|خيانة عظمى|commit treason|يرتكب خيانة عظمى|He was tried for treason and later put on a stamp.|حوكم بتهمة الخيانة العظمى ثم وُضعت صورته على طابع.
 treatise|noun|رسالة بحثية مطولة|a treatise on bees|رسالة بحثية عن النحل|He published a three-volume treatise on knots.|نشر رسالة بحثية في ثلاثة مجلدات عن العُقد.
-truce|noun|هدنة|call a truce|يعقد هدنة|Let's call a truce until the washing-up is done.|لنعقد هدنة حتى ننتهي من غسل الصحون.
+truce|noun|هدنة|call a truce|يعقد هدنة|Let's call a truce until the dishes are done.|لنعقد هدنة حتى ننتهي من غسل الصحون.
 unison|noun|صوت واحد وتزامن|in unison|بصوت واحد|"Not again!" they shouted in unison.|صاحوا بصوت واحد: «ليس مرة أخرى!»
 upheaval|noun|انقلاب وتغير عنيف|political upheaval|اضطراب سياسي عنيف|Moving schools twice was a great upheaval for the children.|كان تغيير المدرسة مرتين انقلابًا كبيرًا في حياة الأطفال.
-usher|verb|يرافقه إلى مكانه|usher us to our seats|يرافقنا إلى مقاعدنا|A boy with a torch ushered us to our seats.|رافقنا صبي يحمل مصباحًا إلى مقاعدنا.
+usher|verb|يرافقه إلى مكانه|usher us to our seats|يرافقنا إلى مقاعدنا|A boy with a flashlight ushered us to our seats.|رافقنا صبي يحمل مصباحًا إلى مقاعدنا.
 variable|noun|متغير|control every variable|يضبط كل متغير|Change one variable at a time, or you'll learn nothing.|غيّر متغيرًا واحدًا كل مرة وإلا فلن تتعلم شيئًا.
 viability|noun|قابلية المشروع للاستمرار|commercial viability|الجدوى التجارية|Investors doubted the commercial viability of square eggs.|شك المستثمرون في الجدوى التجارية لبيض مربع.
 vocation|noun|مهنة يشعر أنه خُلق لها|find your vocation|يجد رسالته المهنية|He found his vocation at sixty: repairing accordions.|وجد في الستين المهنة التي خُلق لها: إصلاح الأكورديون.
 whistleblower|noun|كاشف فساد مؤسسته|protect whistleblowers|يحمي كاشفي الفساد|A whistleblower sent the figures to three newspapers.|أرسل أحد كاشفي الفساد الأرقام إلى ثلاث صحف.
 windfall|noun|مال غير متوقع|an unexpected windfall|مال جاء دون توقع|She spent the windfall on a new roof and one good dinner.|أنفقت المال غير المتوقع على سقف جديد وعشاء جيد واحد.
-yardstick|noun|مقياس يُحكم به|a useful yardstick|مقياس نافع|Marks are a poor yardstick of curiosity.|الدرجات مقياس ضعيف للفضول وحب المعرفة.
+yardstick|noun|مقياس يُحكم به|a useful yardstick|مقياس نافع|Grades are a poor yardstick of curiosity.|الدرجات مقياس ضعيف للفضول وحب المعرفة.
 a blank check|phrase|تفويض مطلق|give him a blank check|يمنحه تفويضًا مطلقًا|I asked for advice; I didn't give you a blank check.|طلبت نصيحة ولم أمنحك تفويضًا مطلقًا.
 a catch-22|phrase|مأزق دائري لا مخرج منه|caught in a catch-22|عالق في مأزق دائري|No job without experience, no experience without a job: it's a catch-22.|لا عمل دون خبرة ولا خبرة دون عمل: مأزق دائري.|/ə ˌkætʃ twɛnti ˈtu/
 a fly in the ointment|phrase|منغّص صغير يفسد الكل|there's always a fly in the ointment|هناك دائمًا ما ينغّص|There was a fly in the ointment: the neighbor's new drum kit.|كان هناك ما ينغّص علينا: طبول الجار الجديدة.

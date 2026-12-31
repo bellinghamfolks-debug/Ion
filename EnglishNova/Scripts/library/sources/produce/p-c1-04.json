@@ -209,7 +209,6 @@
     "ask": "اختم بجملة قصيرة: قسّمها ليقع الخبر وحده",
     "given": "After four hours of argument, during which nobody drank any water, they finally agreed.",
     "answers": [
-     "After four hours of argument, nobody had drunk any water. They finally agreed.",
      "They argued for four hours, and nobody drank any water. They finally agreed.",
      "They argued for four hours. Nobody drank any water. They finally agreed.",
      "They argued for four hours. Nobody drank any water. Finally, they agreed.",

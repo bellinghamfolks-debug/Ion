@@ -34,7 +34,7 @@ Delphine: On the contrary. If I say thirty percent on ten different days, it oug
 Host: So you can't be judged on a single afternoon. | إذن لا يمكن الحكم عليك من عصر يوم واحد.
 Delphine: That's the maddening part. The one afternoon that people remember is the only thing that proves nothing. | هذا هو الجزء المثير للجنون. العصر الوحيد الذي يتذكره الناس هو الشيء الوحيد الذي لا يثبت شيئًا.
 Host: Why not simply tell us whether to take an umbrella? | لماذا لا تقولين لنا ببساطة هل نأخذ مظلة؟
-Delphine: Because I don't know what you'd lose. A man walking to the shop and a couple getting married in a garden shouldn't make the same decision about the same cloud. | لأنني لا أعرف ماذا ستخسر. الرجل الذاهب إلى المتجر والعروسان اللذان يتزوجان في حديقة لا ينبغي أن يتخذا القرار نفسه بشأن الغيمة نفسها.
+Delphine: Because I don't know what you'd lose. A man walking to the store and a couple getting married in a garden shouldn't make the same decision about the same cloud. | لأنني لا أعرف ماذا ستخسر. الرجل الذاهب إلى المتجر والعروسان اللذان يتزوجان في حديقة لا ينبغي أن يتخذا القرار نفسه بشأن الغيمة نفسها.
 Host: You supply the odds, and we supply the stakes. | أنتِ تقدمين الاحتمال، ونحن نقدم حجم الخسارة.
 Delphine: I may steal that. | قد أسرق هذه العبارة.
 Host: Have you ever been tempted to exaggerate, to be on the safe side? | هل أغراك يومًا أن تبالغي احتياطًا؟
@@ -261,7 +261,7 @@ Idris: I'll be taking him along here in an hour, with his mother. He'll get the 
 Idris: I always tell them, even at that age. You may as well start as you mean to go on. | أخبرهم دائمًا، حتى في تلك السن. الأفضل أن نبدأ كما ننوي أن نستمر.
 ?Why does Idris leave the wheel unoiled?|Its sound reassures some of the patients.|He isn't allowed to repair equipment.|The noise keeps him awake at night.|ينامون أفضل حين يسمعونه قادمًا.
 ?Why are patients so grateful for the warning?|It gives them back a little control.|It takes their minds off the cold.|It shows them that he knows the building.|كل شيء يحدث لهم دون إنذار، إلا هذه الهزة.
-?What is "a very small, very angry door"?|the cry of a newborn baby|the lift stopping between floors|a tray falling in the kitchen|إنسان عمره أربع دقائق.
+?What is "a very small, very angry door"?|the cry of a newborn baby|the elevator stopping between floors|a tray falling in the kitchen|إنسان عمره أربع دقائق.
 +squeak|صرير
 +fond of|مولع بـ
 +technique|طريقة
@@ -277,7 +277,7 @@ Noel: What would you like to say? | ماذا تودين أن تقولي؟
 Harriet: "I'd be delighted, although unfortunately my schedule is rather full at present, but perhaps later in the year." | «سيسرني ذلك، لكن جدولي مزدحم حاليًا للأسف، وربما في وقت لاحق من السنة».
 Noel: You've just agreed to October. | لقد وافقت للتو على أكتوبر.
 Harriet: I did nothing of the kind! | لم أفعل شيئًا من هذا!
-Noel: You gave a reason. A reason is an invitation to solve it. They'll write back and offer you the autumn, and a driver. | قدمتِ سببًا. والسبب دعوة إلى حله. سيردون ويعرضون عليك الخريف وسائقًا.
+Noel: You gave a reason. A reason is an invitation to solve it. They'll write back and offer you the fall, and a driver. | قدمتِ سببًا. والسبب دعوة إلى حله. سيردون ويعرضون عليك الخريف وسائقًا.
 Harriet: Then I should be rude? | هل أكون فظة إذن؟
 Noel: You should be finished. Thank them, decline, wish them well. Three sentences, and no door left open that you don't intend to walk through. | بل كوني حاسمة. اشكريهم واعتذري وتمني لهم التوفيق. ثلاث جمل، ولا باب مفتوح لا تنوين دخوله.
 Harriet: "Thank you for thinking of me. I'm not able to accept. I hope that the day is a great success." It looks naked. | «شكرًا لتفكيركم فيّ. لا أستطيع القبول. أتمنى لليوم كل النجاح». تبدو عارية.
@@ -327,7 +327,7 @@ Solveig: Of course. And don't talk over the last ten seconds. That's not silence
 =Farid:ym
 Farid: The meeting will come to order. Present: myself. Apologies: none, though several are owed. | لتبدأ الجلسة. الحاضرون: أنا. الاعتذارات: لا يوجد، مع أن بعضها مستحق.
 Farid: Item one. My father can no longer manage the stairs, and he has told everyone but me. | البند الأول. لم يعد أبي يستطيع صعود الدرج، وقد أخبر الجميع إلا أنا.
-Farid: The member for Duty proposes that I give up the flat, resign, and move home by the end of the month. | يقترح العضو الممثل للواجب أن أترك الشقة وأستقيل وأعود إلى البيت قبل نهاية الشهر.
+Farid: The member for Duty proposes that I give up the apartment, resign, and move home by the end of the month. | يقترح العضو الممثل للواجب أن أترك الشقة وأستقيل وأعود إلى البيت قبل نهاية الشهر.
 Farid: The member for Good Sense asks what I intend to live on. | ويسأل العضو الممثل للعقل: من أي شيء أنوي أن أعيش؟
 Farid: Duty calls this a shabby question. Good Sense replies that shabby questions are generally the ones with answers. | يصف الواجب هذا السؤال بأنه وضيع. ويرد العقل بأن الأسئلة الوضيعة هي عادة التي لها أجوبة.
 Farid: A quiet voice at the back wishes to know whether anybody has asked my father. | ويود صوت خافت في الخلف أن يعرف هل سأل أحد أبي.
@@ -343,7 +343,7 @@ Farid: It is resolved, by one vote to none, that I shall go every Thursday, with
 Farid: The question will be raised again when the answer changes. It will change. The minutes should show that we knew that. | سيُطرح السؤال مجددًا حين يتغير الجواب. وسيتغير. ولْيُثبت المحضر أننا كنا نعرف ذلك.
 Farid: The meeting closed at half past nine. Nobody thanked the chair, so he made himself some tea. | انتهت الجلسة في التاسعة والنصف. لم يشكر أحد الرئيس، فأعد لنفسه شايًا.
 ?What is the effect of describing his thoughts as a meeting?|It turns a painful conflict into gentle comedy.|It proves that his work has taken over his life.|It shows that he has several people to help him.|يتخيل واجبه وعقله أعضاء يتجادلون.
-?What had everyone overlooked?|asking the father what he wanted|the price of renting a flat|the date of the father's operation|لم يسأله أحد حتى اتصل به.
+?What had everyone overlooked?|asking the father what he wanted|the price of renting an apartment|the date of the father's operation|لم يسأله أحد حتى اتصل به.
 ?What does "planning a sacrifice where a visit was wanted" suggest?|His plan was more about himself than his father.|His father doesn't wish to see him any more.|His job matters more to him than his family.|أراد تضحية كبيرة والمطلوب زيارة.
 +suspended|معلّق
 +resumes|يُستأنف
@@ -352,7 +352,7 @@ Farid: The meeting closed at half past nine. Nobody thanked the chair, so he mad
 +raised|طُرح
 @C1-35|The Woman Who Taps Bridges|المرأة التي تنقر على الجسور
 =Host:yf, Bridget:usf
-Host: We're standing under a motorway, and Bridget is about to hit it with a hammer. | نقف تحت طريق سريع، وبريدجيت على وشك أن تضربه بمطرقة.
+Host: We're standing under a highway, and Bridget is about to hit it with a hammer. | نقف تحت طريق سريع، وبريدجيت على وشك أن تضربه بمطرقة.
 Bridget: Gently. Listen to this. And now to this, one hand's width to the left. | برفق. اسمعي هذه. والآن هذه، على بعد عرض كف إلى اليسار.
 Host: The second one was duller. It sounded almost hollow. | الثانية كانت أكثر خفوتًا. بدت جوفاء تقريبًا.
 Bridget: It is hollow. Behind that patch the surface has come away from the steel, though you'd never see it. In a couple of winters, it would be lying on somebody's car. | هي جوفاء فعلًا. خلف تلك البقعة انفصل السطح عن الفولاذ مع أنك لن تريه أبدًا. وبعد شتاءين سيكون فوق سيارة أحدهم.
@@ -579,8 +579,8 @@ Officer: "Not for some time." That was good. I nearly bit my tongue off. Welcome
 =Marisol:usf
 Marisol: It's ten to four, and I'm walking into the largest room I've ever smelled. | الساعة الرابعة إلا عشر دقائق، وأنا أدخل أكبر قاعة شممتها في حياتي.
 Marisol: You'd expect roses. What you actually get is cut stems, wet cardboard and coffee. The perfume is upstairs somewhere, waiting for customers. | قد تتوقعون الورد. لكن ما تجدونه فعلًا هو سيقان مقطوعة وكرتون مبلل وقهوة. أما العطر ففي مكان ما فوق ينتظر الزبائن.
-Marisol: The trolleys come through in long trains, and they don't stop for journalists. You feel the wind of them first, on your ankles. | تمر العربات في قطارات طويلة ولا تتوقف للصحفيين. تشعرون بريحها أولًا عند كواحلكم.
-Marisol: A man with a clipboard has just moved me by the shoulders, the way you'd move a lamp, and apologized to the trolley. | رجل يحمل لوح كتابة حركني للتو من كتفيّ كما تحرك مصباحًا، واعتذر للعربة.
+Marisol: The carts come through in long trains, and they don't stop for journalists. You feel the wind of them first, on your ankles. | تمر العربات في قطارات طويلة ولا تتوقف للصحفيين. تشعرون بريحها أولًا عند كواحلكم.
+Marisol: A man with a clipboard has just moved me by the shoulders, the way you'd move a lamp, and apologized to the cart. | رجل يحمل لوح كتابة حركني للتو من كتفيّ كما تحرك مصباحًا، واعتذر للعربة.
 Marisol: Everything in here is dying. That's the first thing they tell you. From the moment it was cut, each stem has had an invisible clock on it. | كل شيء هنا يموت. هذا أول ما يخبرونك به. فمنذ لحظة قطعه على كل ساق ساعة غير مرئية.
 Marisol: The price falls as the clock runs. Wait, and you'll pay less. Wait a second too long, and they've gone to the woman beside you. | ينخفض السعر مع مرور الوقت. انتظر فتدفع أقل. وإن انتظرت ثانية زائدة ذهبت إلى المرأة التي بجانبك.
 Marisol: There's no shouting. It's almost silent. Three hundred people are pressing a button under a desk, and trying not to look at one another. | لا صراخ. المكان شبه صامت. ثلاثمئة شخص يضغطون زرًا تحت المكتب ويحاولون ألا ينظر بعضهم إلى بعض.
@@ -648,7 +648,7 @@ Sadia: Bright enough to see a face. If I can't tell who's coming, it might as we
 Chair: We appear to be debating a motion that nobody proposed. | يبدو أننا نناقش اقتراحًا لم يقدمه أحد.
 Leonie: I'd like to withdraw mine and second theirs. Even light, half as strong, on the streets that people walk. And off entirely behind the warehouse. | أود أن أسحب اقتراحي وأؤيد اقتراحهما. ضوء متساوٍ بنصف القوة في الشوارع التي يمشي فيها الناس. وإطفاء تام خلف المستودع.
 Grant: I'd vote for that, on condition that we ask the night shift before we choose the streets. | سأصوت لذلك، بشرط أن نسأل عمال الليل قبل أن نختار الشوارع.
-Chair: Then I'll adjourn for a fortnight. And Dr. Marsh, since you've come all this way, what would we see? | إذن أؤجل الجلسة أسبوعين. ودكتورة مارش، بما أنك قطعت كل هذه المسافة، ماذا سنرى؟
+Chair: Then I'll adjourn for two weeks. And Dr. Marsh, since you've come all this way, what would we see? | إذن أؤجل الجلسة أسبوعين. ودكتورة مارش، بما أنك قطعت كل هذه المسافة، ماذا سنرى؟
 Leonie: From behind the warehouse, on a clear night? The Milky Way, Mr. Chairman. It's been over the bins the whole time. | من خلف المستودع في ليلة صافية؟ درب التبانة يا سيادة الرئيس. إنه فوق الحاويات طوال الوقت.
 ?What changes Leonie's original proposal?|learning how gaps in the light affect others|learning that the library is about to close|learning that her figures were out of date|صف من الحفر عند سادية، وإحدى عشرة دقيقة لابنة غرانت.
 ?Why does Sadia prefer dim lights to fewer lights?|Sudden changes are what make her fall.|Bright light has always hurt her eyes.|They would cost the town far less money.|تقع عند الحواف بين الضوء والظلام.

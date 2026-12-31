@@ -124,7 +124,7 @@
    {
     "kind": "fill",
     "ask": "أكمل بكلمة واحدة",
-    "given": "The shops ____ open until ten.",
+    "given": "The shops ____ open now.",
     "answers": [
      "are"
     ],

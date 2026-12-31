@@ -1,7 +1,7 @@
 {
  "doc": {
   "level": "B2",
-  "title": "Why Queues Drive Us Mad",
+  "title": "Why Waiting in Line Drives Us Crazy",
   "titleAr": "لماذا يثير الانتظار في الطابور جنوننا؟",
   "area": "how things work",
   "paragraphs": [
@@ -75,7 +75,7 @@
     "q": "What does a mirror beside an elevator do?",
     "choices": [
      "It keeps people busy",
-     "It makes the lift faster",
+     "It makes the elevator faster",
      "It saves electricity"
     ],
     "answer": "It keeps people busy",

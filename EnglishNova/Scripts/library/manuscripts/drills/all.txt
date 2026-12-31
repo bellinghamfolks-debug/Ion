@@ -70,7 +70,7 @@ E: She fell because the floor was still wet. | سقطت لأن الأرض كان
 E: The desk is next to the window. | المكتب بجانب النافذة.
 @s-08|Cat, Cut, and Cot|الأصوات cat و cut و cot
 I: مع cat افتح فمك وابتسم، ومع cut أرخِ كل شيء وقصّر، ومع cot افتح فمك من الأسفل بلا ابتسامة.
-E: The cat cut its paw on a cot. | جرحت القطة مخلبها بسرير صغير.
+E: The cat cut its paw on a cot. | جرحت القطة قدمها بسرير صغير.
 E: My uncle has a black truck. | عند عمي شاحنة سوداء.
 E: She ran much faster than I have ever run. | ركضت أسرع بكثير مما ركضت أنا في حياتي.
 E: I left my hat in the hut. | تركت قبعتي في الكوخ.
@@ -119,7 +119,7 @@ E: I needed help, and she decided to stay. | احتجت إلى مساعدة فق
 E: The rain stopped just as we arrived. | توقف المطر لحظة وصولنا.
 E: He fixed what I had started. | أصلح ما كنت قد بدأته.
 @s-13|Final S That Buzzes|حرف S الذي ينطق زايًا
-I: بعد صوت مهتز تُنطق S في آخر الكلمة زايًا، وبعد صوت صامت تُنطق سينًا. المس حنجرتك في آخر الكلمة.
+I: بعد صوت مهتز تُنطق S في آخر الكلمة زايًا، وبعد صوت صامت تُنطق سينًا، وبعد أصوات مثل S وSH وX تُنطق مقطعًا كاملًا كما في boxes. المس حنجرتك في آخر الكلمة.
 E: My friends' dogs live near the woods. | كلاب أصدقائي تعيش قرب الغابة.
 E: He needs keys for both rooms. | يحتاج إلى مفاتيح الغرفتين.
 E: The shops sell cups and books. | تبيع المتاجر أكوابًا وكتبًا.

@@ -130,8 +130,8 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
-    "given": "Take the ____ door on the left. (1, 2, ...)",
+    "ask": "أكمل بكلمة واحدة: الباب رقم 2",
+    "given": "Take the ____ door on the left.",
     "answers": [
      "second"
     ],

@@ -119,8 +119,8 @@ P: Start with the wind. Turn your face until you feel it equally on both cheeks 
 A: ابدأ بالريح. أدر وجهك حتى تشعر بها بالتساوي على خديك وتسمعها في أذنيك. الآن تعرف من أين تأتي. وإذا عرفت من أين يأتي المطر عادة إلى مدينتك، صار تغير الريح خبرًا.
 P: Next, use your nose. Before rain, the air often carries smells from drains, soil, and plants more strongly. After the first drops fall on dry ground, there is that famous fresh smell. It even has its own name in English: petrichor.
 A: ثم استعمل أنفك. قبل المطر يحمل الهواء غالبًا روائح المجاري والتربة والنباتات بقوة أكبر. وبعد أن تسقط القطرات الأولى على أرض جافة تأتي تلك الرائحة المنعشة المشهورة. ولها حتى اسم خاص بالإنجليزية: petrichor.
-P: Finally, listen to a storm. Light reaches you almost at once, but sound needs about three seconds to travel one kilometer. If someone tells you when the lightning flashes, count until you hear the thunder and divide by three. That is how many kilometers away it is. Two bangs later, count again. If the number is getting smaller, the storm is coming towards you. And if you ever count thirty or less, don't wait for the next one: go inside.
-A: وأخيرًا استمع إلى العاصفة. يصلك الضوء فورًا تقريبًا، أما الصوت فيحتاج إلى نحو ثلاث ثوانٍ ليقطع كيلومترًا. إذا أخبرك أحد بلحظة البرق فعُدّ حتى تسمع الرعد واقسم على ثلاثة. هذا بُعد العاصفة بالكيلومترات. عُدّ مرة أخرى بعد رعدتين. إذا كان العدد يصغر فالعاصفة تقترب منك. وإذا بلغ عدّك ثلاثين أو أقل فلا تنتظر الرعدة التالية: ادخل.
+P: Finally, listen to a storm. Light reaches you almost at once, but sound needs about three seconds to travel one kilometer. If someone tells you when the lightning flashes, count until you hear the thunder and divide by three. That is how many kilometers away it is. After the next flash, count again. If the number is getting smaller, the storm is coming towards you. And if you ever count thirty or less, don't wait for the next one: go inside.
+A: وأخيرًا استمع إلى العاصفة. يصلك الضوء فورًا تقريبًا، أما الصوت فيحتاج إلى نحو ثلاث ثوانٍ ليقطع كيلومترًا. إذا أخبرك أحد بلحظة البرق فعُدّ حتى تسمع الرعد واقسم على ثلاثة. هذا بُعد العاصفة بالكيلومترات. عُدّ مرة أخرى بعد البرقة التالية. إذا كان العدد يصغر فالعاصفة تقترب منك. وإذا بلغ عدّك ثلاثين أو أقل فلا تنتظر الرعدة التالية: ادخل.
 ?infer|You count nine seconds. How far is the storm?|About three kilometers|About nine kilometers|About one kilometer|تسعة على ثلاثة.
 ?infer|What does a smaller number tell you?|The storm is closer|The storm is over|You counted wrongly|قصر الزمن يعني قرب العاصفة.
 ?word|"Nonsense" is something ____.|that isn't true or sensible|that only sailors know|that smells bad|كلام لا أساس له.
@@ -212,18 +212,18 @@ A: في الخامسة والنصف تتولى الطيور الأمر، ولا 
 @r-b1-12|B1|Three Small Lies in Advertising|ثلاث حيل صغيرة في الإعلانات|everyday life
 P: Advertisements are not allowed to lie, at least in most countries. So the clever ones don't lie. They help you to lie to yourself. Here are three examples from my kitchen.
 A: لا يُسمح للإعلانات بالكذب، في معظم البلدان على الأقل. لذلك لا تكذب الإعلانات الذكية، بل تساعدك على أن تكذب على نفسك. إليك ثلاثة أمثلة من مطبخي.
-P: The first is on a box of biscuits: "Now with 30% less sugar." Less than what? In small letters it says "than our previous recipe," which was mostly sugar. A smaller number is not always a small number.
+P: The first is on a box of cookies: "Now with 30% less sugar." Less than what? In small letters it says "than our previous recipe," which was mostly sugar. A smaller number is not always a small number.
 A: الأول على علبة بسكويت: «الآن بسكر أقل بنسبة 30%». أقل من ماذا؟ مكتوب بحروف صغيرة «من وصفتنا السابقة»، التي كان معظمها سكرًا. الرقم الأصغر ليس دائمًا رقمًا صغيرًا.
 P: The second is on a bottle of cooking oil: "Contains no cholesterol." This is perfectly true. It is also true of every other plant oil on the shelf, because cholesterol comes from animals. The bottle is proud of something that it could never have.
 A: والثاني على زجاجة زيت طبخ: «خالٍ من الكوليسترول». وهذا صحيح تمامًا. لكنه صحيح عن كل زيت نباتي آخر على الرف، لأن الكوليسترول مصدره الحيوان. فالزجاجة تفخر بشيء لا يمكن أن يكون فيها أصلًا.
 P: The third is my favorite. A pan promises to last "up to ten years." A pan that breaks after a week also keeps this promise. "Up to" means "not more than," and it says nothing about the least you will get.
 A: والثالث هو المفضل عندي. مقلاة تعد بأن تدوم «حتى عشر سنوات». المقلاة التي تنكسر بعد أسبوع تفي بهذا الوعد أيضًا! فعبارة up to تعني «لا أكثر من»، ولا تقول شيئًا عن أقل ما ستحصل عليه.
-P: I still buy the biscuits. But before I believe a sentence on a box, I ask it two short questions: compared with what, and who else could say the same?
+P: I still buy the cookies. But before I believe a sentence on a box, I ask it two short questions: compared with what, and who else could say the same?
 A: ما زلت أشتري البسكويت. لكن قبل أن أصدق جملة على علبة أسألها سؤالين قصيرين: مقارنة بماذا؟ ومن غيرك يستطيع أن يقول الشيء نفسه؟
 ?infer|"Up to 50% off" in a shop means some things may ____.|cost only 5% less|be free|cost more than half|حد أعلى لا حد أدنى.
 ?infer|Which question fits the oil bottle best?|Who else could say the same?|Compared with what?|How long will it last?|كل الزيوت النباتية تستطيع أن تقوله.
 ?word|"Previous" means the one ____.|before this one|with more letters|from another company|السابق.
-?main|The writer believes that ____.|true sentences can still mislead|all advertisements lie|biscuits should be banned|الجملة الصحيحة قد تضلل.
+?main|The writer believes that ____.|true sentences can still mislead|all advertisements lie|cookies should be banned|الجملة الصحيحة قد تضلل.
 ?detail|Where does cholesterol come from?|Animals|Plants|Pans|في الفقرة الثالثة.
 +previous|سابق
 +contains|يحتوي على
@@ -254,7 +254,7 @@ A: مينا قاضية الآن. تقول إنها ما زالت لا تعرف �
 @r-b1-14|B1|Eating with Strangers|الأكل مع الغرباء|everyday life
 P: Every Thursday at one o'clock, a long table appears outside the old post office in our town. There are twenty chairs. There is no menu, no price, and no host. The only rule is written on a card: you may not sit next to someone you know.
 A: كل خميس في الواحدة تظهر طاولة طويلة أمام مكتب البريد القديم في بلدتنا. عليها عشرون كرسيًا. لا قائمة طعام ولا سعر ولا مضيف. والقاعدة الوحيدة مكتوبة على بطاقة: لا تجلس بجانب شخص تعرفه.
-P: I found the idea ridiculous, so of course I went. On my left was a man who repairs church organs. On my right was a teenager who had come by mistake and was too polite to leave. We shared my rice and his crisps. After ten minutes of weather, the organ man asked the boy what he was afraid of, and the boy, to everyone's surprise, told him.
+P: I found the idea ridiculous, so of course I went. On my left was a man who repairs church organs. On my right was a teenager who had come by mistake and was too polite to leave. We shared my rice and his potato chips. After ten minutes of weather, the organ man asked the boy what he was afraid of, and the boy, to everyone's surprise, told him.
 A: وجدت الفكرة سخيفة، فذهبت طبعًا. كان على يساري رجل يصلح آلات الأرغن في الكنائس، وعلى يميني مراهق جاء بالخطأ ومنعه أدبه من المغادرة. تقاسمنا أرزي ورقائقه. وبعد عشر دقائق عن الطقس سأل رجل الأرغن الفتى ممَّ يخاف، فأخبره الفتى، وفاجأنا جميعًا.
 P: I have been eleven times now. Not every lunch is like that. Once I spent an hour with a man who described his roof. But I've noticed that people tell strangers things they don't tell their friends, perhaps because a stranger has no old picture of you to protect.
 A: ذهبت حتى الآن إحدى عشرة مرة. ليس كل غداء كذلك. مرة قضيت ساعة مع رجل يصف سقف بيته. لكنني لاحظت أن الناس يخبرون الغرباء بأشياء لا يخبرون بها أصدقاءهم، ربما لأن الغريب لا يملك عنك صورة قديمة عليك أن تحميها.
@@ -263,7 +263,7 @@ A: للطاولة نقطة ضعف واحدة. فبعد عام من أيام ال
 ?infer|Why is the rule getting difficult to follow?|The strangers have become friends|There are not enough chairs|Nobody comes anymore|بعد عام صاروا معارف.
 ?infer|"I found the idea ridiculous, so of course I went" shows that the writer is ____.|curious|careless|hungry|دفعها الفضول.
 ?infer|According to the writer, why do people open up to strangers?|A stranger doesn't expect anything|Strangers usually give better advice|Friends don't listen|لا صورة قديمة نحميها.
-?detail|What did the teenager bring?|Crisps|Rice|A card|تقاسمنا أرزي ورقائقه.
+?detail|What did the teenager bring?|Potato chips|A bowl of rice|A card|تقاسمنا أرزي ورقائقه.
 ?word|A "host" is the person who ____.|invites and welcomes guests|pays for the chairs|writes the menu|المضيف.
 +ridiculous|سخيف
 +strangers|غرباء

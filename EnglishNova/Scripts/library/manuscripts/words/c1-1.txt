@@ -46,7 +46,7 @@ ascertain|verb|يتحقق من|ascertain the cause|يتحقق من السبب|En
 aspiration|noun|طموح وتطلع|career aspirations|طموحات مهنية|Nobody had ever asked him about his career aspirations.|لم يسأله أحد قط عن طموحاته المهنية.
 assertive|adjective|حازم دون عدوانية|be more assertive|كن أكثر حزمًا|You can be assertive without raising your voice.|يمكنك أن تكون حازمًا دون أن ترفع صوتك.
 assimilate|verb|يستوعب ويندمج|assimilate new information|يستوعب معلومات جديدة|The brain needs sleep to assimilate new information.|يحتاج الدماغ إلى النوم ليستوعب المعلومات الجديدة.
-astute|adjective|ثاقب النظر|an astute observation|ملاحظة ثاقبة|The youngest person at the table made the most astute observation.|أصغر من على الطاولة أبدى أكثر الملاحظات ثقوبًا.
+astute|adjective|ثاقب النظر|an astute observation|ملاحظة ثاقبة|The youngest person at the table made the most astute observation.|أبدى أصغر الجالسين إلى الطاولة أذكى ملاحظة.
 atrocity|noun|عمل وحشي|wartime atrocities|فظائع الحرب|The museum records the atrocities committed during the war.|يوثق المتحف الفظائع التي ارتُكبت أثناء الحرب.
 audacious|adjective|جريء جدًا|an audacious plan|خطة جريئة جدًا|It was an audacious plan, and nobody expected it to work.|كانت خطة جريئة جدًا ولم يتوقع أحد نجاحها.
 austere|adjective|متقشف بلا زينة|an austere room|غرفة متقشفة|He wrote all his books in an austere room with one chair.|كتب كل كتبه في غرفة متقشفة فيها كرسي واحد.
@@ -61,7 +61,7 @@ barter|verb|يقايض|barter eggs for bread|يقايض البيض بالخبز|
 beckon|verb|يشير إليه ليقترب|beckon someone over|يشير إلى أحد ليقترب|The waiter beckoned us over to a quieter table.|أشار إلينا النادل لنقترب من طاولة أهدأ.
 belittle|verb|يقلل من شأن|belittle his achievements|يقلل من شأن إنجازاته|He belittles other people's achievements to hide his own fears.|يقلل من شأن إنجازات الآخرين ليخفي مخاوفه.
 belligerent|adjective|عدواني يميل إلى القتال|a belligerent tone|نبرة عدوانية|His belligerent tone ended the discussion before it had begun.|أنهت نبرته العدوانية النقاش قبل أن يبدأ.
-benevolent|adjective|خيّر عطوف|a benevolent smile|ابتسامة عطوفة|The headmaster watched the chaos with a benevolent smile.|شاهد مدير المدرسة الفوضى بابتسامة عطوفة.
+benevolent|adjective|خيّر عطوف|a benevolent smile|ابتسامة عطوفة|The principal watched the chaos with a benevolent smile.|شاهد مدير المدرسة الفوضى بابتسامة عطوفة.
 benign|adjective|حميد غير ضار|a benign tumor|ورم حميد|To everyone's relief, the tumor turned out to be benign.|تبين أن الورم حميد فارتاح الجميع.
 bequeath|verb|يوصي به لغيره بعد موته|bequeath his library|يوصي بمكتبته|She bequeathed her library to the village school.|أوصت بمكتبتها لمدرسة القرية.
 bereaved|adjective|فاقد لعزيز|a bereaved family|أسرة فقدت عزيزًا|The company sent flowers to the bereaved family.|أرسلت الشركة أزهارًا إلى الأسرة التي فقدت عزيزًا.

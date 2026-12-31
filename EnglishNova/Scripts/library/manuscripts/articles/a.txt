@@ -134,7 +134,7 @@ A: سألته لماذا. قال: «انظر إليهم. هذا الرجل يغ�
 P: Last winter Petro was ill for two weeks. The new driver was careful and friendly, but he said nothing. On the third night the nurse stood up at her stop and turned to the bus. "Good night, everybody," she said. And everybody answered.
 A: مرض بيترو أسبوعين في الشتاء الماضي. كان السائق الجديد حذرًا وودودًا، لكنه لم يقل شيئًا. في الليلة الثالثة وقفت الممرضة عند محطتها والتفتت إلى الركاب وقالت: «تصبحون على خير جميعًا». فأجابها الجميع.
 ?infer|Why did the nurse say good night to everybody?|She missed Petro's habit|She knew all their names|The new driver asked her to|صارت العادة مهمة عندهم.
-?infer|Most people on this bus are ____.|going home from work|tourists|students on holiday|عملوا طوال المساء.
+?infer|Most people on this bus are ____.|going home from work|tourists|students on vacation|عملوا طوال المساء.
 ?main|What does the story show?|A small kindness can spread|Night buses are dangerous|Nurses work too much|عادة صغيرة انتقلت إلى غيره.
 ?detail|When does the bus leave the center?|At 12:10|At 10:12|At 12:00|عشر دقائق بعد منتصف الليل.
 +get off|ينزل من الحافلة

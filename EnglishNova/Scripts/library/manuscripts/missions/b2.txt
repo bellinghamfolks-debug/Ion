@@ -73,7 +73,7 @@ N: اختم بقرار ومسؤول وموعد.
 *Let's hear from|لنسمع من
 *What would have to change|ما الذي يجب أن يتغير
 *So we've agreed|إذن اتفقنا
-M: Hold that story, Greg. By the end of this quarter of an hour we need one idea to test. | احتفظ بالقصة يا غريغ. في نهاية هذا الربع ساعة نحتاج إلى فكرة واحدة نختبرها.
+M: Hold that story, Greg. By the end of this quarter of an hour we need one idea to test. | احتفظ بالقصة يا غريغ. في نهاية ربع الساعة هذا نحتاج إلى فكرة واحدة نختبرها.
 M: One minute each, and then we choose. Let's hear from Amal first. | دقيقة لكل شخص ثم نختار. لنسمع من أمل أولًا.
 M: So you'd call ten customers who left and ask them why. I like that it's cheap. | إذن ستتصلين بعشرة عملاء رحلوا وتسألينهم عن السبب. يعجبني أنها رخيصة.
 M: Tim, you don't think it'll work. What would have to change for you to support it? | تيم، أنت لا تظن أنها ستنجح. ما الذي يجب أن يتغير كي تؤيدها؟
@@ -235,7 +235,7 @@ N: اختم قبل أن تطول الكلمة.
 *I owe|أدين
 *Look after|اعتنوا بـ
 M: I'd planned to slip out quietly at four, so thank you for ruining that. | كنت أنوي أن أتسلل بهدوء في الرابعة، فشكرًا على إفساد ذلك.
-M: What I'll remember is the night the server died and Joan ordered nine pizzas for five people. | ما سأتذكره هو ليلة تعطل الخادم حين طلبت جوان تسع قطع بيتزا لخمسة أشخاص.
+M: What I'll remember is the night the server died and Joan ordered nine pizzas for five people. | ما سأتذكره هو ليلة تعطل الخادم حين طلبت جوان تسع فطائر بيتزا لخمسة أشخاص.
 M: I owe Mehmet every report I've ever finished on time. He knows which ones. | أدين لمِحمِت بكل تقرير أنهيته في موعده. وهو يعرف أيها.
 M: When I started here, I counted the days. This week I've been counting them again, for the opposite reason. | حين بدأت هنا كنت أعد الأيام. وهذا الأسبوع عدت أعدها، للسبب المعاكس.
 M: Look after each other, and please, somebody, water the plant. | اعتنوا ببعضكم، ومن فضلكم ليسقِ أحد النبتة.

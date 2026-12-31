@@ -352,7 +352,7 @@ Elena: Gladly, as long as it's the ninth and not the tenth. I'd like a day in ha
 Samir: The ninth it is. Shall I send you a contract? | في التاسع إذن. هل أرسل إليك عقدًا؟
 Elena: In due course. I'll send you five lines this afternoon. If anything in them looks wrong, tell me by tomorrow noon. | في وقته. سأرسل إليك خمسة أسطر بعد ظهر اليوم. إن بدا فيها خطأ فأخبرني قبل ظهر الغد.
 Samir: And if I don't reply? | وإن لم أرد؟
-Elena: Then I'll ring you. I never take silence for a yes. | سأتصل بك. لا أعد الصمت موافقة أبدًا.
+Elena: Then I'll call you. I never take silence for a yes. | سأتصل بك. لا أعد الصمت موافقة أبدًا.
 Samir: I've been doing this for thirty years, and that question has just saved us both a lawsuit. | أعمل في هذا منذ ثلاثين سنة، وهذا السؤال وفّر علينا نحن الاثنين قضية في المحكمة.
 *So we're agreed.|إذن اتفقنا.
 *It's a habit of mine.|هذه عادة عندي.

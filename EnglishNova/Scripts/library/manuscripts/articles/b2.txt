@@ -130,7 +130,7 @@ A: اكتمل المسار في مايو. ما زالت الشجرة هناك، 
 +passionate|حار ومتحمس
 +including|بما في ذلك
 +turned out|تبيّن
-@r-b2-07|B2|Why Queues Drive Us Mad|لماذا يثير الانتظار في الطابور جنوننا؟|how things work
+@r-b2-07|B2|Why Waiting in Line Drives Us Crazy|لماذا يثير الانتظار في الطابور جنوننا؟|how things work
 P: Passengers at an airport, so a well-known story goes, once complained about the long wait for their bags. The managers hired more staff, and the wait fell to eight minutes. The complaints continued. So the managers moved the arrival gate farther away and sent the bags to the most distant belt. Now people walked for six minutes and waited for two. The complaints stopped.
 A: تقول قصة مشهورة إن مسافرين في أحد المطارات اشتكوا من طول انتظار حقائبهم. وظّف المديرون عمالًا أكثر فانخفض الانتظار إلى ثماني دقائق، واستمرت الشكاوى. فأبعد المديرون بوابة الوصول وأرسلوا الحقائب إلى أبعد سير. صار الناس يمشون ست دقائق وينتظرون دقيقتين، فتوقفت الشكاوى.
 P: Whether or not every detail is accurate, the principle is well established. Time that is empty feels longer than time that is filled. That is why there are mirrors beside elevators and why a restaurant hands you a menu before it has a table. You aren't being served. You are being occupied.
@@ -145,7 +145,7 @@ A: فكر في هذا حين تعلق في المرة القادمة. الأرج
 ?infer|What is the main advantage of a single snake-shaped line?|It feels fair|It looks shorter|It needs less staff|لا يسبقك من جاء بعدك.
 ?word|"The principle is well established" means that it is ____.|accepted by those who study it|written on a sign|impossible to understand|راسخ ومقبول.
 ?infer|Why does the writer say "whether or not every detail is accurate"?|He isn't sure that the story is exact|He invented the story himself|He was at the airport that day|يتحفظ على دقة القصة.
-?detail|What does a mirror beside an elevator do?|It keeps people busy|It makes the lift faster|It saves electricity|يشغل الناس.
+?detail|What does a mirror beside an elevator do?|It keeps people busy|It makes the elevator faster|It saves electricity|يشغل الناس.
 +complained about|اشتكى من
 +accurate|دقيق
 +insult|إهانة

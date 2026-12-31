@@ -31,7 +31,7 @@ M: It was very good. Can I pay, please? | كان لذيذًا جدًا. هل أ�
 @m-a1-03|A1|Introduce Yourself in Class|عرّف بنفسك في الصف|meeting people
 S: أول يوم في صف اللغة، والمعلمة تطلب من كل شخص أن يتكلم نصف دقيقة.
 R: You are a language teacher on the first day. Ask one short question about the learner's family or job after they speak.
-Q: Please tell us about you. Who are you? | حدثنا عن نفسك من فضلك. من أنت؟
+Q: Please tell us about yourself. Who are you? | حدثنا عن نفسك من فضلك. من أنت؟
 N: قل اسمك وبلدك.
 N: قل ماذا تعمل أو ماذا تدرس.
 N: قل شيئًا تحبه ولماذا تتعلم الإنجليزية.

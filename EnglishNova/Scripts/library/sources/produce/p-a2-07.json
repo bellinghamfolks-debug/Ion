@@ -83,9 +83,9 @@
    {
     "kind": "fix",
     "ask": "صحح الجملة",
-    "given": "The lift is out from order.",
+    "given": "The elevator is out from order.",
     "answers": [
-     "The lift is out of order."
+     "The elevator is out of order."
     ],
     "why": "out of order معطل."
    },

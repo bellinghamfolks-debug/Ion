@@ -31,12 +31,11 @@
    {
     "kind": "fix",
     "ask": "صحح الجملة",
-    "given": "The flat what we saw was too dark.",
+    "given": "The apartment what we saw was too dark.",
     "answers": [
-     "The flat that we saw was too dark.",
-     "The flat we saw was too dark.",
-     "The flat which we saw was too dark.",
-     "The apartment we saw was too dark."
+     "The apartment that we saw was too dark.",
+     "The apartment we saw was too dark.",
+     "The apartment which we saw was too dark."
     ],
     "why": "that لا what."
    },

@@ -188,7 +188,7 @@
    {
     "kind": "fill",
     "ask": "أكمل بكلمة واحدة",
-    "given": "When ____ the bank close?",
+    "given": "When ____ the bank usually close?",
     "answers": [
      "does"
     ],

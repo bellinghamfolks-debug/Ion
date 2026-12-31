@@ -109,8 +109,8 @@
     "ar": "فيها لحظة تغير"
    },
    {
-    "test": "none the end / is / give / say",
-    "ar": "لا مضارع ولا the end"
+    "test": "none the end / give / say",
+    "ar": "لا مضارع في السرد ولا the end"
    },
    {
     "test": "self",

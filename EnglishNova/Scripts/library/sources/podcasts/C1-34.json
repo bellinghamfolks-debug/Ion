@@ -18,7 +18,7 @@
    {
     "speaker": "Farid",
     "voice": "young-male",
-    "text": "The member for Duty proposes that I give up the flat, resign, and move home by the end of the month.",
+    "text": "The member for Duty proposes that I give up the apartment, resign, and move home by the end of the month.",
     "ar": "يقترح العضو الممثل للواجب أن أترك الشقة وأستقيل وأعود إلى البيت قبل نهاية الشهر."
    },
    {
@@ -121,7 +121,7 @@
     "q": "What had everyone overlooked?",
     "choices": [
      "asking the father what he wanted",
-     "the price of renting a flat",
+     "the price of renting an apartment",
      "the date of the father's operation"
     ],
     "answer": "asking the father what he wanted",

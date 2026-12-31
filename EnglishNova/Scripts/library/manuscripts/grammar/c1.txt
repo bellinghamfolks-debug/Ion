@@ -23,7 +23,7 @@ E: Under no circumstances should you open this door. | لا تفتح هذا ال
 >re|ابدأها بـ Only when|I realized how late it was when the lights went out.|Only when the lights went out did I realize how late it was.|الانقلاب في الجملة الرئيسية.
 >re|ابدأها بـ No sooner|As soon as I had closed the window, a bird hit it.|No sooner had I closed the window than a bird hit it.|بعد no sooner تأتي than.
 >fix|صحح الجملة|Rarely the committee agrees on anything.|Rarely does the committee agree on anything.|does تأخذ s من الفعل.
->fill|أكمل بكلمة واحدة|Little ____ they know that the cameras were on.|did|تعبير ثابت: ما كانوا يعلمون.
+>fill|أكمل بكلمة واحدة|Little ____ they know that the cameras were on.|did / do|تعبير ثابت: ما كانوا يعلمون.
 >re|أعد كتابتها بأسلوب عادي وابدأ بـ I had|Seldom had I met anyone so patient.|I had seldom met anyone so patient.|ترجع العبارة إلى وسط الجملة.
 >fix|صحح الجملة|No sooner had he arrived when he started complaining.|No sooner had he arrived than he started complaining.|than مع no sooner، وwhen مع hardly.
 >tr|ترجم وابدأ بـ Never before: لم يحضر هذا العدد من الناس من قبل قط.||Never before have so many people attended. / Never before have so many people come. / Never before had so many people attended. / Never before have this many people attended.|ينقلب have مع الفاعل.

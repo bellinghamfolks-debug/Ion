@@ -88,9 +88,12 @@
    },
    {
     "kind": "tr",
-    "ask": "ترجم بكلمة واحدة للصفة: كان الاختبار سهلًا جدًا جدًا",
+    "ask": "ترجم بلا very: كان الاختبار سهلًا جدًا جدًا",
     "given": "",
     "answers": [
+     "The test was extremely easy.",
+     "The exam was extremely easy.",
+     "The test was incredibly easy.",
      "The test was a piece of cake.",
      "The test was effortless.",
      "The test was simple.",

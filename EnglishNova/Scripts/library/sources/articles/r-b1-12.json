@@ -10,7 +10,7 @@
     "ar": "لا يُسمح للإعلانات بالكذب، في معظم البلدان على الأقل. لذلك لا تكذب الإعلانات الذكية، بل تساعدك على أن تكذب على نفسك. إليك ثلاثة أمثلة من مطبخي."
    },
    {
-    "text": "The first is on a box of biscuits: \"Now with 30% less sugar.\" Less than what? In small letters it says \"than our previous recipe,\" which was mostly sugar. A smaller number is not always a small number.",
+    "text": "The first is on a box of cookies: \"Now with 30% less sugar.\" Less than what? In small letters it says \"than our previous recipe,\" which was mostly sugar. A smaller number is not always a small number.",
     "ar": "الأول على علبة بسكويت: «الآن بسكر أقل بنسبة 30%». أقل من ماذا؟ مكتوب بحروف صغيرة «من وصفتنا السابقة»، التي كان معظمها سكرًا. الرقم الأصغر ليس دائمًا رقمًا صغيرًا."
    },
    {
@@ -22,7 +22,7 @@
     "ar": "والثالث هو المفضل عندي. مقلاة تعد بأن تدوم «حتى عشر سنوات». المقلاة التي تنكسر بعد أسبوع تفي بهذا الوعد أيضًا! فعبارة up to تعني «لا أكثر من»، ولا تقول شيئًا عن أقل ما ستحصل عليه."
    },
    {
-    "text": "I still buy the biscuits. But before I believe a sentence on a box, I ask it two short questions: compared with what, and who else could say the same?",
+    "text": "I still buy the cookies. But before I believe a sentence on a box, I ask it two short questions: compared with what, and who else could say the same?",
     "ar": "ما زلت أشتري البسكويت. لكن قبل أن أصدق جملة على علبة أسألها سؤالين قصيرين: مقارنة بماذا؟ ومن غيرك يستطيع أن يقول الشيء نفسه؟"
    }
   ],
@@ -65,7 +65,7 @@
     "choices": [
      "true sentences can still mislead",
      "all advertisements lie",
-     "biscuits should be banned"
+     "cookies should be banned"
     ],
     "answer": "true sentences can still mislead",
     "why": "الجملة الصحيحة قد تضلل.",

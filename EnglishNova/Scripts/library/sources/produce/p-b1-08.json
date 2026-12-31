@@ -43,7 +43,8 @@
     "ask": "أكمل بكلمة واحدة",
     "given": "We're saving ____ for a new roof.",
     "answers": [
-     "up"
+     "up",
+     "money"
     ],
     "why": "ندخر لهدف: save up for."
    },

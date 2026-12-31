@@ -30,7 +30,7 @@
 >fill|أكمل بصيغة cry|Why is the baby ____?|crying|يحدث الآن.
 >tr|ترجم: من هذا الرجل الذي في الصورة؟ بخمس كلمات أو ست||Who is the man in the picture? / Who's the man in the picture? / Who is that man in the picture? / Who's that man in the picture? / Who is this man in the picture? / Who is the man in the photo?|لا حاجة إلى who مرة ثانية.
 >re|اجمعهما بـ and|My son is six. My daughter is nine.|My son is six and my daughter is nine. / My son is six, and my daughter is nine.|وصل جملتين.
->say|قدّم زوجتك أو زوجك سارة إلى ضيف. ابدأ بـ This is||This is my wife, Sara. / This is Sara, my wife. / This is my husband, Sara. / This is Sara.|this is للتقديم.
+>say|قدّم أختك سارة إلى ضيف. ابدأ بـ This is||This is my sister, Sara. / This is my sister Sara. / This is Sara, my sister. / This is Sara.|this is للتقديم.
 >fix|صحح السؤال|Where your brother lives?|Where does your brother live?|does ثم أصل الفعل.
 >fill|أكمل بكلمة واحدة|They have a dog. ____ name is Max.|Its / His|its للحيوان، وhis شائعة مع حيوان البيت.
 >tr|ترجم: ليس عندي إخوة.||I don't have any brothers. / I don't have brothers. / I have no brothers. / I don't have any siblings. / I don't have any brothers or sisters.|نفي have بـ don't.
@@ -74,7 +74,7 @@
 >tr|ترجم: هل يمكنني أن أمشي إلى هناك؟||Can I walk there?|there بلا to.
 >re|اسأل عن المكان بـ Where|The bus stop is behind the hospital.|Where is the bus stop? / Where's the bus stop?|سؤال عن المكان.
 >say|سألك سائح عن الفندق، وأنت لست من هنا||Sorry, I'm not from here. / I'm sorry, I'm not from here. / Sorry, I don't know. I'm not from here. / Sorry, I'm not from around here. / I'm not from here, sorry.|جواب صادق ومهذب.
->fill|أكمل بكلمة واحدة|Take the ____ door on the left. (1, 2, ...)|second|الثاني ترتيبًا.
+>fill|أكمل بكلمة واحدة: الباب رقم 2|Take the ____ door on the left.|second|الثاني ترتيبًا.
 >fix|صحح الجملة|There is no a bank here.|There is no bank here. / There isn't a bank here.|no تكفي بلا a.
 >tr|ترجم: إنه على بعد خمس دقائق.||It's five minutes away. / It is five minutes away. / It's five minutes from here.|away للمسافة.
 >re|اجمعهما بـ next to|The café is here. The library is beside it.|The café is next to the library. / The library is next to the café.|next to بجانب.
@@ -125,7 +125,7 @@
 >fix|صحح الجملة|The staff was very friendly and helped us with the baggages.|The staff was very friendly and helped us with the baggage. / The staff were very friendly and helped us with the baggage. / The staff was very friendly and helped us with the bags. / The staff was very friendly and helped us with our bags.|baggage لا تُجمع.
 >say|دفعوا منك ليلتين وأنت بقيت ليلة. صحح لهم||Sorry, I only stayed one night. / I'm sorry, but I only stayed one night. / Excuse me, I only stayed one night. / I think there's a mistake. I only stayed one night. / There's a mistake. I only stayed one night. / I only stayed one night.|حقيقة بلا غضب.
 @p-a2-02|A2|At the doctor's|عند الطبيب
->say|سألك الطبيب: What seems to be the problem? عندك صداع منذ يومين||I've had a headache for two days. / I have had a headache for two days. / I have a headache. It started two days ago. / I've had a headache since two days ago.|مدة مع for.
+>say|سألك الطبيب: What seems to be the problem? عندك صداع منذ يومين||I've had a headache for two days. / I have had a headache for two days. / I have a headache. It started two days ago.|مدة مع for.
 >tr|ترجم: يؤلمني ظهري حين أنحني.||My back hurts when I bend. / My back hurts when I bend down. / My back hurts when I bend over.|العضو هو الفاعل.
 >fix|صحح الجملة|I feel sick since yesterday.|I have felt sick since yesterday. / I've felt sick since yesterday. / I've been sick since yesterday. / I have been sick since yesterday. / I've been feeling sick since yesterday.|بدأ في الماضي ومستمر.
 >fill|أكمل بكلمة واحدة|Take this medicine twice a ____.|day|مرتين في اليوم.
@@ -237,7 +237,7 @@
 >fill|أكمل بصيغة lose|I think I've ____ my wallet.|lost|التصريف الثالث.
 >tr|ترجم: هل يمكن إصلاحه؟||Can it be fixed? / Can it be repaired?|مبني للمجهول.
 >say|انسكب عصيرك على معطف شخص. اعتذر واعرض أن تدفع||I'm so sorry! Let me pay for the cleaning. / I'm so sorry. Let me pay for the cleaning. / I'm so sorry! I'll pay for the cleaning. / I'm so sorry. I'll pay for the cleaning. / I'm really sorry. Let me pay for the cleaning.|اعتذار ثم حل.
->fix|صحح الجملة|The lift is out from order.|The lift is out of order.|out of order معطل.
+>fix|صحح الجملة|The elevator is out from order.|The elevator is out of order.|out of order معطل.
 >fill|أكمل بكلمة واحدة|Have you tried turning it off and ____ again?|on|أطفئه وشغله.
 >re|عبّر عن الاستمرار بـ keeps|The alarm rings again and again.|The alarm keeps ringing.|keep ثم ing.
 >tr|ترجم: انقطعت الكهرباء ونحن نأكل.||The power went out while we were eating. / The power went out when we were eating. / The electricity went out while we were eating. / The lights went out while we were eating.|حدث فوق خلفية.

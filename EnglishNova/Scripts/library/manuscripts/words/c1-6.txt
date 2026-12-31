@@ -17,12 +17,12 @@ for want of a better word|phrase|لعدم وجود كلمة أنسب|a coach, fo
 from scratch|phrase|من الصفر|start from scratch|يبدأ من الصفر|The file was lost, so we had to start from scratch.|ضاع الملف فاضطررنا إلى أن نبدأ من الصفر.
 get a word in edgewise|phrase|يجد فرصة للكلام وسط ثرثار|I couldn't get a word in edgewise|لم أجد فرصة لأتكلم|When my two aunts meet, nobody can get a word in edgewise.|حين تلتقي خالتاي لا يجد أحد فرصة للكلام.
 get off on the wrong foot|phrase|يبدأ العلاقة بداية سيئة|we got off on the wrong foot|بدأنا بداية سيئة|We got off on the wrong foot, but now he's my best friend.|بدأنا بداية سيئة، لكنه الآن أعز أصدقائي.
-get the wrong end of the stick|phrase|يفهم الأمر بالمقلوب|you've got the wrong end of the stick|فهمت الأمر بالمقلوب|He got the wrong end of the stick and thought we were divorcing.|فهم الأمر بالمقلوب وظن أننا سنتطلق.
+get the wrong end of the stick|phrase|يفهم الأمر بالمقلوب|you've got the wrong end of the stick|فهمت الأمر بالمقلوب|He got the wrong end of the stick and thought we were divorcing.|فهم الأمر بالمقلوب وظن أننا سننفصل بالطلاق.
 get your act together|phrase|ينظم نفسه ويجدّ|time to get your act together|حان وقت أن تنظم نفسك|If the airline doesn't get its act together, I'll take the train.|إن لم تنظم شركة الطيران نفسها فسآخذ القطار.
 give the benefit of the doubt|phrase|يحسن الظن به ما لم يثبت العكس|give him the benefit of the doubt|أحسن الظن به|Maybe his phone died; let's give him the benefit of the doubt.|ربما نفد شحن هاتفه، فلنحسن الظن به.
 go against the grain|phrase|يخالف الطبع أو المألوف|it goes against the grain|هذا يخالف طبعي|It goes against the grain for me to throw food away.|يخالف طبعي أن أرمي الطعام.
 go down in history|phrase|يدخل التاريخ|go down in history as|يدخل التاريخ بوصفه|That match will go down in history as the coldest ever played.|ستدخل تلك المباراة التاريخ بوصفها أبرد مباراة لُعبت.
-go round in circles|phrase|يدور في حلقة دون تقدم|we're going round in circles|نحن ندور في حلقة|Let's stop here, because we're only going round in circles.|لنتوقف هنا، فنحن ندور في حلقة لا أكثر.
+go around in circles|phrase|يدور في حلقة دون تقدم|we're going around in circles|نحن ندور في حلقة|Let's stop here, because we're only going around in circles.|لنتوقف هنا، فنحن ندور في حلقة لا أكثر.
 go to great lengths|phrase|يبذل كل ما في وسعه|go to great lengths to hide it|يبذل كل جهده ليخفيه|She went to great lengths to find us a halal restaurant.|بذلت كل ما في وسعها لتجد لنا مطعمًا حلالًا.
 go without saying|phrase|أمر بديهي|it goes without saying that|من البديهي أن|It goes without saying that your dog is welcome too.|من البديهي أن كلبك مرحب به أيضًا.
 grasp the nettle|phrase|يواجه المشكلة بشجاعة|it's time to grasp the nettle|حان وقت المواجهة|Someone has to grasp the nettle and tell him he can't sing.|لا بد أن يواجه أحدنا الأمر ويخبره أنه لا يجيد الغناء.
@@ -46,15 +46,15 @@ in limbo|phrase|معلّق بلا حسم|leave us in limbo|يتركنا معلّ
 in the balance|phrase|غير محسوم بعد|hang in the balance|يبقى غير محسوم|The future of the museum still hangs in the balance.|ما زال مستقبل المتحف غير محسوم.
 in the dark about|phrase|يجهل ما يجري|keep us in the dark about it|يبقينا جاهلين بالأمر|We were kept in the dark about the changes until Friday.|أُبقينا جاهلين بالتغييرات حتى يوم الجمعة.
 in the heat of the moment|phrase|في لحظة انفعال|said in the heat of the moment|قيل في لحظة انفعال|Forgive him; it was said in the heat of the moment.|سامحه، فقد قيل ذلك في لحظة انفعال.
-in the light of|phrase|في ضوء|in the light of new evidence|في ضوء أدلة جديدة|In the light of what we know now, the decision was wrong.|في ضوء ما نعرفه الآن كان القرار خاطئًا.
+in light of|phrase|في ضوء|in light of new evidence|في ضوء أدلة جديدة|In light of what we know now, the decision was wrong.|في ضوء ما نعرفه الآن كان القرار خاطئًا.
 in the wake of|phrase|في أعقاب|in the wake of the storm|في أعقاب العاصفة|New rules were introduced in the wake of the accident.|وُضعت قواعد جديدة في أعقاب الحادث.
 in vain|phrase|سدى بلا طائل|try in vain to|يحاول سدى أن|We tried in vain to wake the night porter.|حاولنا سدى أن نوقظ حارس الليل.
 jump on the bandwagon|phrase|يركب الموجة|everyone jumped on the bandwagon|ركب الجميع الموجة|Once one café offered free refills, others jumped on the bandwagon.|حالما قدّم مقهى إعادة ملء مجانية ركبت المقاهي الأخرى الموجة.
 keep a low profile|phrase|يتجنب لفت الأنظار|keep a low profile for a while|يبتعد عن الأنظار مدة|After the scandal, he kept a low profile in the countryside.|ابتعد عن الأنظار في الريف بعد الفضيحة.
-keep at bay|phrase|يبقيه بعيدًا فلا يؤذيه|keep the cold at bay|يدفع البرد عنه|A wool blanket kept the cold at bay.|أبقت بطانية صوفية البرد بعيدًا عنا طوال الليل.
+keep at bay|phrase|يبقيه بعيدًا فلا يؤذيه|keep the cold at bay|يدفع البرد عنه|A wool blanket kept the cold at bay all night.|أبقت بطانية صوفية البرد بعيدًا عنا طوال الليل.
 keep tabs on|phrase|يراقب باستمرار|keep tabs on spending|يراقب الإنفاق باستمرار|This app helps me keep tabs on my spending.|يساعدني هذا التطبيق على مراقبة إنفاقي باستمرار.
 keep your options open|phrase|يبقي خياراته مفتوحة|I'd rather keep my options open|أفضل أن أبقي خياراتي مفتوحة|Don't sign yet; keep your options open until June.|لا توقّع بعد، أبقِ خياراتك مفتوحة حتى يونيو.
-last but not least|phrase|وأخيرًا وليس آخرًا|and last but not least|وأخيرًا وليس آخرًا أيضًا|Last but not least, let's thank the people who washed up.|وأخيرًا وليس آخرًا لنشكر من غسلوا الصحون.
+last but not least|phrase|وأخيرًا وليس آخرًا|and last but not least|وأخيرًا وليس آخرًا أيضًا|Last but not least, let's thank the people who washed the dishes.|وأخيرًا وليس آخرًا لنشكر من غسلوا الصحون.
 leave a lot to be desired|phrase|فيه الكثير من النقص|the service leaves a lot to be desired|الخدمة فيها كثير من النقص|His spelling leaves a lot to be desired, but his ideas don't.|إملاؤه فيه كثير من النقص، أما أفكاره فلا.
 leave no stone unturned|phrase|لا يدخر وسيلة في البحث|the police left no stone unturned|لم تدخر الشرطة وسيلة|They left no stone unturned in their search for a cure.|لم يدخروا وسيلة في بحثهم عن علاج.
 let sleeping dogs lie|phrase|لا توقظ الفتنة النائمة|better to let sleeping dogs lie|من الأفضل ألا توقظ الفتنة|I didn't mention the debt; it's best to let sleeping dogs lie.|لم أذكر الدَّين، فالأفضل ألا نوقظ الفتنة النائمة.
@@ -69,7 +69,7 @@ no strings attached|phrase|بلا شروط خفية|a loan with no strings attac
 not to mention|phrase|ناهيك عن|not to mention the cost|ناهيك عن التكلفة|The noise is awful, not to mention the smell.|الضجيج فظيع، ناهيك عن الرائحة.
 nothing short of|phrase|لا يقل عن كونه|nothing short of a miracle|لا يقل عن معجزة|Her recovery has been nothing short of astonishing.|كان تعافيها مذهلًا بكل معنى الكلمة.
 of your own accord|phrase|من تلقاء نفسه|leave of his own accord|يرحل من تلقاء نفسه|The door opened of its own accord, or so it seemed.|انفتح الباب من تلقاء نفسه، أو هكذا بدا.
-off the beaten track|phrase|بعيد عن الأماكن المطروقة|a village off the beaten track|قرية بعيدة عن الطرق المطروقة|We prefer small inns that are off the beaten track.|نفضل النُزُل الصغيرة البعيدة عن الأماكن المطروقة.
+off the beaten path|phrase|بعيد عن الأماكن المطروقة|a village off the beaten path|قرية بعيدة عن الطرق المطروقة|We prefer small inns that are off the beaten path.|نفضل النُزُل الصغيرة البعيدة عن الأماكن المطروقة.
 off the record|phrase|ليس للنشر|speak off the record|يتكلم كلامًا ليس للنشر|Off the record, the minister admits that the plan won't work.|يعترف الوزير في كلام ليس للنشر بأن الخطة لن تنجح.
 on a par with|phrase|في مستوى واحد مع|on a par with the best|في مستوى الأفضل|Her cooking is on a par with any restaurant's.|طبخها في مستوى أي مطعم.
 on a shoestring|phrase|بميزانية ضئيلة|travel on a shoestring|يسافر بميزانية ضئيلة|They made the film on a shoestring in eleven days.|صنعوا الفيلم بميزانية ضئيلة في أحد عشر يومًا.

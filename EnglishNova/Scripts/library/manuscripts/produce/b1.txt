@@ -43,7 +43,7 @@
 @p-b1-03|B1|Neighbors and renting|الجيران والإيجار
 >tr|ترجم: هل الفواتير مشمولة في الإيجار؟||Are bills included in the rent? / Are the bills included in the rent? / Are utilities included in the rent? / Are the utilities included in the rent?|أول سؤال قبل التوقيع.
 >say|اتصل بالمالك: السخان يسرّب الماء منذ أمس||The water heater has been leaking since yesterday. / Hello, the water heater has been leaking since yesterday. / Hi, the water heater has been leaking since yesterday. / The heater has been leaking since yesterday.|بدأ أمس ومستمر.
->fix|صحح الجملة|The flat what we saw was too dark.|The flat that we saw was too dark. / The flat we saw was too dark. / The flat which we saw was too dark. / The apartment we saw was too dark.|that لا what.
+>fix|صحح الجملة|The apartment what we saw was too dark.|The apartment that we saw was too dark. / The apartment we saw was too dark. / The apartment which we saw was too dark.|that لا what.
 >re|أعد كتابتها بـ allowed|You can't smoke in the building.|You're not allowed to smoke in the building. / You aren't allowed to smoke in the building. / You are not allowed to smoke in the building. / Smoking isn't allowed in the building. / Smoking is not allowed in the building.|بعد allowed تأتي to.
 >fill|أكمل بكلمة واحدة|We pay one month's rent in ____.|advance|مقدمًا: in advance.
 >tr|ترجم: جيراننا الجدد أهدأ بكثير من السابقين.||Our new neighbors are much quieter than the old ones. / Our new neighbors are a lot quieter than the old ones. / Our new neighbors are much quieter than the previous ones. / Our new neighbors are much quieter than the last ones.|much قبل صفة المقارنة.
@@ -149,7 +149,7 @@
 >tr|ترجم: لا أستطيع أن أتحمل تكلفة ذلك.||I can't afford it. / I can't afford that. / I cannot afford it.|afford بلا تعقيد.
 >fix|صحح الجملة|I borrowed him twenty dollars.|I lent him twenty dollars.|lend تعطي وborrow تأخذ.
 >say|في فاتورتك مبلغ لا تعرفه. اسأل البنك عنه||I don't recognize this charge. / There's a charge I don't recognize. / I don't recognize this payment. / There is a charge I don't recognize. / What is this charge for? / What's this charge for?|charge مبلغ خُصم.
->fill|أكمل بكلمة واحدة|We're saving ____ for a new roof.|up|ندخر لهدف: save up for.
+>fill|أكمل بكلمة واحدة|We're saving ____ for a new roof.|up / money|ندخر لهدف: save up for.
 >re|قلها بـ worth|You should see it. The price is fair.|It's worth seeing. / It's worth the price. / It is worth seeing. / It's worth the money. / It is worth the price.|worth ثم ing أو اسم.
 >tr|ترجم: أنفق أكثر مما أكسب.||I spend more than I earn. / I spend more than I make.|earn أو make للدخل.
 >fix|صحح الجملة|She spends a lot of money for shoes.|She spends a lot of money on shoes.|يأتي on بعد spend.

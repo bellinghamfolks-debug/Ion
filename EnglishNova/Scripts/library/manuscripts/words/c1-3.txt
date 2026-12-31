@@ -74,7 +74,7 @@ optimum|adjective|أمثل|the optimum temperature|درجة الحرارة ال�
 ordeal|noun|محنة قاسية|survive the ordeal|ينجو من المحنة|After their ordeal at sea, they asked only for tea.|بعد محنتهم في البحر لم يطلبوا سوى الشاي.
 orthodox|adjective|تقليدي متمسك بالسائد|an orthodox method|طريقة تقليدية|Her methods are hardly orthodox, but her patients recover.|لا تكاد طرقها تكون تقليدية، لكن مرضاها يتعافون.
 ostensibly|adverb|في الظاهر|ostensibly to help|للمساعدة في الظاهر|He came ostensibly to help, but he only wanted to look around.|جاء للمساعدة في الظاهر، لكنه أراد فقط أن يتفقد المكان.
-ostentatious|adjective|متباهٍ بالثراء|an ostentatious ring|خاتم مفرط التباهي|She found gold taps rather ostentatious.|رأت في الصنابير الذهبية تباهيًا بالثراء.
+ostentatious|adjective|متباهٍ بالثراء|an ostentatious ring|خاتم مفرط التباهي|She found gold faucets rather ostentatious.|رأت في الصنابير الذهبية تباهيًا بالثراء.
 ostracize|verb|ينبذ من الجماعة|be ostracized by|ينبذه|He was ostracized by the village for speaking to the press.|نبذته القرية لأنه تكلم مع الصحافة.
 oust|verb|يطيح به من منصبه|oust the chairman|يطيح برئيس المجلس|Shareholders voted to oust the chairman.|صوّت المساهمون على الإطاحة برئيس المجلس.
 outweigh|verb|يرجح على|outweigh the risks|يفوق المخاطر|For most patients, the benefits outweigh the risks.|عند معظم المرضى تفوق الفوائد المخاطر.
@@ -191,4 +191,4 @@ replenish|verb|يعيد ملء|replenish supplies|يجدد المؤن|They stopp
 reprehensible|adjective|مذموم مستهجن|morally reprehensible|مذموم أخلاقيًا|Reading her diary aloud was morally reprehensible.|كانت قراءة يومياتها بصوت مسموع عملًا مذمومًا أخلاقيًا.
 repress|verb|يكبت|repress his anger|يكبت غضبه|He'd repressed his anger so long that he no longer noticed it.|كبت غضبه طويلًا حتى لم يعد ينتبه إليه.
 reprimand|verb|يوبّخ رسميًا|be reprimanded for lateness|يُوبَّخ على تأخره|The officer was reprimanded for sleeping on duty.|وُبّخ الضابط لنومه أثناء الخدمة.
-reproach|noun|عتاب ولوم|beyond reproach|فوق كل لوم|As a treasurer, his honesty was beyond reproach.|كانت أمانته أمين صندوق فوق كل لوم.
+reproach|noun|عتاب ولوم|beyond reproach|فوق كل لوم|Even his rivals agreed that his honesty was beyond reproach.|حتى منافسوه اتفقوا على أن أمانته فوق كل لوم.

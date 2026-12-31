@@ -10,7 +10,7 @@
     "ar": "كل خميس في الواحدة تظهر طاولة طويلة أمام مكتب البريد القديم في بلدتنا. عليها عشرون كرسيًا. لا قائمة طعام ولا سعر ولا مضيف. والقاعدة الوحيدة مكتوبة على بطاقة: لا تجلس بجانب شخص تعرفه."
    },
    {
-    "text": "I found the idea ridiculous, so of course I went. On my left was a man who repairs church organs. On my right was a teenager who had come by mistake and was too polite to leave. We shared my rice and his crisps. After ten minutes of weather, the organ man asked the boy what he was afraid of, and the boy, to everyone's surprise, told him.",
+    "text": "I found the idea ridiculous, so of course I went. On my left was a man who repairs church organs. On my right was a teenager who had come by mistake and was too polite to leave. We shared my rice and his potato chips. After ten minutes of weather, the organ man asked the boy what he was afraid of, and the boy, to everyone's surprise, told him.",
     "ar": "وجدت الفكرة سخيفة، فذهبت طبعًا. كان على يساري رجل يصلح آلات الأرغن في الكنائس، وعلى يميني مراهق جاء بالخطأ ومنعه أدبه من المغادرة. تقاسمنا أرزي ورقائقه. وبعد عشر دقائق عن الطقس سأل رجل الأرغن الفتى ممَّ يخاف، فأخبره الفتى، وفاجأنا جميعًا."
    },
    {
@@ -59,11 +59,11 @@
    {
     "q": "What did the teenager bring?",
     "choices": [
-     "Crisps",
-     "Rice",
+     "Potato chips",
+     "A bowl of rice",
      "A card"
     ],
-    "answer": "Crisps",
+    "answer": "Potato chips",
     "why": "تقاسمنا أرزي ورقائقه.",
     "kind": "detail"
    },

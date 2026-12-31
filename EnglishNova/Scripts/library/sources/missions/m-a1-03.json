@@ -48,7 +48,7 @@
   "situation": "أول يوم في صف اللغة، والمعلمة تطلب من كل شخص أن يتكلم نصف دقيقة.",
   "role": "You are a language teacher on the first day. Ask one short question about the learner's family or job after they speak.",
   "opening": {
-   "en": "Please tell us about you. Who are you?",
+   "en": "Please tell us about yourself. Who are you?",
    "ar": "حدثنا عن نفسك من فضلك. من أنت؟"
   }
  },

@@ -50,7 +50,7 @@ Vale: May I? Play me the last two seconds again. Not the bell. The tail. | هل 
 Vale: That isn't a street, and it isn't a building. There's nothing for the sound to come back from. Whatever that is, it's standing in the open, next to water. | ليس هذا شارعًا ولا مبنى. لا شيء يرتد عنه الصوت. أيًا كان هذا فهو قائم في العراء بجانب الماء.
 Lina: But the harbor wall would send it back. We'd hear an echo. | لكن جدار الميناء كان سيرده. كنا سنسمع صدى.
 Vale: Then it's on the far side of the harbor wall, isn't it? | فهو إذن على الجانب البعيد من جدار الميناء، أليس كذلك؟
-Lina: I rang Ben from the corridor. I'm afraid I shouted, and eleven documentary makers came out to listen. | اتصلت ببن من الممر. ويؤسفني أنني صرخت، فخرج أحد عشر صانع أفلام ليستمعوا.
+Lina: I called Ben from the corridor. I'm afraid I shouted, and eleven documentary makers came out to listen. | اتصلت ببن من الممر. ويؤسفني أنني صرخت، فخرج أحد عشر صانع أفلام ليستمعوا.
 Lina: "It isn't in the town," I told him. "It never was. Ben, it's coming from the sea." | قلت له: «ليس في البلدة، ولم يكن فيها قط. بن، إنه يأتي من البحر».
 Lina: There was such a long pause that I thought the line had gone dead. | ساد صمت طويل حتى ظننت أن الخط انقطع.
 Lina: Then he said, very quietly, "There's nothing out there but the light." | ثم قال بصوت خافت جدًا: «لا يوجد هناك شيء سوى المنارة».
@@ -148,7 +148,7 @@ Lina: He said that it would be true to her character. | قال إنه سيكون
 Mrs. Reed: Walter Crane never told a lie about me, either. He merely let people hear something that hadn't happened. | ووالتر كرين أيضًا لم يقل كذبة عني قط. ترك الناس فقط يسمعون شيئًا لم يحدث.
 Narrator: Lina bent down, took off her shoe, and handed him a small card with gold letters. | انحنت لينا وخلعت حذاءها وناولته بطاقة صغيرة بحروف ذهبية.
 Ben: What am I to do with this? | ماذا أفعل بهذه؟
-Lina: Whatever you like. I'm going to ring him and say no, and I'd like to be standing next to you when I do it. | ما تشاء. سأتصل به وأقول لا، وأود أن أكون واقفة بجانبك حين أفعل.
+Lina: Whatever you like. I'm going to call him and say no, and I'd like to be standing next to you when I do it. | ما تشاء. سأتصل به وأقول لا، وأود أن أكون واقفة بجانبك حين أفعل.
 Narrator: The call was short. Mr. Carver was gracious, and a little sad for her, and he told her that somebody else would do it if she didn't. | كانت المكالمة قصيرة. كان السيد كارفر لطيفًا وحزينًا قليلًا من أجلها، وقال لها إن غيرها سيفعل ذلك إن لم تفعله هي.
 Lina: Then it will be somebody else. | إذن سيكون غيري.
 Ben: Good. That's settled. Now, there is a perfectly real person ringing a bell on that rock, and the forecast for the morning is fog. | جيد. انتهى الأمر. والآن هناك شخص حقيقي تمامًا يدق جرسًا على تلك الصخرة، والتوقعات تقول إن الصباح ضباب.
@@ -222,7 +222,7 @@ Narrator: She wiped her hands, reached up to a shelf, and set a flat tin box in 
 Ruth: She made one more tape. It isn't an apology, and it isn't very nice. She said you'd know that it was really her. | سجلت شريطًا آخر. ليس اعتذارًا وليس لطيفًا جدًا. قالت إنك ستعرف أنها هي حقًا.
 ?Who is Ruth?|a girl Ellen raised as her own|Ellen's younger sister|a scientist who knew Ellen briefly|ماتت أمها فربتها إلين.
 ?Why did the brother and sister lose touch?|Each believed the other didn't care.|They had quarreled about money.|The post office lost their letters.|ظن كل منهما أن الآخر غاضب أو ناسٍ.
-?What kept Ruth from introducing herself?|the way a newcomer was treated|the bad weather that autumn|a promise she had made to Crane|سمعت ما قيل للينا في الاجتماع.
+?What kept Ruth from introducing herself?|the way a newcomer was treated|the bad weather that fall|a promise she had made to Crane|سمعت ما قيل للينا في الاجتماع.
 +brought me up|ربّاني
 +hardly|بالكاد
 +figured|خمّن
@@ -247,7 +247,7 @@ Narrator: In the old music room, a dozen people had stopped pretending not to cr
 Mrs. Reed: She's still got a minute left. What on earth is she going to do with it? | ما زالت لديها دقيقة. ماذا عساها أن تفعل بها؟
 Omar: Knowing Lina, absolutely nothing. | أعرف لينا: لا شيء على الإطلاق.
 Lina: I was told to fill five minutes. I'm going to give the last one back. Open a window, wherever you are, and tell me afterwards what was there. | طُلب مني أن أملأ خمس دقائق. وسأعيد إليكم الأخيرة. افتحوا نافذة أينما كنتم، وأخبروني بعدها بما كان هناك.
-Narrator: Up and down Mill Road, the windows opened. A tap dripped. Somebody's toast was burning. | على طول شارع ميل فُتحت النوافذ. قطر صنبور. وكان خبز أحدهم يحترق.
+Narrator: Up and down Mill Road, the windows opened. A faucet dripped. Somebody's toast was burning. | على طول شارع ميل فُتحت النوافذ. قطر صنبور. وكان خبز أحدهم يحترق.
 Ruth: That's mine. | هذا خبزي.
 Ben: Leave it. Listen. | اتركيه. استمعي.
 Narrator: And because it was Tuesday, and ten past six, he took the rope in one hand and hers in the other. | ولأنه كان الثلاثاء، والساعة السادسة وعشر دقائق، أمسك الحبل بيد ويدها بالأخرى.

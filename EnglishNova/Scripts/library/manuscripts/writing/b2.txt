@@ -42,9 +42,9 @@ G: The purpose of this report is to explain the fall in membership since January
 G: Findings
 G: It was found that price was not the main reason. The majority of those who left mentioned crowding between six and eight in the evening, when waiting times reached twenty minutes. A smaller group had stopped after an injury and had not been contacted by the club.
 G: Recommendations
-G: It is recommended that a cheaper off-peak membership be offered, so that some members move to quieter hours. It is also recommended that a trainer phone anyone who has been absent for three weeks. Both measures can begin next month without new equipment.
+G: It is recommended that a cheaper off-peak membership be offered, so that some members move to quieter hours. It is also recommended that a trainer call anyone who has been absent for three weeks. Both measures can begin next month without new equipment.
 B: I think members left because the club is not good. Many people told me it is crowded. Also some people had injuries. The club should be better and should do something about the crowding and be nice to the members.
-D: «should do something» لا يمكن تنفيذها يوم الأحد. «a trainer phone anyone absent for three weeks» يمكن.
+D: «should do something» لا يمكن تنفيذها يوم الأحد. «a trainer call anyone absent for three weeks» يمكن.
 D: مصدر المعلومات، 120 عضوًا وسجلات الدخول، يجعل النتائج موثوقة.
 D: لكل نتيجة توصية تقابلها، بالترتيب نفسه.
 >re|حولها إلى صيغة تقرير وابدأ بـ It was found that|Most customers prefer cash.|It was found that most customers prefer cash. / It was found that most customers preferred cash.|لغة محايدة.
@@ -240,8 +240,8 @@ G: I propose that our team work from home on Mondays and Wednesdays, beginning w
 G: The main benefit would be quiet time. Our last survey showed that writing a single report takes four hours in the office, of which almost ninety minutes are lost to interruptions. The change would also free eleven desks, which the sales team has been asking for since spring.
 G: You may be concerned that customers will wait longer. Calls would be sent to our laptops, and two people would remain in the office every day. If the average answer time rose above one minute, we would stop the trial that same week.
 G: In December I would send you three figures: reports completed, answer time, and sick days. You could then decide on evidence rather than on my enthusiasm.
-B: I think it would be great if we could work from home. Everyone wants this. It is more comfortable and we save time and petrol. Many companies do this now. Please think about it. Thank you.
-D: comfortable وsave petrol فوائد للموظف. المديرة تسأل: ماذا يكسب العمل؟
+B: I think it would be great if we could work from home. Everyone wants this. It is more comfortable and we save time and gas. Many companies do this now. Please think about it. Thank you.
+D: comfortable وsave gas فوائد للموظف. المديرة تسأل: ماذا يكسب العمل؟
 D: الجيد يقول مخاوفها قبل أن تقولها، ويضع شرط الإيقاف بنفسه.
 D: تجربة ثلاثة أشهر قرار صغير، والموافقة على القرار الصغير أسهل.
 >re|ابدأها بـ I propose that|Let's meet once a month.|I propose that we meet once a month.|الفعل في أصله.
@@ -294,7 +294,7 @@ O: قارن: ماذا تغير غير الكلمات؟
 *In the meantime|وحتى ذلك الحين
 *Should you require|إذا احتجتم إلى
 G: To a colleague:
-G: Hey Omar, heads up: the Lisbon boxes are stuck at the port and won't get here till Thursday. Can you ring the driver and cancel tomorrow? I'll deal with the customer. Thanks!
+G: Hey Omar, heads up: the Lisbon boxes are stuck at the port and won't get here till Thursday. Can you call the driver and cancel tomorrow? I'll deal with the customer. Thanks!
 G: To the customer:
 G: Dear Ms. Almeida,
 G: We regret to inform you that your order, expected on Monday, has been held at the port and will now arrive on Thursday, 9 October. The contents are not affected.
@@ -332,7 +332,7 @@ B: I am writing this message in order to inform all of you about the fact that o
 D: due to the fact that = because. at the present time = now. small in size = small.
 D: The decision was made by us = We decided. الفعل أقصر وأوضح.
 D: «I am writing this message in order to inform» تُحذف كلها. القارئ يرى أنك تكتب.
-D: الجيد أقصر، ومع ذلك فيه معلومات أكثر.
+D: الضعيف ينفق أربعًا وستين كلمة على خبرين فقط: الانتقال ووقت القرار. الجيد يقولهما في سطرين ثم يضيف ما يحتاجه الموظف: الموعد والمواقف والتعبئة.
 >re|اختصرها إلى خمس كلمات أو أقل|Due to the fact that it was raining, we left.|Because it was raining, we left. / We left because it was raining. / It was raining, so we left. / We left because of the rain.|because بدل due to the fact that.
 >re|استبدل العبارة بفعل واحد|We carried out an inspection of the bridge.|We inspected the bridge.|الفعل بدل الاسم.
 >re|احذف المكرر|The round table is large in size and blue in color.|The round table is large and blue. / The round table is big and blue.|الحجم واللون مفهومان من الصفتين.

@@ -127,7 +127,7 @@
     {
      "speaker": "Lina",
      "voice": "young-female",
-     "text": "Whatever you like. I'm going to ring him and say no, and I'd like to be standing next to you when I do it.",
+     "text": "Whatever you like. I'm going to call him and say no, and I'd like to be standing next to you when I do it.",
      "ar": "ما تشاء. سأتصل به وأقول لا، وأود أن أكون واقفة بجانبك حين أفعل."
     },
     {
@@ -582,7 +582,7 @@
      "q": "What kept Ruth from introducing herself?",
      "choices": [
       "the way a newcomer was treated",
-      "the bad weather that autumn",
+      "the bad weather that fall",
       "a promise she had made to Crane"
      ],
      "answer": "the way a newcomer was treated",
@@ -721,7 +721,7 @@
     {
      "speaker": "Narrator",
      "voice": "narrator",
-     "text": "Up and down Mill Road, the windows opened. A tap dripped. Somebody's toast was burning.",
+     "text": "Up and down Mill Road, the windows opened. A faucet dripped. Somebody's toast was burning.",
      "ar": "على طول شارع ميل فُتحت النوافذ. قطر صنبور. وكان خبز أحدهم يحترق."
     },
     {

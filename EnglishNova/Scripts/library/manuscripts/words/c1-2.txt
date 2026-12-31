@@ -110,7 +110,7 @@ fervent|adjective|متحمس متقد|a fervent supporter|مؤيد متحمس|Ev
 fiasco|noun|فشل ذريع مضحك|end in fiasco|ينتهي بفشل ذريع|Their first camping trip ended in fiasco and a hotel.|انتهت أول رحلة تخييم لهم بفشل ذريع وفي فندق.
 fickle|adjective|متقلب الولاء|fickle fans|مشجعون متقلبون|Football fans are fickle: hero on Sunday, villain on Monday.|مشجعو كرة القدم متقلبون: بطل يوم الأحد وشرير يوم الاثنين.
 finite|adjective|محدود له نهاية|finite resources|موارد محدودة|Time and attention are finite resources, too.|الوقت والانتباه موردان محدودان أيضًا.
-flagrant|adjective|صارخ|a flagrant violation|انتهاك صارخ|Filming in the changing room was a flagrant violation of privacy.|كان التصوير في غرفة تبديل الملابس انتهاكًا صارخًا للخصوصية.
+flagrant|adjective|صارخ|a flagrant violation|انتهاك صارخ|Filming in the locker room was a flagrant violation of privacy.|كان التصوير في غرفة تبديل الملابس انتهاكًا صارخًا للخصوصية.
 flamboyant|adjective|مبهرج لافت|a flamboyant style|أسلوب مبهرج|The conductor's flamboyant style divided the critics.|قسّم أسلوب قائد الأوركسترا المبهرج النقاد.
 fledgling|adjective|ناشئ حديث العهد|a fledgling company|شركة ناشئة|Her fledgling company employs three people and a dog.|توظف شركتها الناشئة ثلاثة أشخاص وكلبًا.
 fleeting|adjective|عابر خاطف|a fleeting moment|لحظة خاطفة|For a fleeting moment, I thought that she would stay.|ظننت للحظة خاطفة أنها ستبقى.
@@ -131,14 +131,14 @@ frivolous|adjective|تافه غير جاد|a frivolous complaint|شكوى تاف
 frugal|adjective|مقتصد|a frugal lifestyle|نمط حياة مقتصد|Thanks to a frugal lifestyle, they paid off the house in ten years.|بفضل نمط حياة مقتصد سددا ثمن البيت في عشر سنوات.
 fruition|noun|تحقق وإثمار|come to fruition|يتحقق ويثمر|It took nine years for the project to come to fruition.|احتاج المشروع إلى تسع سنوات ليتحقق.
 fruitless|adjective|بلا جدوى|a fruitless search|بحث بلا جدوى|After a fruitless search, he found the glasses on his head.|بعد بحث بلا جدوى وجد النظارة على رأسه.
-furtive|adjective|مختلس متوارٍ|a furtive glance|نظرة مختلسة|He took a furtive glance at his watch during the prayer.|اختلس نظرة إلى ساعته أثناء الدعاء.
+furtive|adjective|مختلس متوارٍ|a furtive glance|نظرة مختلسة|He took a furtive glance at his watch during the speech.|اختلس نظرة إلى ساعته أثناء الخطاب.
 futile|adjective|عقيم لا طائل منه|a futile attempt|محاولة عقيمة|I made one more futile attempt to fold the map.|قمت بمحاولة عقيمة أخرى لطي الخريطة.
 galvanize|verb|يحفّز فجأة|galvanize into action|يحفّز على التحرك|One photograph galvanized the whole country into action.|حفّزت صورة واحدة البلاد كلها على التحرك.
 garner|verb|يحصد تأييدًا|garner support|يحصد التأييد|Their petition garnered support from both sides.|حصدت عريضتهم التأييد من الجانبين.
 genial|adjective|بشوش|a genial host|مضيف بشوش|Our genial host refused to let anyone wash a plate.|رفض مضيفنا البشوش أن يغسل أحد طبقًا.
 gist|noun|خلاصة الكلام|get the gist|يفهم الخلاصة|I missed a few words, but I got the gist.|فاتتني بضع كلمات لكنني فهمت الخلاصة.
 glaring|adjective|فاضح واضح جدًا|a glaring mistake|خطأ فاضح|How did ten editors miss such a glaring mistake?|كيف فات عشرة محررين خطأ فاضح كهذا؟
-gloat|verb|يشمت|gloat over his victory|يتباهى بفوزه شامتًا|Win quietly; nobody likes a man who gloats.|افز بهدوء، فلا أحد يحب من يشمت.
+gloat|verb|يشمت|gloat over his victory|يتباهى بفوزه شامتًا|Win quietly; nobody likes a man who gloats.|فز بهدوء، فلا أحد يحب من يشمت.
 grapple|verb|يتصارع مع مشكلة|grapple with the question|يتصارع مع السؤال|Doctors grapple with this question every single day.|يتصارع الأطباء مع هذا السؤال كل يوم.
 gratuitous|adjective|بلا داعٍ|gratuitous violence|عنف بلا داعٍ|Parents complained about the film's gratuitous violence.|اشتكى الآباء من العنف الذي لا داعي له في الفيلم.
 gregarious|adjective|اجتماعي يحب الصحبة|a gregarious neighbor|جار اجتماعي|Our gregarious neighbor knows everyone's birthday.|يعرف جارنا الاجتماعي أعياد ميلاد الجميع.
@@ -174,11 +174,11 @@ illuminate|verb|يضيء ويلقي الضوء|illuminate the path|يضيء ال
 illustrious|adjective|لامع ذائع الصيت|an illustrious career|مسيرة لامعة|His illustrious career began with a mistake in a laboratory.|بدأت مسيرته اللامعة بخطأ في مختبر.
 immaculate|adjective|نظيف بلا شائبة|an immaculate kitchen|مطبخ نظيف بلا شائبة|He apologized for the mess in his immaculate kitchen.|اعتذر عن الفوضى في مطبخه النظيف بلا شائبة.
 imminent|adjective|وشيك|an imminent danger|خطر وشيك|Birds often go quiet when a storm is imminent.|كثيرًا ما تصمت الطيور حين تكون العاصفة وشيكة.
-impair|verb|يضعف القدرة|impair your judgment|يضعف قدرتك على الحكم|Lack of sleep impairs your judgment as much as you'd fear.|قلة النوم تضعف قدرتك على الحكم بقدر ما تخشى.
+impair|verb|يضعف القدرة|impair your judgment|يضعف قدرتك على الحكم|Lack of sleep impairs your judgment more than you think.|قلة النوم تضعف قدرتك على الحكم أكثر مما تظن.
 impeccable|adjective|لا تشوبه شائبة|impeccable manners|آداب لا تشوبها شائبة|The butler had impeccable manners and a terrible secret.|كان لكبير الخدم آداب لا تشوبها شائبة وسر رهيب.
 impede|verb|يعوق الحركة أو التقدم|impede traffic|يعوق حركة السير|Please don't leave scooters where they impede wheelchairs.|رجاءً لا تترك الدراجات حيث تعوق الكراسي المتحركة.
 impending|adjective|مقترب ينذر بالوقوع|impending doom|هلاك مقترب|A sense of impending doom hung over the exam hall.|خيّم على قاعة الامتحان شعور بهلاك مقترب.
-imperative|adjective|ضروري لا يحتمل التأجيل|it is imperative that|من الضروري أن|It is imperative that you finish the whole course of tablets.|من الضروري أن تكمل علبة الأقراص كلها.
+imperative|adjective|ضروري لا يحتمل التأجيل|it is imperative that|من الضروري أن|It is imperative that you finish the whole course of pills.|من الضروري أن تكمل علبة الأقراص كلها.
 impetus|noun|دافع وزخم|give fresh impetus|يعطي زخمًا جديدًا|A visit from the mayor gave fresh impetus to the project.|أعطت زيارة رئيس البلدية المشروع زخمًا جديدًا.
 implicit|adjective|ضمني|implicit criticism|نقد ضمني|I heard the implicit criticism in "How interesting."|سمعت النقد الضمني في قوله «كم هذا مثير للاهتمام».
 impoverished|adjective|مُفقَر|an impoverished region|منطقة مُفقَرة|She set up a clinic in an impoverished region.|أنشأت عيادة في منطقة مُفقَرة.

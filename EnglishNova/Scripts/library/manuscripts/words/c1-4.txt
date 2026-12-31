@@ -96,14 +96,14 @@ turbulent|adjective|مضطرب عاصف|a turbulent decade|عقد مضطرب|It 
 turmoil|noun|اضطراب شديد|in turmoil|في اضطراب شديد|Her resignation left the department in turmoil.|تركت استقالتها القسم في اضطراب شديد.
 ubiquitous|adjective|موجود في كل مكان|ubiquitous screens|شاشات في كل مكان|Coffee shops are now as ubiquitous as streetlights.|صارت المقاهي موجودة في كل مكان كأعمدة الإنارة.
 ulterior|adjective|خفي مبيّت|an ulterior motive|دافع خفي|He washed the dishes, so I suspected an ulterior motive.|غسل الصحون، فاشتبهت في دافع خفي.
-unanimous|adjective|بالإجماع|a unanimous decision|قرار بالإجماع|By a unanimous decision, the class canceled the exam.|ألغى الصف الامتحان بقرار بالإجماع، دون سؤال المعلم.
+unanimous|adjective|بالإجماع|a unanimous decision|قرار بالإجماع|By a unanimous decision, the class canceled the exam.|ألغى الصف الامتحان بقرار بالإجماع.
 unassuming|adjective|متواضع لا يلفت النظر|an unassuming man|رجل متواضع|Nobody guessed that this unassuming man had won a Nobel Prize.|لم يخمن أحد أن هذا الرجل المتواضع فاز بجائزة نوبل.
 uncanny|adjective|غريب يكاد لا يصدق|an uncanny resemblance|شبه غريب|She bears an uncanny resemblance to my late aunt.|بينها وبين عمتي الراحلة شبه غريب.
 unequivocal|adjective|قاطع لا لبس فيه|an unequivocal no|رفض قاطع|I asked for a raise and got an unequivocal no.|طلبت زيادة فجاءني رفض قاطع.
 unravel|verb|ينحل ويتكشف|the plan unraveled|انهارت الخطة|Their story unraveled when the taxi driver was found.|انهارت قصتهم حين عُثر على سائق سيارة الأجرة.
 unscathed|adjective|سالم بلا خدش|escape unscathed|ينجو سالمًا|Somehow the piano fell three floors and the cat escaped unscathed.|سقط البيانو ثلاثة طوابق ونجت القطة سالمة بطريقة ما.
 unwarranted|adjective|لا مبرر له|unwarranted criticism|نقد لا مبرر له|His fears proved unwarranted; the dog only wanted the sandwich.|تبين أن مخاوفه لا مبرر لها، فالكلب أراد الشطيرة فحسب.
-unwieldy|adjective|ضخم صعب التحريك|an unwieldy suitcase|حقيبة صعبة التحريك|A committee of thirty is far too unwieldy.|لجنة من ثلاثين شخصًا يصعب تحريكها.
+unwieldy|adjective|ضخم صعب التحريك|an unwieldy suitcase|حقيبة صعبة التحريك|A committee of thirty is far too unwieldy.|لجنة من ثلاثين شخصًا يصعب تسييرها كثيرًا.
 uphold|verb|يؤيد ويصون|uphold the law|يصون القانون|Judges swear to uphold the law, whatever they feel.|يقسم القضاة على صون القانون مهما كانت مشاعرهم.
 uproar|noun|ضجة غاضبة|cause an uproar|يثير ضجة|Plans to cut down the tree caused an uproar.|أثارت خطة قطع الشجرة ضجة غاضبة.
 vacate|verb|يخلي المكان|vacate the room|يخلي الغرفة|Guests must vacate their rooms by eleven.|على الضيوف إخلاء غرفهم قبل الحادية عشرة.

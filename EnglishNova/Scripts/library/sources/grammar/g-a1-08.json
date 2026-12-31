@@ -163,12 +163,13 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل بكلمة ملكية",
     "given": "The company changed ____ logo.",
     "answers": [
-     "its"
+     "its",
+     "their"
     ],
-    "why": "المالك شيء، ولا فاصلة عليا في its."
+    "why": "المالك شيء، ولا فاصلة عليا في its. ويقول كثيرون their مع الشركات."
    },
    {
     "kind": "tr",
@@ -236,7 +237,7 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمة واحدة",
+    "ask": "أكمل: النظارة لك أنت",
     "given": "You left ____ glasses on the table.",
     "answers": [
      "your"

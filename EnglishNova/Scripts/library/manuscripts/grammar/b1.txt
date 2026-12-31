@@ -95,7 +95,7 @@ E: They still haven't answered. | لم يردوا حتى الآن.
 >tr|ترجم: ما زلت أتعلم.||I'm still learning. / I am still learning.|still بعد am.
 <re|أضف just في مكانها|The plane has landed.|The plane has just landed.|قبل التصريف الثالث.
 <fix|صحح السؤال|Have you already not finished?|Haven't you finished yet? / Have you not finished yet?|سؤال منفي مع yet.
-<fill|أكمل بكلمة واحدة|"Do you want to see the menu?" "No, we've ____ ordered."|already|انتهى الطلب.
+<fill|أكمل بكلمة واحدة|"Do you want to see the menu?" "No, we've ____ ordered."|already / just|انتهى الطلب.
 <tr|ترجم: لم يبدأ الاجتماع بعد.||The meeting hasn't started yet. / The meeting has not started yet. / The meeting hasn't begun yet.|yet في الآخر.
 @g-b1-04|B1|Was doing when it happened|الماضي المستمر
 P: الماضي المستمر يرسم الخلفية: ما كان يجري. والماضي البسيط يضع الحدث فوقها: I was cooking when the lights went out.
@@ -253,7 +253,7 @@ E: Breakfast isn't included. | الإفطار غير مشمول.
 >re|حولها إلى المبني للمجهول واذكر الفاعل|A dog bit the postman.|The postman was bitten by a dog.|الفاعل بعد by.
 >tr|ترجم: كُسرت النافذة ليلة أمس.||The window was broken last night. / Last night the window was broken.|ماضٍ.
 >tr|ترجم: أين صُنعت هذه الساعة؟||Where was this watch made? / Where was this clock made? / Where is this watch made?|سؤال بـ was.
->fix|صحح الجملة|The museum is close on Mondays by the owners.|The museum is closed on Mondays by the owners. / The museum is closed on Mondays.|التصريف الثالث closed.
+>fix|صحح الجملة|The rooms are clean every morning by two women.|The rooms are cleaned every morning by two women.|التصريف الثالث cleaned، والفاعل بعد by.
 >fill|أكمل بصيغة tell|I ____ to wait here. Nobody has come.|was told|لا يهم من قال لي.
 >fix|صحح الجملة|What was happened here?|What happened here?|الفعل happen لا يُبنى للمجهول.
 >say|يسألك صديقك في المطعم هل بقي شيء تدفعانه. قل إن الفاتورة دُفعت||The bill was paid. / The bill has been paid. / It was paid. / It's been paid. / The bill is paid.|المهم أنها دُفعت.

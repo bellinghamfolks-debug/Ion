@@ -61,7 +61,7 @@ M: It's lovely, and it's quieter than I expected. | إنها جميلة، وأه
 M: Does the rent include water and electricity? No? About how much are they in winter? | هل يشمل الإيجار الماء والكهرباء؟ لا؟ كم يبلغان تقريبًا في الشتاء؟
 M: Is there anything I should know about the house, like pets or rules for guests? | هل هناك ما ينبغي أن أعرفه عن البيت، كالحيوانات أو قواعد الضيوف؟
 M: A cat is fine. I usually work from home, so she'd have company. | القطة لا بأس بها. أنا عادة أعمل من البيت، فستجد من يؤنسها.
-M: I have one more room to see. I'll let you know by tomorrow at noon. | عندي غرفة أخرى أراها. سأخبرك قبل ظهر الغد.
+M: I have one more room to see. I'll let you know by noon tomorrow. | عندي غرفة أخرى أراها. سأخبرك قبل ظهر الغد.
 @m-b1-05|B1|Give Bad News Gently|انقل خبرًا سيئًا بلطف|work
 S: زميلتك عملت شهرًا على فكرة، والمدير قرر أن يوقفها. طلب منك أن تخبرها.
 R: You are the colleague. You worked on the idea for a month. Ask why, and then ask if any of the work can be saved.
@@ -140,7 +140,7 @@ N: صحح التخمين الخاطئ وأضف تفصيلًا.
 M: I don't know the word, but it's a small metal thing with a ring at one end. | لا أعرف الكلمة، لكنها شيء معدني صغير في أحد طرفيه حلقة.
 M: It's made of steel, and it's shaped like a screw. | مصنوعة من الفولاذ، وشكلها كالبرغي.
 M: You use it to hang something heavy from the ceiling, like a plant. | تستعملها لتعلق شيئًا ثقيلًا في السقف، كنبتة.
-M: Not that one. That's a hook. It's open, and mine is closed, like a circle. | ليست هذه. هذه خطاف مفتوح، والتي أريدها مغلقة كالدائرة.
+M: Not that one. That's a hook. It's open, and mine is closed, like a circle. | ليست هذه. هذا خطاف مفتوح، والتي أريدها مغلقة كالدائرة.
 M: Yes, that's it! What do you call it in English? | نعم، هذه هي! ماذا تسمونها بالإنجليزية؟
 @m-b1-10|B1|Ask a Teacher for Help|اطلب مساعدة من معلمك|study
 S: رسبت في اختبار الكتابة، وتريد أن تعرف كيف تتحسن خلال شهر.

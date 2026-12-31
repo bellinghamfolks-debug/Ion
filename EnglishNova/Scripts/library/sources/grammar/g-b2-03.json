@@ -166,13 +166,13 @@
    },
    {
     "kind": "fill",
-    "ask": "أكمل بكلمتين",
+    "ask": "أكمل بكلمة واحدة",
     "given": "He ____ be her father! He's only twenty.",
     "answers": [
-     "can not",
+     "can't",
      "cannot"
     ],
-    "why": "نكتبها cannot أو can't، والمعنى مستحيل."
+    "why": "استنتاج بالنفي: مستحيل."
    },
    {
     "kind": "say",

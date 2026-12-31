@@ -108,12 +108,12 @@
    },
    {
     "kind": "say",
-    "ask": "قدّم زوجتك أو زوجك سارة إلى ضيف. ابدأ بـ This is",
+    "ask": "قدّم أختك سارة إلى ضيف. ابدأ بـ This is",
     "given": "",
     "answers": [
-     "This is my wife, Sara.",
-     "This is Sara, my wife.",
-     "This is my husband, Sara.",
+     "This is my sister, Sara.",
+     "This is my sister Sara.",
+     "This is Sara, my sister.",
      "This is Sara."
     ],
     "why": "this is للتقديم."

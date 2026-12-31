@@ -19,7 +19,7 @@ E: We're ready to go. | نحن مستعدون للذهاب.
 ?I'm cold, but Sami ____ cold.|isn't|aren't|not|سامي مفرد، ونحتاج إلى الفعل مع النفي.
 >tr|ترجم: أنا في الحافلة.||I'm on the bus.|نقول on the bus لأنك تقف وتمشي داخلها.
 >tr|ترجم: أمي ليست غاضبة.||My mother isn't angry. / My mom isn't angry. / My mother is not angry.|النفي يأتي بعد is مباشرة.
->fill|أكمل بكلمة واحدة|The shops ____ open until ten.|are|كلمة shops جمع.
+>fill|أكمل بكلمة واحدة|The shops ____ open now.|are|كلمة shops جمع.
 >fix|صحح الجملة|My phone it is broken.|My phone is broken.|لا نكرر الفاعل بضمير بعده.
 >re|حولها إلى سؤال|The test is easy.|Is the test easy?|ينتقل is إلى أول السؤال.
 >re|حولها إلى نفي|They are late.|They aren't late. / They're not late.|صيغتان صحيحتان للنفي.
@@ -190,7 +190,7 @@ E: What time do they open? | متى يفتحون؟
 >fix|صحح الجملة|My car don't start.|My car doesn't start.|السيارة it.
 >fix|صحح السؤال|How much it costs?|How much does it cost?|نضيف does ونحذف s.
 >say|تريد أن تعرف هل يتكلم الموظف العربية. اسأله||Do you speak Arabic?|سؤال بـ do.
->fill|أكمل بكلمة واحدة|When ____ the bank close?|does|البنك مفرد.
+>fill|أكمل بكلمة واحدة|When ____ the bank usually close?|does|البنك مفرد.
 <re|حولها إلى سؤال|Your sister works at night.|Does your sister work at night?|تنتقل علامة المفرد إلى does.
 <tr|ترجم: هو لا يشرب القهوة.||He doesn't drink coffee. / He does not drink coffee.|بعد doesn't الفعل بلا s.
 <fix|صحح الجملة|She doesn't likes the color.|She doesn't like the color.|s مرة واحدة فقط.
@@ -253,14 +253,14 @@ E: That coat isn't mine. | ذلك المعطف ليس لي.
 >fix|صحح الجملة|They are in they're room.|They are in their room. / They're in their room.|الكلمتان تُنطقان بالطريقة نفسها، والكتابة مختلفة.
 >re|أعد كتابتها بكلمة mine|This is my seat.|This seat is mine.|كلمة mine بلا اسم بعدها.
 >fix|صحح الجملة|What is the name of you?|What is your name? / What's your name?|نضع your قبل الاسم.
->fill|أكمل بكلمة واحدة|The company changed ____ logo.|its|المالك شيء، ولا فاصلة عليا في its.
+>fill|أكمل بكلمة ملكية|The company changed ____ logo.|its / their|المالك شيء، ولا فاصلة عليا في its. ويقول كثيرون their مع الشركات.
 >tr|ترجم: أطفالنا في المدرسة.||Our children are at school. / Our kids are at school. / Our children are in school. / Our kids are in school.|كلمة our لا تتغير.
 >say|وجدت حقيبة في الصف. اسأل زميلك هل هي له||Is this bag yours? / Is this your bag? / Is it yours? / Is this yours?|yours بلا اسم، وyour قبل الاسم.
 >fill|أكمل: الأخت لها ابن|My sister and ____ son live in London.|her|المالكة أختي.
 <fix|صحح الجملة|This is the house of my friend Omar.|This is my friend Omar's house.|نلحق 's بآخر اسم الشخص.
 <tr|ترجم: أمه طبيبة.||His mother is a doctor. / His mom is a doctor. / His mother's a doctor.|المالك رجل.
 <re|أعد كتابتها بكلمة hers|This is her umbrella.|This umbrella is hers.|بلا اسم بعد hers، ولا فاصلة عليا.
-<fill|أكمل بكلمة واحدة|You left ____ glasses on the table.|your|قبل الاسم.
+<fill|أكمل: النظارة لك أنت|You left ____ glasses on the table.|your|قبل الاسم.
 @g-a1-09|A1|Now: the present continuous|الآن: المضارع المستمر
 P: حين يحدث الشيء وأنت تتكلم استعمل am أو is أو are مع فعل ينتهي بـ ing: I'm cooking.
 P: العربية تستعمل «أطبخ» للعادة وللآن. الإنجليزية تفرّق: I cook كل يوم، وI'm cooking الآن.
@@ -385,7 +385,7 @@ E: Don't be late. | لا تتأخر.
 >fix|صحح الجملة|Let's to watch a movie.|Let's watch a movie.|احذف to.
 >say|أعطِ سائق التاكسي تعليمات: انعطف يسارًا هنا من فضلك||Turn left here, please. / Please turn left here. / Turn left here please.|ابدأ بالفعل.
 >fix|صحح الجملة|Don't to be shy.|Don't be shy.|بعد Don't الفعل بلا to.
->fill|أكمل بكلمة واحدة|____ your hands before you eat.|Wash|تعليمات تبدأ بالفعل.
+>fill|أكمل بكلمة واحدة|____ your hands before you eat.|Wash / Clean|تعليمات تبدأ بالفعل.
 >tr|ترجم: كن حذرًا.||Be careful.|الأمر من is هو be.
 >re|اجعلها اقتراحًا لك ولصديقك|We can walk to the hotel.|Let's walk to the hotel.|نبدأ بـ Let's.
 >say|صديقك يخرج وهاتفه على الطاولة. نبهه ألا ينساه||Don't forget your phone! / Don't forget your phone.|نهي للتنبيه.

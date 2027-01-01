@@ -509,7 +509,8 @@ final class DayPlanStore: ObservableObject {
         change { plan in
             let left = plan.steps.filter { !plan.isOver($0) }
             plan.passedOver = Array(Set(plan.passedOver ?? []).union(left.compactMap(\.rule))).sorted()
-            plan.steps.removeAll { !plan.isOver($0) }
+            let gone = Set(left.map(\.id))
+            plan.steps.removeAll { gone.contains($0.id) }
             plan.stopped = true
         }
     }

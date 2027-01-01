@@ -1,0 +1,4 @@
+Test Case '-[EnglishNovaUITests.GuideScreenshots testArabicPictures]' started.
+Test Case '-[EnglishNovaUITests.GuideScreenshots testArabicPictures]' passed (902.268 seconds).
+Test Case '-[EnglishNovaUITests.GuideScreenshots testEnglishPictures]' started.
+Test Case '-[EnglishNovaUITests.GuideScreenshots testEnglishPictures]' passed (747.707 seconds).

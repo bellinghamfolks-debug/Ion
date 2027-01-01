@@ -430,6 +430,8 @@ final class EnglishNova35Tests: XCTestCase {
         var reasons: [StepReason.Kind: Int] = [:]
         var levels: [CEFRLevel] = []
         var lessons = 0
+        /// The day on which the first level was left behind.
+        var left: Int?
         var progress = UserProgressSnapshot()
         /// Minutes of each skill in every four weeks.
         var share: [[AdvancedSkillDomain: Int]] = []
@@ -440,7 +442,7 @@ final class EnglishNova35Tests: XCTestCase {
 
     /// Three hundred and sixty-five days with the app's real content and its real rules, and a learner who is right only as often as their skill allows.
     @MainActor
-    private func year(_ learner: Learner, days: Int = 365) async throws -> Year {
+    private func year(_ learner: Learner, days: Int = 365, oneLevel: Bool = false) async throws -> Year {
         let catalog = try BundledContentLoader().loadCatalog(), rules = await LibraryStore.shared.grammar()
         var result = Year(), memory = PlanMemory(), level = learner.start, generator = SeededGenerator(seed: ExerciseSynthesizer.stableSeed(learner.name)), mistakes: [LearningMistake] = []
         let week = StudyWeek(days: learner.week, review: StudyWeek.standardReview(learner.week))
@@ -453,6 +455,8 @@ final class EnglishNova35Tests: XCTestCase {
             guard kind != .rest else { continue }
             let place = Journey.place(level: catalog.levels.first { $0.level == level }, progress: progress, moved: Set(memory.moved ?? []), canCall: true, now: now)
             if let next = place.move {
+                if result.left == nil { result.left = number }
+                if oneLevel { break }
                 memory.move(from: level.rawValue)
                 if next != level { level = next; result.levels.append(next) }
             }
@@ -576,6 +580,18 @@ final class EnglishNova35Tests: XCTestCase {
             print("PACE \(minutes) minutes: \(result.lessons) lessons in \(days) days, \(real) a week, promised \(promised)")
             XCTAssertGreaterThan(real / promised, 0.8, "\(minutes) minutes: \(real) lessons a week, not \(promised)")
             XCTAssertLessThan(real / promised, 1.4, "\(minutes) minutes: \(real) lessons a week, not \(promised)")
+        }
+    }
+
+    /// How long each level takes at each daily time. Prints a table; the numbers in `RoadAhead.planned` come from it.
+    @MainActor
+    func testHowLongEachLevelTakes() async throws {
+        for (level, times) in [(CEFRLevel.a1, [10, 15, 30, 45, 60, 90, 120, 240]), (.a2, [10, 15, 30, 45, 60, 90, 120, 240]), (.b2, [30, 60])] {
+            for minutes in times {
+                let result = try await year(Learner(name: "level", minutes: minutes, week: [1, 2, 3, 4, 5], start: level, skill: [:], other: 0.78), days: 420, oneLevel: true)
+                print("LEVEL \(level.rawValue) \(minutes) minutes: \(result.left ?? -1) days, \(result.lessons) lessons")
+                XCTAssertNotNil(result.left, "\(level.rawValue) never ends with \(minutes) minutes")
+            }
         }
     }
 }

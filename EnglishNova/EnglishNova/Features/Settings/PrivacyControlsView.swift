@@ -31,8 +31,8 @@ struct PrivacyControlsView: View {
                            LE("يحفظ ملاحظات قصيرة وأخطاءك ليكمل معك من حيث توقفتما. إيقافه يحذف ما حُفظ.",
                               "Keeps short notes and your mistakes to pick up where you left off. Turning it off deletes what was kept."))
                     toggle("personalization", LE("التخصيص من تقدّمي", "Personalise from my progress"),
-                           LE("يقرأ المدرّب والمدرّس تقدّمك المتزامن ليعرفا سبب أخطائك، ويكتبا لك تدريبًا، ويوجّها أيامك. عند إيقافه لا يُستخدم تقدّمك، ويُحذف ما استنتجه مدرّبك، وتسير أيامك بقواعد التطبيق وحدها.",
-                              "The coach and tutor read your synced progress to find out why your mistakes happen, write practice for you and guide your days. Off: your progress is not used, what the coach concluded is deleted, and your days follow the app's own rules."))
+                           LE("يقرأ المدرّب والمدرّس تقدّمك المتزامن ليعرفا سبب أخطائك، ويكتبا لك تدريبًا، ويوجّها أيامك. ويُحفظ سنةً سجل لما اختاره النظام كل يوم وسببه ونتيجته، لإصلاحه وتحسينه، دون نص إجاباتك. عند إيقافه لا يُستخدم تقدّمك، ويُحذف السجل وما استنتجه مدرّبك، وتسير أيامك بقواعد التطبيق وحدها.",
+                              "The coach and tutor read your synced progress to find out why your mistakes happen, write practice for you and guide your days. A record of what the system chose each day, why and with what result is kept for a year, to repair and improve it, without the text of your answers. Off: your progress is not used, the record and what the coach concluded are deleted, and your days follow the app's own rules."))
                     toggle("callSummaries", LE("حفظ ملخّصات المكالمات", "Keep call summaries"),
                            LE("يحفظ ملخّصًا قصيرًا لكل مكالمة.", "Keeps a short summary of each call."))
                 } header: {

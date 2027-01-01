@@ -66,6 +66,8 @@ struct DayStep: Codable, Hashable, Identifiable {
     var reason: StepReason
     /// Long days are divided, with a rest between one block and the next.
     var block: Int
+    /// The rule that gave it its place (`DayRule`). Nil: chosen from the library.
+    var rule: String?
     var id: String { item.key }
 }
 
@@ -115,6 +117,12 @@ struct DayPlan: Codable, Equatable {
     var coach: String?
     /// Made lighter in the middle, after two weak results. Once a day.
     var eased: Bool?
+    /// Rules that wanted a place in it and got none (`DayRule`).
+    var passedOver: [String]?
+    /// Minutes that steps really took, by their id.
+    var took: [String: Double]?
+    /// What the planner knew when it made the day.
+    var facts: DayFacts?
     var updatedAt = Date.now
 
     var isExam: Bool { steps.contains { $0.item.kind == .exam } }
@@ -150,10 +158,29 @@ struct DayPlan: Codable, Equatable {
         result.rested = rested.union(other.rested)
         result.rejected = rejected.union(other.rejected)
         result.feedback = result.feedback ?? feedback ?? other.feedback
+        result.took = (other.took ?? [:]).merging(took ?? [:]) { max($0, $1) }
+        if result.took?.isEmpty == true { result.took = nil }
         result.eased = eased == true || other.eased == true ? true : nil
         result.updatedAt = max(updatedAt, other.updatedAt)
         return result
     }
+}
+
+/// The numbers a day was made from. Kept with it, so that a strange day can be explained later instead of guessed at.
+struct DayFacts: Codable, Equatable {
+    var minutes: Int
+    var load: Int
+    var due: Int
+    var newWords: Int
+    var openMistakes: Int
+    var checks: Int
+    /// The learner's forgetting against the usual one.
+    var memory: Double
+    var targets: [String]
+    var levels: [String: String]
+    var weights: [String: Double]
+    var waited: [String: Int]
+    var coach: Bool
 }
 
 /// How the last weeks went. The days ahead follow it.
@@ -167,6 +194,7 @@ struct PlanMemory: Codable, Equatable {
         /// The average result of the day, when something was measured.
         var score: Double?
         var activities: [String] = []
+        var passedOver: [String]?
     }
 
     static let kept = 60
@@ -199,6 +227,18 @@ struct PlanMemory: Codable, Equatable {
         var values = refused ?? [:]
         values[kind.rawValue] = Array(((values[kind.rawValue] ?? []) + [day]).suffix(6))
         refused = values
+    }
+
+    /// How many study days in a row each rule has been passed over. The longer it waits, the stronger it asks.
+    func waited(before today: String) -> [DayRule: Int] {
+        var result: [DayRule: Int] = [:], open = Set(DayRule.allCases)
+        for day in days.reversed() where day.day < today && day.done > 0 && day.kind != .short {
+            let passed = Set((day.passedOver ?? []).compactMap(DayRule.init(rawValue:)))
+            open.formIntersection(passed)
+            guard !open.isEmpty else { break }
+            for rule in open { result[rule, default: 0] += 1 }
+        }
+        return result
     }
 
     /// Kinds put away twice in two weeks come later than others; three times, and they rest for a week.

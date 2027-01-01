@@ -1,7 +1,7 @@
 import XCTest
 
 /// Takes the pictures of the user guide from the real app, in Arabic and in English, with an example learner.
-/// Fifty-two of them. Runs by itself when this file changes (englishnova-guide-pictures.yml). Nothing is sent to the server.
+/// Fifty-two of them, last taken for 3.6. Runs by itself when this file changes (englishnova-guide-pictures.yml). Nothing is sent to the server.
 final class GuideScreenshots: XCTestCase {
     private struct Picture {
         let name: String

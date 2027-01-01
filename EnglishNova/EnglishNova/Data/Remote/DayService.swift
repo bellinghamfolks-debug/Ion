@@ -16,6 +16,10 @@ final class DayService {
     private struct DayAnswer: Decodable { let day: String? }
     private struct DayBody: Encodable { let day: String }
     private struct Saved: Decodable { let saved: Bool }
+    private struct JournalBody: Encodable {
+        struct Entry: Encodable { let day: String; let record: String }
+        let entries: [Entry]
+    }
     private struct TargetsAnswer: Decodable { let counts: [String: Int] }
     private struct QualityBody: Encodable {
         struct Item: Encodable { let id: String; let right: Int; let wrong: Int; let reported: Int }
@@ -41,11 +45,27 @@ final class DayService {
 
     /// The learner may go on from another device.
     func share(_ container: AppContainer) async {
+        await journal(container)
         guard let token = container.accountService.token, container.accountService.isAuthenticated, store.plan != nil else { return }
         let value = store.shared
         guard value != sent, let data = try? JSONEncoder().encode(value) else { return }
         let answer = try? await api.send(path: "learner/day", method: "PUT", body: DayBody(day: String(decoding: data, as: UTF8.self)), response: Saved.self, bearerToken: token)
         if answer?.saved == true { sent = value }
+    }
+
+    /// What the plan decided and what came of it, for repairing and improving it.
+    private func journal(_ container: AppContainer) async {
+        guard let token = container.accountService.token, container.accountService.isAuthenticated, container.networkMonitor.isConnected else { return }
+        let days = DayJournal.waiting()
+        guard !days.isEmpty else { return }
+        do {
+            let entries = days.sorted { $0.key < $1.key }.map { JournalBody.Entry(day: $0.key, record: $0.value) }
+            let answer = try await api.send(path: "learner/journal", method: "PUT", body: JournalBody(entries: entries), response: Saved.self, bearerToken: token)
+            if answer.saved { DayJournal.sent(days) }
+        } catch APIError.server(let status, _) where status == 403 {
+            // The learner turned personalisation off: nothing is kept for later either.
+            DayJournal.forget()
+        } catch {}
     }
 
     private func rules() async {

@@ -329,13 +329,14 @@ final class EnglishNova34Tests: XCTestCase {
         XCTAssertEqual(DayPlanner.plan(long).steps.first { $0.item.kind == .tutor }?.reason.text.contains("صف يوم صديقك"), true)
     }
 
-    func testAShortDayMakesRoomForTheCoachEveryOtherDay() throws {
+    func testAShortDayMakesRoomForTheCoach() throws {
         var value = input(10)
         let guide = try guide()
         value.library += guide.items(value.progress)
         value.coach = guide
         XCTAssertFalse(DayPlanner.plan(value).steps.contains { $0.item.kind == .made })
-        value.yesterday = ["review", "lesson", "say"]
+        // It has waited a few days, and its turn comes.
+        value.waited = [.made: 10]
         let steps = DayPlanner.plan(value).steps
         XCTAssertTrue(steps.contains { $0.item.kind == .made })
         XCTAssertFalse(steps.contains { $0.item.kind == .lesson })
@@ -491,20 +492,22 @@ final class EnglishNova34Tests: XCTestCase {
 
     /// Ten minutes a day is enough to meet more than lessons.
     func testShortDaysMeetTheRestOfTheAppToo() {
-        var others = Set<StudyItem.Kind>(), lessons = 0
+        var others = Set<StudyItem.Kind>(), lessons = 0, waited: [DayRule: Int] = [:]
         for number in 0..<21 {
             var value = input(10)
             value.now = day(Double(number))
-            value.yesterday = ["review", "lesson", "say"]
-            let steps = DayPlanner.plan(value).steps
+            value.waited = waited
+            let decision = DayPlanner.decide(value), steps = decision.steps
+            waited = Dictionary(uniqueKeysWithValues: decision.passedOver.map { ($0, (waited[$0] ?? 0) + 1) })
             XCTAssertLessThanOrEqual(steps.reduce(0) { $0 + $1.item.minutes }, 16)
             if steps.contains(where: { $0.item.kind == .lesson }) { lessons += 1 }
             others.formUnion(steps.map(\.item.kind).filter { ![.review, .lesson, .say].contains($0) })
         }
-        XCTAssertEqual(lessons, 14, "two days in three")
+        XCTAssertGreaterThanOrEqual(lessons, 14, "most days still have their lesson")
+        XCTAssertLessThan(lessons, 21)
         XCTAssertFalse(others.isEmpty)
         var middle = input(10)
-        middle.yesterday = ["lesson"]
+        middle.waited = [.breadth: 20]
         middle.lessons[0].part = 2
         for number in 0..<3 { middle.now = day(Double(number)); XCTAssertTrue(DayPlanner.plan(middle).steps.contains { $0.item.kind == .lesson }, "a lesson that is half done is finished first") }
     }

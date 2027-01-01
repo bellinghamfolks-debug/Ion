@@ -101,6 +101,8 @@ final class AccountService: ObservableObject {
         currentUser = nil
         isAuthenticated = false
         CoachGuideStore.shared.forget()
+        // The next account on this phone is not this one.
+        DayJournal.forget()
         if showMessage { ToastCenter.shared.show(L("تم تسجيل الخروج"), style: .info) }
     }
 

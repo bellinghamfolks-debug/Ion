@@ -130,6 +130,7 @@ enum PronunciationAnalyzer {
     ) -> PronunciationReport {
         let expectedWords = tokens(target)
         let recognizedWords = tokens(recognized)
+        let names = SpokenNames.of(target)
         let alignment = align(expected: expectedWords, actual: recognizedWords)
         var results: [WordPronunciationResult] = []
         var accuracyTotal = 0.0
@@ -138,7 +139,8 @@ enum PronunciationAnalyzer {
         for (index, step) in alignment.enumerated() {
             switch step {
             case let .pair(expected, actual):
-                let similarity = StringSimilarity.score(expected, actual)
+                // A name is spelled by the machine, not by the learner.
+                let similarity = names.contains(expected) ? 1 : StringSimilarity.score(expected, actual)
                 let issue: PronunciationIssueKind
                 if similarity >= 0.90 { issue = .accurate }
                 else if similarity >= 0.68 { issue = .close }
@@ -205,6 +207,22 @@ enum PronunciationAnalyzer {
             words: results,
             tipsAr: tips
         )
+    }
+
+    /// The words that were heard, with the right name wherever a name was said.
+    static func heard(_ recognized: String, for target: String, names: Set<String>) -> [String] {
+        align(expected: tokens(target), actual: tokens(recognized)).compactMap { step in
+            switch step {
+            case let .pair(expected, actual): return names.contains(expected) ? expected : actual
+            case .omitted: return nil
+            case let .extra(actual): return actual
+            }
+        }
+    }
+
+    /// A word that went wrong in two recordings at least. Once is the machine's mistake as often as the learner's.
+    static func isHabit(_ word: String, in reports: [PronunciationReport]) -> Bool {
+        reports.filter { report in report.needsPractice.contains { $0.expected == word } }.prefix(2).count == 2
     }
 
     private static func tokens(_ text: String) -> [String] {

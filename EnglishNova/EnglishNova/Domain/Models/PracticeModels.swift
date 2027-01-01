@@ -138,6 +138,8 @@ struct LearningMistake: Codable, Hashable, Identifiable {
     let createdAt: Date
     var reviewCount: Int
     var resolved: Bool
+    /// Speech recognition wrote the answer down, and may have misheard it. Nil: the learner typed or chose it.
+    var spoken: Bool?
 }
 
 struct ConversationMemoryEntry: Codable, Hashable, Identifiable {

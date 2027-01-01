@@ -60,6 +60,9 @@ struct Exercise: Codable, Identifiable, Hashable {
             // Selected options are exact values, not approximate typed answers.
             // Fuzzy matching can accept a distractor that differs by a negation.
             return response == answer
+        case .speak:
+            let answers = [answer] + (acceptableAnswers ?? [])
+            return answers.contains { max(StringSimilarity.score($0, response), StringSimilarity.score($0, SpokenNames.corrected(response, for: $0))) >= 0.88 }
         default:
             let answers = [answer] + (acceptableAnswers ?? [])
             return answers.contains { StringSimilarity.score($0, response) >= 0.88 }

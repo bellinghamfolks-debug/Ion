@@ -267,6 +267,8 @@ private struct SpeakExerciseView: View {
     var body: some View {
         VStack(spacing: 14) {
             Button {
+                // The model sentence is not the learner's answer: the microphone must not hear it.
+                if speechService.state == .listening { speechService.stop() }
                 container.textToSpeech.speak(exercise.speechText ?? exercise.answer)
             } label: {
                 Label(L("سماع النموذج"), systemImage: "speaker.wave.2.fill")
@@ -319,7 +321,18 @@ private struct SpeakExerciseView: View {
         }
         // A lesson has several spoken items: each starts without the words heard for the one before.
         .onAppear { speechService.resetTranscript() }
+        .onDisappear { speechService.resetTranscript() }
         .id(exercise.id)
+    }
+}
+
+extension View {
+    /// The microphone belongs to one question: it closes with the answer, and the next question begins with nothing heard.
+    func microphone(_ speech: SpeechService, question: Int, answered: Bool) -> some View {
+        onChange(of: question) { _, _ in speech.resetTranscript() }
+            .onChange(of: answered) { _, answered in
+                if answered, speech.state == .listening { speech.stop() }
+            }
     }
 }
 

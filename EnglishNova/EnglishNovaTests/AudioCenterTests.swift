@@ -11,7 +11,9 @@ final class AudioCenterTests: XCTestCase {
         center.end()
         XCTAssertEqual(center.mode, .playback)   // still held by the other sound
         center.end()
-        try await Task.sleep(nanoseconds: 1_300_000_000)
+        XCTAssertEqual(center.mode, .playback)   // not at once: the next sentence may follow
+        // About a second later. A busy machine may wake the release late, so wait for it instead of guessing the moment.
+        for _ in 0..<50 where center.mode != nil { try await Task.sleep(nanoseconds: 100_000_000) }
         XCTAssertNil(center.mode)                // released so other audio can resume
     }
 

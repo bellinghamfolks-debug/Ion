@@ -97,6 +97,7 @@ final class DayRuleTests: XCTestCase {
             for quiet in [false, true] {
                 for (rule, days) in weeks(minutes, quiet: quiet).longest { XCTAssertLessThanOrEqual(days, 30, "\(minutes) minutes: \(rule.rawValue) waited \(days) days") }
             }
+            if minutes == 10 { XCTAssertLessThanOrEqual(weeks(10, quiet: true).longest[.breadth] ?? 0, 12, "what it asks for has to fit the place it asks for") }
             let result = weeks(minutes)
             let lessons = result.days.filter { $0.contains { $0.hasPrefix("lesson:") } }.count
             XCTAssertGreaterThanOrEqual(lessons, 24, "\(minutes) minutes: the lessons still lead")
@@ -115,7 +116,7 @@ final class DayRuleTests: XCTestCase {
         XCTAssertEqual(fresh.next(for: .language)?.step.item.id, "b")
         XCTAssertNil(fresh.next(for: .language))
         XCTAssertEqual(fresh.passedOver, [.root])
-        var patient = Judge(claims, waited: [.recheck: 3])
+        var patient = Judge(claims, waited: [.recheck: 5])
         XCTAssertEqual(patient.next(for: .language)?.rule, .recheck)
         var off = Judge(claims, waited: [:], off: [.secondCheck])
         XCTAssertEqual(off.next(for: .language)?.rule, .lessonReview)

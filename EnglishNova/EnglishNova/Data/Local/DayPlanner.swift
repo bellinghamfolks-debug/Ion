@@ -223,7 +223,9 @@ enum DayPlanner {
                 }
                 if isShort {
                     if let made = input.library.first(where: { $0.kind == .made }) { ask(.made, DayStep(item: made, reason: reason(for: made), block: 0), main, whole: true) }
-                    if let other = pick([.listening, .reading, .writing, .grammar, .speaking], nil, room: 10, stretch: true), other.kind != .made {
+                    // Only what fits the place it asks for. A claim that is too long would be refused every day and wait forever.
+                    let place = input.rules.slots(for: goal).slots.first { $0.role == .lesson }?.minutes ?? 5
+                    if let other = pick([.listening, .reading, .writing, .grammar, .speaking], nil, room: place + 1, stretch: false), other.kind != .made {
                         ask(.breadth, DayStep(item: other, reason: reason(for: other), block: 0), main, whole: true)
                     }
                 }

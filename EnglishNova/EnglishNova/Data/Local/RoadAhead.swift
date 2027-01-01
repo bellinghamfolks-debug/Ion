@@ -36,6 +36,13 @@ struct RoadAhead: Equatable {
         return daily * Double(max(1, days))
     }
 
+    /// About how long a level of sixty lessons takes: "نحو" always stands before it. Days of review teach nothing new, so they don't count.
+    static func levelTime(minutes: Int, days: Set<Int>, lessons: Int = 60) -> String {
+        let studied = days.subtracting(StudyWeek.standardReview(days).map { [$0] } ?? []).count
+        let months = max(1, Int((Double(lessons) / planned(minutes: minutes, days: studied) * 7 / 30.4).rounded()))
+        return LE(ArabicCount.phrase(months, one: "شهر", two: "شهرين", few: "أشهر", many: "شهرًا"), months == 1 ? "a month" : "\(months) months")
+    }
+
     static func make(course: CourseLevel?, progress: UserProgressSnapshot, cards: [ReviewCard], rules: [String], week: StudyWeek, minutes: Int, now: Date = .now) -> RoadAhead {
         let recent = progress.lessons.values.filter { now.timeIntervalSince($0.completedAt ?? .distantPast) < 28 * 86_400 }.count
         let first = progress.lessons.values.compactMap(\.completedAt).min() ?? now

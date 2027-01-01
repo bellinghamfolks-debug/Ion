@@ -23,6 +23,8 @@ final class DayPlanStore: ObservableObject {
     var isOpen = false
     /// The first thing on the next study day.
     @Published private(set) var tomorrow: Tomorrow?
+    /// The next lesson on the path, or what is left of the one that was begun.
+    @Published private var nextLesson: StudyItem?
 
     struct Tomorrow: Equatable {
         let days: Int
@@ -358,6 +360,7 @@ final class DayPlanStore: ObservableObject {
         result.steps = finished.map { DayStep(item: $0.item, reason: $0.reason, block: 0, rule: $0.rule) } + rest
         result.done = ids
         result.rejected = old.rejected
+        result.added = old.added
         result.took = old.took
         result.asked = old.asked
         return result
@@ -379,6 +382,7 @@ final class DayPlanStore: ObservableObject {
     private func preview(_ container: AppContainer, _ facts: Facts, now: Date) {
         let level = container.session.selectedLevel, week = container.settings.week, calendar = Calendar.current
         let next = Self.nextLessons(facts.catalog, facts.progress, level: level, limit: 1).first
+        nextLesson = next.map(memory.paced)
         tomorrow = (1...7).lazy.compactMap { offset -> Tomorrow? in
             guard let date = calendar.date(byAdding: .day, value: offset, to: now) else { return nil }
             let kind = week.kind(of: date)
@@ -493,8 +497,37 @@ final class DayPlanStore: ObservableObject {
         guard let plan, let facts = await self.facts(container, now: .now) else { return nil }
         let input = await self.input(container, facts, minutes: max(30, plan.goal), kind: .study, now: .now)
         guard let step = DayPlanner.extra(in: plan, input) else { return nil }
-        change { $0.steps.append(step) }
+        add(step)
         return step
+    }
+
+    /// The learner's own choice after the day was over, so it is counted beside the plan.
+    func add(_ step: DayStep) {
+        change { plan in
+            guard !plan.steps.contains(where: { $0.id == step.id }) else { return }
+            plan.steps.append(step)
+            plan.added = (plan.added ?? []).union([step.id])
+        }
+    }
+
+    /// The rest of the lesson, or the next one: five minutes that nobody has to take.
+    var onward: DayStep? { plan.flatMap { DayPlanner.onward(in: $0, next: nextLesson) } }
+
+    private static let askedKey = "day.longer.asked"
+
+    /// Another daily time to suggest. Nil almost always.
+    func longerDay(_ settings: AppSettings) -> Int? {
+        guard let plan, plan.isFinished, !plan.isExam, !settings.reduceLearningPressure, settings.selectedLearningPathway != .academicIELTS else { return nil }
+        return memory.longerDay(than: settings.effectiveDailyGoalMinutes, today: plan.day, asked: defaults.string(forKey: Self.askedKey))
+    }
+
+    /// `minutes` nil: the learner keeps their time. Today is over either way, and the new time begins with the next day.
+    func answerLongerDay(_ minutes: Int?, _ settings: AppSettings) {
+        defaults.set(Self.dayKey(.now), forKey: Self.askedKey)
+        objectWillChange.send()
+        guard let minutes else { return }
+        change { $0.goal = minutes }
+        settings.dailyGoalMinutes = minutes
     }
 
     /// A hard day: ten minutes in all.
@@ -536,8 +569,14 @@ final class DayPlanStore: ObservableObject {
     private func summary(of plan: DayPlan) -> PlanMemory.Day {
         let results = progress.practiceSessions.filter { Self.dayKey($0.createdAt) == plan.day }.map(\.score)
         let done = plan.steps.filter { plan.done.contains($0.id) }
+        // Beyond the plan: steps the learner added, and the second half of a lesson finished without waiting for the next day.
+        let whole = done.filter { step in
+            step.item.kind == .lesson && step.item.part == 1 && !plan.steps.contains { $0.item.id == step.item.id && $0.item.part == 2 }
+                && progress.lessons[step.item.id]?.completedAt.map { Self.dayKey($0) } == plan.day
+        }
+        let extra = (done.filter { plan.added?.contains($0.id) ?? false } + whole).reduce(0) { $0 + $1.item.minutes }
         return PlanMemory.Day(day: plan.day, kind: plan.kind, steps: plan.steps.count, done: done.count, feedback: plan.feedback,
-                              score: results.isEmpty ? nil : results.reduce(0, +) / Double(results.count), activities: Array(Set(done.map(\.item.kind.rawValue))).sorted(), passedOver: plan.passedOver)
+                              score: results.isEmpty ? nil : results.reduce(0, +) / Double(results.count), activities: Array(Set(done.map(\.item.kind.rawValue))).sorted(), passedOver: plan.passedOver, extra: extra > 0 ? extra : nil)
     }
 
     /// What the learner's other devices need in order to show the same day.

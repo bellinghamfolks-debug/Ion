@@ -566,4 +566,16 @@ final class EnglishNova35Tests: XCTestCase {
         XCTAssertGreaterThan(result.lessons, 40)
         XCTAssertGreaterThan(result.kinds.keys.count, 8)
     }
+
+    /// The first questions tell the learner how long a level takes at their pace. That number has to be what really happens.
+    @MainActor
+    func testThePromisedPaceIsTheRealOne() async throws {
+        for minutes in [10, 15, 30] {
+            let days = 126, result = try await year(Learner(name: "pace", minutes: minutes, week: [1, 2, 3, 4, 5], start: .a1, skill: [:], other: 0.78), days: days)
+            let real = Double(result.lessons) / Double(days) * 7, promised = RoadAhead.planned(minutes: minutes, days: 5)
+            print("PACE \(minutes) minutes: \(result.lessons) lessons in \(days) days, \(real) a week, promised \(promised)")
+            XCTAssertGreaterThan(real / promised, 0.8, "\(minutes) minutes: \(real) lessons a week, not \(promised)")
+            XCTAssertLessThan(real / promised, 1.4, "\(minutes) minutes: \(real) lessons a week, not \(promised)")
+        }
+    }
 }

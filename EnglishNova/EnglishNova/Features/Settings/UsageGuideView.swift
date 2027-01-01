@@ -71,6 +71,8 @@ struct UsageGuideView: View {
                    "Leave whenever you like: your place is saved, even inside a lesson, and you go on from the same question."),
                 LE("«غيّر هذه الخطوة» يعطيك غيرها للمهارة نفسها. و«يوم صعب؟» يختصر يومك إلى عشر دقائق. و«عندي وقت أكثر» يضيف خطوة.",
                    "Change this step gives you another for the same skill. A hard day? cuts the day to ten minutes. I have more time adds a step."),
+                LE("إذا انتهى يومك وبقي نصف الدرس، أو لم يكن في يومك درس، وجدت في الصفحة الأخيرة زرًا يكمله. هو اختياري، فيومك مكتمل وسلسلتك محفوظة. وإذا درست أكثر من وقتك ثلاثة أيام دراسة متتالية سألناك: هل نزيد وقتك قليلًا؟",
+                   "When your day is over and half of the lesson is left, or the day had no lesson, a button on the last page goes on with it. It's up to you: the day is complete and your streak is safe. If you study beyond your time on three study days in a row, we ask whether to add a little."),
                 LE("في آخر اليوم سؤال واحد: سهل أم مناسب أم صعب؟ جوابك يغيّر مقدار الجديد في أيامك القادمة، ويمكنك تجاهله.",
                    "At the end there is one question: easy, just right or hard? Your answer changes how much is new in the next days, and you can ignore it."),
                 LE("في الأيام الطويلة استراحات، وفي الأيام القصيرة يُقسم الدرس الطويل على يومين، وتتدرب في بعضها على شيء آخر من التطبيق بدل الدرس.",

@@ -120,6 +120,16 @@ final class EnglishNovaFeatureTests: XCTestCase {
         let close = btn("day.close")
         if check(scrollTo(close), "the day can be closed") { close.tap() }
         check(btn("today.more").waitForExistence(timeout: 10), "Today shows that the day is done")
+        // Half of the lesson is left, and whoever has time may go on with it.
+        let rest = btn("today.lesson")
+        if check(scrollTo(rest), "the rest of the lesson is offered") {
+            shot("day-lesson-offer")
+            rest.tap()
+            if check(btn("الخروج من الدرس").waitForExistence(timeout: 15), "the lesson goes on from the middle") { shot("day-lesson-rest"); exitLesson(toRoot: false) }
+            if check(btn("day.skip").waitForExistence(timeout: 8), "it can still be put away") { btn("day.skip").tap() }
+            if check(scrollTo(btn("day.close")), "and the day is over again") { btn("day.close").tap() }
+            check(!btn("today.lesson").waitForExistence(timeout: 3), "it isn't offered twice")
+        }
         shot("today-done")
     }
 

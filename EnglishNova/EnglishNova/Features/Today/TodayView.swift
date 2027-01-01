@@ -287,6 +287,7 @@ struct DayEndCard: View {
     let plan: DayPlan
     let open: (DayStep) -> Void
     @EnvironmentObject private var container: AppContainer
+    @EnvironmentObject private var settings: AppSettings
     @ObservedObject private var store = DayPlanStore.shared
     @State private var busy = false
     @State private var nothingLeft = false
@@ -307,6 +308,8 @@ struct DayEndCard: View {
             if coach.isStudying { Text(LE("مدرّبك يقرأ نتائج يومك الآن ليجهّز ما بعده. لا تحتاج إلى الانتظار.", "Your coach is reading today's results to prepare what comes next. You don't need to wait.")) }
         }
         .task { await coach.follow(container) }
+        if let step = store.onward { onward(step) }
+        if let minutes = store.longerDay(settings) { longer(minutes) }
         if !done.isEmpty {
             InfoCard(title: LE("كيف كان يومك؟", "How was your day?"), systemImage: "slider.horizontal.3") {
                 if let feedback = plan.feedback {
@@ -336,6 +339,31 @@ struct DayEndCard: View {
         .disabled(busy)
         .accessibilityIdentifier("today.more")
         if nothingLeft { Text(LE("لا خطوة أخرى تناسبك الآن. تجد كل شيء في «تدرّب».", "No other step suits you now. Everything is in Practice.")) }
+    }
+
+    private func onward(_ step: DayStep) -> some View {
+        let time = LE(ArabicCount.minutes(step.item.minutes), "\(step.item.minutes) min"), name = LE(step.item.titleAr, step.item.title)
+        let isRest = step.item.part == 2
+        return InfoCard(title: isRest ? LE("عندك وقت؟ أكمل درسك", "Have time? Finish your lesson") : LE("عندك وقت؟ ابدأ درسك القادم", "Have time? Start your next lesson"), systemImage: "book.fill", tint: AppTheme.accentTeal) {
+            Text(isRest ? LfE("بقي النصف الثاني من «%@».", "The second half of “%@” is left.", name) : LfE("درسك القادم: «%@».", "Your next lesson: “%@”.", name))
+            Text(LE("هذا اختياري: يومك مكتمل وسلسلتك محفوظة.", "It's up to you: your day is complete and your streak is safe.")).font(.footnote).foregroundStyle(.secondary)
+            Button { store.add(step); open(step) } label: {
+                Text(isRest ? LfE("أكمل الدرس، %@", "Finish the lesson, %@", time) : (step.item.part == 1 ? LfE("ابدأ نصف الدرس، %@", "Start half of it, %@", time) : LfE("ابدأ الدرس، %@", "Start the lesson, %@", time)))
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            }
+            .buttonStyle(.borderedProminent)
+            .accessibilityIdentifier("today.lesson")
+        }
+    }
+
+    private func longer(_ minutes: Int) -> some View {
+        let now = settings.effectiveDailyGoalMinutes
+        func text(_ value: Int) -> String { LE(ArabicCount.minutes(value), "\(value) minutes") }
+        return InfoCard(title: LE("هل نزيد وقتك قليلًا؟", "A little more time each day?"), systemImage: "clock.badge.questionmark", tint: AppTheme.accentTeal) {
+            Text(LfE("درست أكثر من وقتك في آخر ثلاثة أيام دراسة. يمكننا أن نجعل يومك %@ من يومك القادم.", "You studied beyond your time on your last three study days. We can make your day %@ from the next one.", text(minutes)))
+            Button(LfE("نعم، %@", "Yes, %@", text(minutes))) { store.answerLongerDay(minutes, settings) }.frame(minHeight: 44).accessibilityIdentifier("today.longer")
+            Button(LfE("لا، يكفيني %@", "No, %@ is enough", text(now))) { store.answerLongerDay(nil, settings) }.frame(minHeight: 44)
+        }
     }
 
     private func thanks(_ feedback: DayFeedback) -> String {

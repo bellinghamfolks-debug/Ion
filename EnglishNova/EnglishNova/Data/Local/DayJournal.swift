@@ -13,6 +13,8 @@ enum DayJournal {
         var took: Double?
         let state: State
         var score: Double?
+        /// The learner asked for it after the day was over.
+        var added: Bool?
     }
 
     struct Record: Codable, Equatable {
@@ -47,7 +49,7 @@ enum DayJournal {
         let steps = plan.steps.map { step -> Step in
             let state: Step.State = plan.done.contains(step.id) ? .done : (plan.skipped.contains(step.id) ? .skipped : .open)
             return Step(key: step.id, skill: step.item.skill.rawValue, reason: step.reason.kind.rawValue, rule: step.rule, minutes: step.item.minutes, took: plan.took?[step.id],
-                        state: state, score: state == .done ? score(step) : nil)
+                        state: state, score: state == .done ? score(step) : nil, added: plan.added?.contains(step.id) == true ? true : nil)
         }
         let present = Set(plan.steps.map(\.id)), changed = plan.rejected.subtracting(present).sorted().map { Step(key: $0, state: .changed) }
         let rules = Set((plan.facts?.targets ?? []).compactMap(TargetTopic.init(rawValue:)).flatMap(\.grammar)).union(plan.steps.filter { [.probe, .check, .grammar].contains($0.item.kind) }.map(\.item.id))

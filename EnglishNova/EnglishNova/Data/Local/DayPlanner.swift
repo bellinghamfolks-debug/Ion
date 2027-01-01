@@ -616,6 +616,22 @@ enum DayPlanner {
         return DayStep(item: item, reason: StepReason(kind: .added, detail: item.skill.rawValue), block: plan.steps.map(\.block).max() ?? 0)
     }
 
+    /// What is left of the lesson, or the next one when the day had none: for whoever has a few more minutes after a day that is already complete.
+    static func onward(in plan: DayPlan, next: StudyItem?) -> DayStep? {
+        guard let next, plan.isFinished, !plan.isExam, [.study, .comeback].contains(plan.kind), plan.feedback != .hard else { return nil }
+        let step: DayStep
+        if next.part == 2 {
+            step = DayStep(item: next, reason: StepReason(kind: .secondHalf), block: 0)
+        } else if plan.steps.contains(where: { $0.item.kind == .lesson && plan.done.contains($0.id) }) {
+            return nil
+        } else if plan.goal < 15 {
+            step = DayStep(item: next.firstHalf, reason: StepReason(kind: .firstHalf), block: 0)
+        } else {
+            step = DayStep(item: next, reason: StepReason(kind: .nextLesson), block: 0)
+        }
+        return plan.steps.contains { $0.id == step.id } || plan.rejected.contains(step.id) ? nil : step
+    }
+
     /// The best thing to do now among these kinds.
     /// `among`: the rows of the door that asked, for the kinds that are screens.
     static func suggestion(kinds: Set<StudyItem.Kind>, among rows: Set<String>? = nil, _ input: Input) -> DayStep? {

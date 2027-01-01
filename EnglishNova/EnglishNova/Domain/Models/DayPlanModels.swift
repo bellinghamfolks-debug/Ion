@@ -119,6 +119,8 @@ struct DayPlan: Codable, Equatable {
     var eased: Bool?
     /// Rules that wanted a place in it and got none (`DayRule`).
     var passedOver: [String]?
+    /// Steps the learner asked for after the day was over.
+    var added: Set<String>?
     /// Minutes that steps really took, by their id.
     var took: [String: Double]?
     /// What the planner knew when it made the day.
@@ -158,6 +160,8 @@ struct DayPlan: Codable, Equatable {
         result.rested = rested.union(other.rested)
         result.rejected = rejected.union(other.rejected)
         result.feedback = result.feedback ?? feedback ?? other.feedback
+        let more = (added ?? []).union(other.added ?? []).intersection(ids)
+        result.added = more.isEmpty ? nil : more
         result.took = (other.took ?? [:]).merging(took ?? [:]) { max($0, $1) }
         if result.took?.isEmpty == true { result.took = nil }
         result.eased = eased == true || other.eased == true ? true : nil
@@ -195,6 +199,8 @@ struct PlanMemory: Codable, Equatable {
         var score: Double?
         var activities: [String] = []
         var passedOver: [String]?
+        /// Minutes of study beyond the plan, because the learner wanted more.
+        var extra: Int?
     }
 
     static let kept = 60
@@ -250,6 +256,16 @@ struct PlanMemory: Codable, Equatable {
             if ages.count >= 3, (ages.min() ?? 99) < 7 { resting.insert(kind) }
         }
         return (later, resting)
+    }
+
+    /// A longer day, for whoever studied beyond the plan on three study days in a row. Never done without asking, and asked at most once in two weeks.
+    func longerDay(than goal: Int, today: String, asked: String?) -> Int? {
+        guard goal < 60, let now = DayPlanStore.date(of: today) else { return nil }
+        func age(_ day: String) -> Double { DayPlanStore.date(of: day).map { now.timeIntervalSince($0) / 86_400 } ?? 99 }
+        if let asked, age(asked) < 13.5 { return nil }
+        let last = days.filter { $0.day <= today && $0.kind == .study && $0.done > 0 }.suffix(3)
+        guard last.count == 3, last.last?.day == today, age(last.first?.day ?? "") < 15, last.allSatisfy({ ($0.extra ?? 0) >= 3 && $0.feedback != .hard }) else { return nil }
+        return goal + (goal < 30 ? 5 : 15)
     }
 
     /// After a week or more away, the days grow back: half, three quarters, nearly whole, whole.

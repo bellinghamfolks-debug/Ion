@@ -10,8 +10,8 @@ settings:
     SWIFT_VERSION: 5.10
     DEVELOPMENT_TEAM: ""
     CODE_SIGN_STYLE: Automatic
-    CURRENT_PROJECT_VERSION: 79
-    MARKETING_VERSION: 3.6.0
+    CURRENT_PROJECT_VERSION: 80
+    MARKETING_VERSION: 3.7.0
     INFOPLIST_KEY_CFBundleDisplayName: EnglishNova
     INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
     INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true

@@ -133,8 +133,13 @@ struct DayPlan: Codable, Equatable {
     func isOver(_ step: DayStep) -> Bool { done.contains(step.id) || skipped.contains(step.id) }
     var minutes: Int { steps.reduce(0) { $0 + $1.item.minutes } }
     var minutesLeft: Int { steps.filter { !isOver($0) }.reduce(0) { $0 + $1.item.minutes } }
-    /// The study the day was made for: without its rests, and without what the learner added to it.
-    var target: Int { min(goal, steps.filter { added?.contains($0.id) != true }.reduce(0) { $0 + $1.item.minutes }) }
+    /// The time that the learner gave the day, without its rests: a full day by their own choice, a shorter one after an absence. A day that was made
+    /// lighter asks for no more than its own steps, and what the learner added makes no day longer.
+    var target: Int {
+        let planned = min(goal, steps.filter { added?.contains($0.id) != true }.reduce(0) { $0 + $1.item.minutes })
+        guard let facts, eased != true, kind != .short else { return planned }
+        return max(5, min(goal, facts.minutes) - breaks.reduce(0, +))
+    }
     /// Minutes really spent inside its steps.
     var spent: Double { (took ?? [:]).values.reduce(0, +) }
     /// Whoever was faster than expected still has this much of their own time. Nil when it isn't worth a step, or on a day that should stay light.

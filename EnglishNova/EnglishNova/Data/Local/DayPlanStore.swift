@@ -385,8 +385,10 @@ final class DayPlanStore: ObservableObject {
         nextLesson = next.map(memory.paced)
         tomorrow = (1...7).lazy.compactMap { offset -> Tomorrow? in
             guard let date = calendar.date(byAdding: .day, value: offset, to: now) else { return nil }
-            let kind = week.kind(of: date)
+            var kind = week.kind(of: date)
             guard kind != .rest else { return nil }
+            // A beginner has nothing to review yet, and that day will be one of study (`kind(on:)`).
+            if kind == .review, !Self.hasBasics(facts.progress) { kind = .study }
             return Tomorrow(days: offset, weekday: calendar.component(.weekday, from: date), kind: kind,
                             lesson: kind == .study ? next.map { LE($0.titleAr, $0.title) } : nil, secondHalf: next?.part == 2)
         }.first

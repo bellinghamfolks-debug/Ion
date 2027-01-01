@@ -151,4 +151,21 @@ final class ShortDayTests: XCTestCase {
         for _ in 0..<25 { memory.timed(.grammar, planned: memory.paced(grammar).minutes, actual: 9) }
         XCTAssertEqual(Double(memory.paced(grammar).minutes), 9, accuracy: 1)
     }
+
+    func testTheTimeIsTheLearnersAndNotTheSumOfTheSteps() {
+        func facts(_ minutes: Int) -> DayFacts {
+            DayFacts(minutes: minutes, load: 0, due: 0, newWords: 0, openMistakes: 0, checks: 0, memory: 1, targets: [], levels: [:], weights: [:], waited: [:], coach: false)
+        }
+        var day = plan([lesson(part: 1, minutes: 6), say])
+        XCTAssertEqual(day.target, 8)
+        day.facts = facts(10)
+        XCTAssertEqual(day.target, 10, "ten minutes were chosen, whatever the steps add up to")
+        XCTAssertEqual(day.timeLeft(studied: 3), 7)
+        day.eased = true
+        XCTAssertEqual(day.target, 8, "a lighter day stays lighter")
+        var long = plan([lesson(minutes: 12), say], goal: 60)
+        long.facts = facts(45)
+        long.breaks = [3]
+        XCTAssertEqual(long.target, 42, "a day after an absence is shorter, and rests are not study")
+    }
 }

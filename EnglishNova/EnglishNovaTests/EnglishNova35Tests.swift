@@ -367,10 +367,13 @@ final class EnglishNova35Tests: XCTestCase {
     func testTheRoadAheadFollowsTheLearnersPace() throws {
         let a2 = try XCTUnwrap(BundledContentLoader().loadCatalog().levels.first { $0.level == .a2 }), path = a2.units.flatMap(\.lessons)
         let week = StudyWeek(days: [1, 2, 3, 4, 5], review: 7)
-        let new = RoadAhead.make(course: a2, progress: UserProgressSnapshot(), cards: [], rules: [], week: week, minutes: 45, now: day(0))
+        let new = RoadAhead.make(course: a2, progress: UserProgressSnapshot(), cards: [], rules: [], week: week, minutes: 240, now: day(0))
         XCTAssertFalse(new.isMeasured)
-        XCTAssertEqual(new.lessonsPerWeek, 5)
-        XCTAssertTrue(new.stops.contains { if case .levelTest = $0.kind { return true } else { return false } }, "sixty lessons at five a week are twelve weeks")
+        XCTAssertEqual(new.lessonsPerWeek, 7, accuracy: 0.01)
+        XCTAssertTrue(new.stops.contains { if case .levelTest = $0.kind { return true } else { return false } }, "sixty lessons at seven a week are nine weeks")
+        let usual = RoadAhead.make(course: a2, progress: UserProgressSnapshot(), cards: [], rules: [], week: week, minutes: 45, now: day(0))
+        XCTAssertEqual(usual.lessonsPerWeek, 4, accuracy: 0.01)
+        XCTAssertFalse(usual.stops.contains { if case .levelTest = $0.kind { return true } else { return false } }, "at four a week the test is more than three months away, so it isn't promised")
         var progress = UserProgressSnapshot()
         for (index, lesson) in path.prefix(8).enumerated() { progress.lessons[lesson.id] = LessonProgress(lessonID: lesson.id, completedAt: day(-27 + Double(index) * 3), bestScore: 0.8, attempts: 1, earnedPoints: 1) }
         let slow = RoadAhead.make(course: a2, progress: progress, cards: [], rules: [], week: week, minutes: 45, now: day(0))

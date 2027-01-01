@@ -12,6 +12,10 @@ final class SpeechService: ObservableObject {
         case failed(String)
     }
 
+    /// The app's own voice and the learner's microphone are never open at the same time: what the app says would be written down as theirs.
+    private(set) static weak var current: SpeechService?
+    static func closeMicrophone() { if let current, current.state == .listening { current.stop() } }
+
     @Published private(set) var state: State = .idle
     @Published private(set) var transcript = ""
     @Published private(set) var segments: [SpeechSegmentSnapshot] = []
@@ -23,21 +27,33 @@ final class SpeechService: ObservableObject {
     private var request: SFSpeechAudioBufferRecognitionRequest?
     private var task: SFSpeechRecognitionTask?
     private var startedAt: Date?
+    /// One recording. Words that arrive for an older one belong to an older question, and are dropped.
+    private(set) var session = 0
+    private var hasTap = false
+    private var holdsAudio = false
+
+    init() { Self.current = self }
 
     func requestPermissions() async -> Bool {
         state = .requestingPermission
+        let before = session
         let speech = await withCheckedContinuation { continuation in
             SFSpeechRecognizer.requestAuthorization { continuation.resume(returning: $0) }
         }
         let microphone = await MicrophonePermission.request()
         let granted = speech == .authorized && microphone
+        // Something newer already owns the microphone.
+        guard before == session else { return granted }
         state = granted ? .idle : .failed("يلزم السماح بالميكروفون والتعرف على الكلام.")
         if !granted { FeedbackSoundEngine.shared.play(.failure) }
         return granted
     }
 
     func start(localeIdentifier: String = "en-US") async {
+        let before = session
         guard await requestPermissions() else { return }
+        // The learner went on to something else while iOS was asking for permission.
+        guard before == session else { return }
         finishRecognition(playFeedback: false)
         transcript = ""
         segments = []
@@ -52,6 +68,7 @@ final class SpeechService: ObservableObject {
         }
 
         let audioSession = AVAudioSession.sharedInstance()
+        holdsAudio = true
         do {
             // .playAndRecord (not .record) keeps the output path alive so the
             // tutor's TTS can still be heard while the mic is capturing. .record
@@ -84,28 +101,22 @@ final class SpeechService: ObservableObject {
             node.installTap(onBus: 0, bufferSize: 1024, format: format) { buffer, _ in
                 request.append(buffer)
             }
+            hasTap = true
             engine.prepare()
             try engine.start()
-            startedAt = .now
-            state = .listening
+            let mine = open()
             FeedbackSoundEngine.shared.play(.recordingStart)
             task = recognizer?.recognitionTask(with: request) { [weak self] result, error in
                 Task { @MainActor in
-                    guard let self else { return }
-                    if let result {
-                        self.transcript = result.bestTranscription.formattedString
-                        self.segments = result.bestTranscription.segments.map {
-                            SpeechSegmentSnapshot(
-                                text: $0.substring,
-                                timestamp: $0.timestamp,
-                                duration: $0.duration,
-                                confidence: $0.confidence
-                            )
-                        }
+                    let segments = result?.bestTranscription.segments.map {
+                        SpeechSegmentSnapshot(
+                            text: $0.substring,
+                            timestamp: $0.timestamp,
+                            duration: $0.duration,
+                            confidence: $0.confidence
+                        )
                     }
-                    if error != nil || result?.isFinal == true {
-                        self.finishRecognition(playFeedback: true)
-                    }
+                    self?.heard(result?.bestTranscription.formattedString, segments ?? [], isOver: error != nil || result?.isFinal == true, in: mine)
                 }
             }
         } catch {
@@ -114,11 +125,30 @@ final class SpeechService: ObservableObject {
         }
     }
 
+    /// A new recording begins. Returns its number.
+    func open() -> Int {
+        session += 1
+        startedAt = .now
+        state = .listening
+        return session
+    }
+
+    func heard(_ text: String?, _ segments: [SpeechSegmentSnapshot], isOver: Bool, in recording: Int) {
+        guard recording == session else { return }
+        if let text {
+            transcript = text
+            self.segments = segments
+        }
+        if isOver { finishRecognition(playFeedback: true) }
+    }
+
     func stop() {
         finishRecognition(playFeedback: true)
     }
 
+    /// Nothing heard so far counts any more. A microphone that is still open is closed: otherwise it would go on adding to the old words.
     func resetTranscript() {
+        if state == .listening || state == .requestingPermission { finishRecognition(playFeedback: false) }
         transcript = ""
         segments = []
         elapsedTime = 0
@@ -126,17 +156,21 @@ final class SpeechService: ObservableObject {
 
     private func finishRecognition(playFeedback: Bool) {
         let wasListening = state == .listening
+        session += 1
         if let startedAt {
             elapsedTime = max(elapsedTime, Date().timeIntervalSince(startedAt))
         }
         startedAt = nil
         if engine.isRunning { engine.stop() }
-        engine.inputNode.removeTap(onBus: 0)
+        if hasTap { engine.inputNode.removeTap(onBus: 0) }
+        hasTap = false
         request?.endAudio()
         task?.cancel()
         request = nil
         task = nil
-        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+        // Only what was taken is given back: a voice that is speaking isn't cut off by a microphone that was never open.
+        if holdsAudio { try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation) }
+        holdsAudio = false
         if case .failed = state {} else { state = .idle }
         if playFeedback && wasListening {
             FeedbackSoundEngine.shared.play(.recordingStop)

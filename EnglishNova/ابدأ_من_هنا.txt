@@ -1,4 +1,4 @@
-EnglishNova، الإصدار 3.7.0 (البناء 80)
+EnglishNova، الإصدار 3.8.0 (البناء 82)
 
 طريقة البناء على Mac:
 1. ثبّت XcodeGen، وافتح مجلد EnglishNova في الطرفية، ثم اكتب: xcodegen generate

@@ -234,7 +234,7 @@ struct ShadowingCoachView: View {
         Task {
             await container.learningMemoryRepository.recordPronunciation(value)
             await container.progressRepository.recordSkill(.practicalCommunication, correct: value.overall >= 0.72, at: .now)
-            for word in value.needsPractice.prefix(2) where !word.expected.isEmpty {
+            for word in value.needsPractice.prefix(4) where !word.expected.isEmpty {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,
                     category: L("النطق"),
@@ -245,7 +245,8 @@ struct ShadowingCoachView: View {
                     explanationAr: word.tipAr ?? LE("قل الكلمة وحدها ببطء، ثم داخل الجملة.", "Say the word slowly on its own, then inside the sentence."),
                     createdAt: .now,
                     reviewCount: 0,
-                    resolved: false
+                    resolved: false,
+                    basis: .heard
                 ))
             }
         }

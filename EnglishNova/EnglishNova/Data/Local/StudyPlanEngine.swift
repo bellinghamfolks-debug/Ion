@@ -80,7 +80,7 @@ enum StudyPlanEngine {
         }
         return Dictionary(uniqueKeysWithValues: skills.map { skill in
             let sessions = recent.filter { $0.domain == skill }
-            let score = Recency.average(sessions.map { ($0.score, $0.createdAt) }, now: input.now) ?? 0.5
+            let score = Recency.average(sessions.filter { $0.isMeasured != false }.map { ($0.score, $0.createdAt) }, now: input.now) ?? 0.5
             var weight = max(0.35, 1.35 - score)
             if sessions.contains(where: { calendar.isDate($0.createdAt, inSameDayAs: yesterday) }) { weight *= 0.8 }
             if !sessions.contains(where: { input.now.timeIntervalSince($0.createdAt) < 7 * 86_400 }) { weight *= 1.25 }

@@ -22,7 +22,8 @@ enum LessonMistakeFactory {
             explanationAr: exercise.display(exercise.explanationAr),
             createdAt: now,
             reviewCount: 0,
-            resolved: false
+            resolved: false,
+            basis: exercise.type == .speak ? .heard : nil
         )
     }
 

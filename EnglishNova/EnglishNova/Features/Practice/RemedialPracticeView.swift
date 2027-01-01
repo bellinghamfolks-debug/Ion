@@ -80,6 +80,7 @@ struct RemedialPracticeView: View {
                 .padding()
             }
         }
+        .microphone(container.speechService, question: index, answered: answered)
         .accessibilityAction(.magicTap) {
             if let text = current.speechText, !text.isEmpty { container.textToSpeech.speak(text) }
         }

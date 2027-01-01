@@ -1,8 +1,8 @@
 {
   "project": "EnglishNova",
   "batch": 5,
-  "version": "3.7.0",
-  "build": 80,
+  "version": "3.8.0",
+  "build": 82,
   "minimumIOS": "17.0",
   "generatedDate": "2026-10-05",
   "recoveryVerified": false,
@@ -11,8 +11,8 @@
     "curriculumSHA256": "5494e3d4216159ff373a9c5906ce196385f4a4f2ecb564748b5412fb7e646ed4",
     "translationsSHA256": "bb55a183adb5abed2af99c38d05304e4d8139f766620e1610e15cfa7598b3bfc"
   },
-  "swiftSourceFiles": 213,
-  "testFiles": 36,
+  "swiftSourceFiles": 215,
+  "testFiles": 38,
   "levels": 6,
   "lessons": 360,
   "a0Lessons": 60,

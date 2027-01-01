@@ -130,7 +130,8 @@ enum LearningPathwayCatalog {
         for milestone in pathway.milestones {
             let relevant = sessions.filter { milestone.requiredDomains.contains($0.domain) }
             let countProgress = min(1, Double(relevant.count) / Double(max(1, milestone.requiredSessions)))
-            let average = relevant.isEmpty ? 0 : relevant.map(\.score).reduce(0, +) / Double(relevant.count)
+            let measured = relevant.filter { $0.isMeasured != false }
+            let average = measured.isEmpty ? 0 : measured.map(\.score).reduce(0, +) / Double(measured.count)
             let scoreProgress = min(1, average / max(0.01, milestone.requiredAverageScore))
             let value = countProgress * 0.65 + scoreProgress * 0.35
             if value >= 0.999 {
@@ -249,8 +250,9 @@ enum AdvancedAnalyticsEngine {
         let activity = progress.activity.filter { $0.date.startOfDay >= start && $0.date.startOfDay <= end }
         let sessions = progress.practiceSessions.filter { $0.createdAt >= start && $0.createdAt < end.addingTimeInterval(86_400) }
         let activeDays = Set(activity.map { $0.date.startOfDay } + sessions.map { $0.createdAt.startOfDay }).count
-        let average = sessions.isEmpty ? 0 : sessions.map(\.score).reduce(0, +) / Double(sessions.count)
-        let grouped = Dictionary(grouping: sessions, by: \.domain).mapValues { values in
+        let measured = sessions.filter { $0.isMeasured != false }
+        let average = measured.isEmpty ? 0 : measured.map(\.score).reduce(0, +) / Double(measured.count)
+        let grouped = Dictionary(grouping: measured, by: \.domain).mapValues { values in
             values.map(\.score).reduce(0, +) / Double(values.count)
         }
         let strongest = grouped.max { $0.value < $1.value }?.key

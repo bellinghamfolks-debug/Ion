@@ -138,6 +138,15 @@ struct LearningMistake: Codable, Hashable, Identifiable {
     let createdAt: Date
     var reviewCount: Int
     var resolved: Bool
+    /// Nil: the learner typed or chose the answer, and the correction is the right one.
+    var basis: Basis?
+
+    enum Basis: String, Codable {
+        /// Speech recognition wrote the answer down, and may have misheard it.
+        case heard
+        /// The correction is only an example of a good answer.
+        case model
+    }
 }
 
 struct ConversationMemoryEntry: Codable, Hashable, Identifiable {

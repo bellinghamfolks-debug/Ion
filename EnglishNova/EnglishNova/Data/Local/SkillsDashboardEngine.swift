@@ -87,7 +87,7 @@ enum SkillsDashboardEngine {
                 evidence += metric.attempts
             }
             // Each practice session counts like four answers.
-            let sessions = progress.practiceSessions.filter { $0.domain == skill.domain }.prefix(30)
+            let sessions = progress.measuredSessions.filter { $0.domain == skill.domain }.prefix(30)
             for session in sessions {
                 weighted += min(1, max(0, session.score)) * 4
                 weight += 4

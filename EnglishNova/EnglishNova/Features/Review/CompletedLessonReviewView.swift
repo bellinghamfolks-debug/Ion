@@ -181,6 +181,7 @@ struct LessonReviewSessionView: View {
                 "This review result will not be saved if you exit now."
             ))
         }
+        .microphone(container.speechService, question: model.currentIndex, answered: model.answered)
         .task(id: model.currentIndex) {
             guard model.phase == .review,
                   settings.autoPlayLessonAudio,

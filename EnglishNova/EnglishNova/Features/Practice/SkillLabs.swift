@@ -394,7 +394,8 @@ struct WritingStudioView: View {
                     explanationAr: value.improvementsAr.joined(separator: " "),
                     createdAt: .now,
                     reviewCount: 0,
-                    resolved: false
+                    resolved: false,
+                    basis: .model
                 ))
             }
         }

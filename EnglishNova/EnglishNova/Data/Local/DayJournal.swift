@@ -41,7 +41,7 @@ enum DayJournal {
     private static let most = 31
 
     static func make(_ plan: DayPlan, progress: UserProgressSnapshot, cards: [ReviewCard], minutes: Int, version: String, now: Date = .now) -> Record {
-        let today = progress.practiceSessions.filter { DayPlanStore.dayKey($0.createdAt) == plan.day }
+        let today = progress.measuredSessions.filter { DayPlanStore.dayKey($0.createdAt) == plan.day }
         func score(_ step: DayStep) -> Double? {
             let value = step.item.kind == .lesson ? progress.lessons[step.item.id].flatMap { $0.completedAt == nil ? nil : $0.bestScore } : today.first { $0.sourceID == step.item.resultID }?.score
             return value.map { ($0 * 100).rounded() / 100 }

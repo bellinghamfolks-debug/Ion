@@ -28,6 +28,7 @@ final class TextToSpeechService: NSObject, ObservableObject, AVSpeechSynthesizer
     }
 
     private func speakInternal(_ text: String, language: String, rate: Float) {
+        SpeechService.closeMicrophone()
         stop()
         let current = UUID()
         request = current

@@ -116,6 +116,8 @@ struct PracticeSessionRecord: Codable, Hashable, Identifiable {
     let minutes: Int
     let createdAt: Date
     let details: [String]
+    /// False: it was done, and nobody can say how well. Its score only keeps the day going. Nil: measured.
+    var isMeasured: Bool?
 }
 
 /// One time something learned was asked again days later. Kept so that the app can say how much really stays.

@@ -204,6 +204,8 @@ enum LearningTargets {
 
     static func topic(of mistake: LearningMistake, titles: [String: String] = [:]) -> TargetTopic? {
         if ["النطق", "Pronunciation"].contains(mistake.category) { return sound(expected: mistake.correction, heard: mistake.learnerAnswer) }
+        // A sentence that a machine wrote down proves no rule of grammar or spelling, and a model answer proves nothing at all.
+        if mistake.basis != nil { return nil }
         if let topic = compare(answer: mistake.learnerAnswer, correction: mistake.correction, prompt: mistake.prompt) { return topic }
         // A sentence missed inside a grammar lesson belongs to that lesson's rule.
         guard let lesson = titles[mistake.source] else { return nil }

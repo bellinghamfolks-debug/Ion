@@ -62,6 +62,7 @@ struct LessonPlayerView: View {
         }
         .screenBackground()
         .diagnosticsScreen("Lesson")
+        .microphone(container.speechService, question: model.currentIndex, answered: model.answered)
         .navigationTitle(LE(model.lesson.titleAr, model.lesson.titleEn))
         .navigationBarTitleDisplayMode(.inline)
         .navigationBarBackButtonHidden(model.phase == .lesson)
@@ -171,6 +172,7 @@ struct LessonPlayerView: View {
     private func replayAudio() {
         guard model.phase == .lesson else { return }
         let text = model.current.speechText ?? model.current.promptEn ?? (model.current.type == .flashcard ? model.current.answer : nil)
+        if container.speechService.state == .listening { container.speechService.stop() }
         if let text, !text.isEmpty { container.textToSpeech.speak(text) }
     }
 

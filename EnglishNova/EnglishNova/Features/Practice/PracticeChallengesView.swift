@@ -440,7 +440,8 @@ struct InterviewQuestionView: View {
                     explanationAr: result.feedbackAr.joined(separator: " "),
                     createdAt: .now,
                     reviewCount: 0,
-                    resolved: false
+                    resolved: false,
+                    basis: .model
                 ))
             }
         }

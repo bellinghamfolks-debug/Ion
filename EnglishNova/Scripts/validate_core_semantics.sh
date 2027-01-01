@@ -226,6 +226,8 @@ swiftc -parse-as-library -o "$TMP/validate" \
   EnglishNova/Data/Local/LessonDuration.swift \
   EnglishNova/Data/Local/LearningPlanner.swift \
   EnglishNova/Data/Local/ConversationLibrary.swift \
+  EnglishNova/Data/Local/SpokenNames.swift \
+  EnglishNova/Data/Local/Evidence.swift \
   EnglishNova/Data/Local/InteractiveStoryLibrary.swift \
   "$TMP/SemanticValidation.swift"
 mkdir -p "$TMP/home"

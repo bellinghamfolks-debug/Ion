@@ -268,10 +268,7 @@ enum PersonalizationEngine {
     }
 
     private static func frequentWeakWords(in reports: [PronunciationReport]) -> [String] {
-        let words = reports.flatMap { report in
-            report.words.filter { $0.issue == .substituted || $0.issue == .omitted || $0.issue == .close }.map(\.expected)
-        }.filter { !$0.isEmpty }
-        return groupedCounts(words).map(\.0)
+        Evidence.weakWords(in: reports)
     }
 
     private static func mostFrequent(_ values: [String]) -> String? {

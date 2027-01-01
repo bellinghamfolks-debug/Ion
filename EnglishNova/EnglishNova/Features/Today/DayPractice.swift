@@ -70,7 +70,7 @@ struct SayItView: View {
         guard !saved, sentences.allSatisfy({ said.contains($0.id) }) else { return }
         saved = true
         // Saying it without an assessment is practice, not proof.
-        Task { await container.finishedLibrary("day-say", title: LE("جملتان بصوتك", "Two sentences aloud"), domain: .speaking, level: session.selectedLevel.rawValue, score: 0.7, minutes: 2) }
+        Task { await container.finishedLibrary("day-say", title: LE("جملتان بصوتك", "Two sentences aloud"), domain: .speaking, level: session.selectedLevel.rawValue, score: 0.7, minutes: 2, measured: false) }
     }
 
     static func pick(from lesson: Lesson?) -> [VocabularyWord] {

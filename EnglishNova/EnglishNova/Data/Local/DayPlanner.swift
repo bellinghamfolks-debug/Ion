@@ -472,9 +472,9 @@ enum DayPlanner {
             guard let last = sessions.map(\.createdAt).max() else { return StepReason(kind: .untried, detail: item.skill.rawValue) }
             let days = Calendar.current.dateComponents([.day], from: last.startOfDay, to: input.now.startOfDay).day ?? 0
             if days >= 7 { return StepReason(kind: .rested, count: days, detail: item.skill.rawValue) }
-            let recent = sessions.filter { input.now.timeIntervalSince($0.createdAt) < 21 * 86_400 }
+            let recent = sessions.filter { $0.isMeasured != false && input.now.timeIntervalSince($0.createdAt) < 21 * 86_400 }
             let average = recent.map(\.score).reduce(0, +) / Double(max(1, recent.count))
-            if average < 0.75, weights.max(by: { $0.value < $1.value })?.key == item.skill {
+            if !recent.isEmpty, average < 0.75, weights.max(by: { $0.value < $1.value })?.key == item.skill {
                 return StepReason(kind: .weakest, count: Int((average * 100).rounded()), detail: item.skill.rawValue)
             }
             if item.returning > 0 { return StepReason(kind: .returning, count: item.returning) }

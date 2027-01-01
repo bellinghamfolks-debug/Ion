@@ -249,7 +249,7 @@ final class DayPlanStore: ObservableObject {
     /// The learner is tired, or today's work is too hard: seen from the results of the day itself, while there is still time to change it.
     private func ease(_ container: AppContainer, _ facts: Facts, now: Date) async {
         guard let plan, plan.kind == .study, !plan.isExam, plan.started, !plan.isFinished, plan.eased != true else { return }
-        let today = facts.progress.practiceSessions.filter { Calendar.current.isDate($0.createdAt, inSameDayAs: now) }.sorted { $0.createdAt > $1.createdAt }.map(\.score)
+        let today = facts.progress.measuredSessions.filter { Calendar.current.isDate($0.createdAt, inSameDayAs: now) }.sorted { $0.createdAt > $1.createdAt }.map(\.score)
         guard Self.isStruggling(today) else { return }
         let input = await self.input(container, facts, minutes: max(10, plan.minutesLeft), kind: .study, now: now)
         guard let lighter = DayPlanner.eased(plan, input) else { return }
@@ -616,7 +616,7 @@ final class DayPlanStore: ObservableObject {
     }
 
     private func summary(of plan: DayPlan) -> PlanMemory.Day {
-        let results = progress.practiceSessions.filter { Self.dayKey($0.createdAt) == plan.day }.map(\.score)
+        let results = progress.measuredSessions.filter { Self.dayKey($0.createdAt) == plan.day }.map(\.score)
         let done = plan.steps.filter { plan.done.contains($0.id) }
         // Only real minutes say that somebody has more time than they chose.
         let extra = plan.day == Self.dayKey(.now) ? Int(studied) - plan.goal : memory.days.last { $0.day == plan.day }?.extra ?? 0

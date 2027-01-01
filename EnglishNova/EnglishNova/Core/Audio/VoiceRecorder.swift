@@ -21,6 +21,8 @@ final class VoiceRecorder: NSObject, ObservableObject {
     private var timer: Timer?
     private var holdsAudio = false
     private var levels: [Float] = []
+    /// Whether somebody still waits for the recording that is about to begin.
+    private var request = 0
     private var limit = 60.0
     private var onLimit: (() -> Void)?
     private var interruption: UUID?
@@ -30,9 +32,13 @@ final class VoiceRecorder: NSObject, ObservableObject {
     func start(limit: Double, onLimit: (() -> Void)? = nil) async {
         guard !isRecording else { return }
         failure = nil
+        request += 1
+        let mine = request
         let allowed = await withCheckedContinuation { continuation in
             AVAudioApplication.requestRecordPermission { continuation.resume(returning: $0) }
         }
+        // The screen was left while iOS asked: no microphone opens behind the learner's back.
+        guard mine == request, !isRecording else { return }
         guard allowed else { failure = .permission; return }
         guard AudioCenter.shared.begin(.recording) else { failure = .unavailable; return }
         holdsAudio = true
@@ -90,6 +96,7 @@ final class VoiceRecorder: NSObject, ObservableObject {
     }
 
     func cancel() {
+        request += 1
         recorder?.stop()
         try? FileManager.default.removeItem(at: file)
         release()

@@ -12,6 +12,10 @@ final class SpeechService: ObservableObject {
         case failed(String)
     }
 
+    /// The app's own voice and the learner's microphone are never open at the same time: what the app says would be written down as theirs.
+    private(set) static weak var current: SpeechService?
+    static func closeMicrophone() { if let current, current.state == .listening { current.stop() } }
+
     @Published private(set) var state: State = .idle
     @Published private(set) var transcript = ""
     @Published private(set) var segments: [SpeechSegmentSnapshot] = []
@@ -27,6 +31,8 @@ final class SpeechService: ObservableObject {
     private(set) var session = 0
     private var hasTap = false
     private var holdsAudio = false
+
+    init() { Self.current = self }
 
     func requestPermissions() async -> Bool {
         state = .requestingPermission

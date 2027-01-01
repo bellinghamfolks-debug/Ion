@@ -221,7 +221,7 @@ enum SkillLevels {
         for skill in AdvancedSkillDomain.allCases {
             var index = min(here + 1, max(here - 1, proven[skill].map(AdaptivePlacementEngine.index(of:)) ?? here))
             // What was done since the test says more than the test.
-            let recent = progress.practiceSessions.filter { $0.domain == skill && now.timeIntervalSince($0.createdAt) < 45 * 86_400 }.prefix(6)
+            let recent = progress.measuredSessions.filter { $0.domain == skill && now.timeIntervalSince($0.createdAt) < 45 * 86_400 }.prefix(6)
             let average = Recency.average(recent.map { ($0.score, $0.createdAt) }, now: now) ?? 0
             let hard = recent.filter { AdaptivePlacementEngine.index(of: $0.level) >= index }.count
             if recent.count >= 5, average >= 0.88, hard >= 4 { index += 1 } else if recent.count >= 4, average <= 0.5 { index -= 1 }

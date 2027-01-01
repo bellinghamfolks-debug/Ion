@@ -243,6 +243,6 @@ struct SoundDrillView: View {
         saved = true
         // Repeating without an assessment is practice, not proof: it passes, and no more.
         let score = scores.isEmpty ? 0.7 : Double(scores.values.reduce(0, +)) / Double(scores.count) / 100
-        Task { await container.finishedLibrary(drill.id, title: drill.titleAr, domain: .speaking, level: container.session.selectedLevel.rawValue, score: score, minutes: 8) }
+        Task { await container.finishedLibrary(drill.id, title: drill.titleAr, domain: .speaking, level: container.session.selectedLevel.rawValue, score: score, minutes: 8, measured: !scores.isEmpty) }
     }
 }

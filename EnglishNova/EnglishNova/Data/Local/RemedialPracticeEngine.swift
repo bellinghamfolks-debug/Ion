@@ -23,7 +23,7 @@ enum LessonMistakeFactory {
             createdAt: now,
             reviewCount: 0,
             resolved: false,
-            spoken: exercise.type == .speak ? true : nil
+            basis: exercise.type == .speak ? .heard : nil
         )
     }
 

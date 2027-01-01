@@ -12,6 +12,8 @@ final class VoiceAnswer {
     private var heard = ""
     private var lastChange = Date()
     private var cancelled = false
+    /// One answer. Words that arrive late belong to the one before.
+    private var turn = 0
 
     static func permitted() async -> Bool {
         let speech = await withCheckedContinuation { continuation in
@@ -26,6 +28,8 @@ final class VoiceAnswer {
     func hear(expected: String, seconds: Double, locale: String = "en-US") async -> String {
         cancelled = false
         heard = ""
+        turn += 1
+        let mine = turn
         guard let recognizer = SFSpeechRecognizer(locale: Locale(identifier: locale)), recognizer.isAvailable else { return "" }
         let request = SFSpeechAudioBufferRecognitionRequest()
         request.shouldReportPartialResults = true
@@ -43,7 +47,7 @@ final class VoiceAnswer {
         task = recognizer.recognitionTask(with: request) { [weak self] result, _ in
             guard let text = result?.bestTranscription.formattedString else { return }
             Task { @MainActor in
-                guard let self, self.heard != text else { return }
+                guard let self, self.turn == mine, self.heard != text else { return }
                 self.heard = text
                 self.lastChange = Date()
             }
@@ -54,6 +58,7 @@ final class VoiceAnswer {
             try? await Task.sleep(nanoseconds: 100_000_000)
         }
         finish()
+        turn += 1
         return heard
     }
 

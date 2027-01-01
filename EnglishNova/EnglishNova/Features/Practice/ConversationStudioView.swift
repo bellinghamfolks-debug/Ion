@@ -248,7 +248,8 @@ struct ConversationSessionView: View {
                     explanationAr: result.feedbackAr,
                     createdAt: .now,
                     reviewCount: 0,
-                    resolved: false
+                    resolved: false,
+                    basis: .model
                 )
                 await container.learningMemoryRepository.recordMistake(mistake)
             }
@@ -347,6 +348,8 @@ private struct VoiceCoachSessionView: View {
     @State private var ideaEvaluation: ConversationEvaluation?
     @State private var coachReply: VoiceCoachReply?
     @State private var scores: [Double] = []
+    /// Whether the learner said the model answer, so that its words can be compared one by one.
+    @State private var followedModel = false
     @State private var isEvaluating = false
     @State private var isFinished = false
     @State private var statusMessage: String?
@@ -583,11 +586,13 @@ private struct VoiceCoachSessionView: View {
     ) -> some View {
         InfoCard(title: L("مراجعة الكلام"), systemImage: "chart.bar.doc.horizontal.fill") {
             AccessibleProgressView(
-                title: Lf("النتيجة الكلية %@٪", "\(Int(report.overall * 100))"),
-                value: report.overall
+                title: Lf("النتيجة الكلية %@٪", "\(Int((scores.last ?? report.overall) * 100))"),
+                value: scores.last ?? report.overall
             )
-            LabeledContent(L("دقة الكلمات"), value: "\(Int(report.accuracy * 100))٪")
-            LabeledContent(L("اكتمال الجملة"), value: "\(Int(report.completeness * 100))٪")
+            if followedModel {
+                LabeledContent(L("دقة الكلمات"), value: "\(Int(report.accuracy * 100))٪")
+                LabeledContent(L("اكتمال الجملة"), value: "\(Int(report.completeness * 100))٪")
+            }
             LabeledContent(L("الطلاقة"), value: "\(Int(report.fluency * 100))٪")
             LabeledContent(L("السرعة"), value: Lf("%@ كلمة في الدقيقة", "\(Int(report.wordsPerMinute))"))
             LabeledContent(L("تغطية أفكار الموقف"), value: "\(Int(ideaEvaluation.score * 100))٪")
@@ -654,8 +659,10 @@ private struct VoiceCoachSessionView: View {
         statusMessage = nil
         defer { isEvaluating = false }
 
+        // Their own answer is as good as the model. Only somebody who said the model can have left out its words.
+        let saidModel = StringSimilarity.score(turn.sampleAnswer, transcript) >= 0.6
         let localReport = PronunciationAnalyzer.analyze(
-            target: turn.sampleAnswer,
+            target: saidModel ? turn.sampleAnswer : transcript,
             recognized: transcript,
             accent: settings.accentVariant,
             duration: speechService.elapsedTime,
@@ -664,8 +671,9 @@ private struct VoiceCoachSessionView: View {
         let localIdeas = ConversationLibrary.evaluate(transcript, for: turn)
         report = localReport
         ideaEvaluation = localIdeas
-        let combinedScore = localReport.overall * 0.65 + localIdeas.score * 0.35
+        let combinedScore = saidModel ? localReport.overall * 0.65 + localIdeas.score * 0.35 : localIdeas.score * 0.75 + localReport.fluency * 0.25
         scores.append(combinedScore)
+        followedModel = saidModel
 
         let memory = await container.learningMemoryRepository.snapshot()
         let request = VoiceCoachRequest(
@@ -691,7 +699,7 @@ private struct VoiceCoachSessionView: View {
             partnerLine = combinedScore >= 0.55 ? turn.responseOnSuccess : turn.responseOnRetry
         }
 
-        await container.learningMemoryRepository.recordPronunciation(localReport)
+        if saidModel { await container.learningMemoryRepository.recordPronunciation(localReport) }
         await container.learningMemoryRepository.recordConversation(.init(
             id: UUID().uuidString,
             scenarioID: scenario.id,
@@ -733,7 +741,8 @@ private struct VoiceCoachSessionView: View {
                 explanationAr: localIdeas.feedbackAr,
                 createdAt: .now,
                 reviewCount: 0,
-                resolved: false
+                resolved: false,
+                basis: .model
             ))
         }
     }
@@ -743,7 +752,7 @@ private struct VoiceCoachSessionView: View {
             isFinished = true
             let score = scores.isEmpty ? 0.7 : scores.reduce(0, +) / Double(scores.count)
             Task {
-                await container.finishedLibrary(scenario.id, title: scenario.titleAr, domain: .speaking, level: scenario.level.rawValue, score: score, minutes: 10)
+                await container.finishedLibrary(scenario.id, title: scenario.titleAr, domain: .speaking, level: scenario.level.rawValue, score: score, minutes: 10, measured: !scores.isEmpty)
                 await container.didPractise("voice")
             }
             if forceSpeak { handsFree = false }

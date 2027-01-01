@@ -133,8 +133,10 @@ actor ProgressRepository: ProgressRepositoryProtocol {
         value.practiceSessions = Array(value.practiceSessions.prefix(1_000))
         if replacedExisting == nil {
             var metric = value.skills[session.domain.languageSkill] ?? SkillProgress(skill: session.domain.languageSkill)
-            metric.attempts += 1
-            if session.score >= 0.70 { metric.correct += 1 }
+            if session.isMeasured != false {
+                metric.attempts += 1
+                if session.score >= 0.70 { metric.correct += 1 }
+            }
             metric.lastPracticedAt = session.createdAt
             value.skills[session.domain.languageSkill] = metric
             value.knowledgeStates[session.sourceID] = MasteryEngine.updatedState(
@@ -232,7 +234,7 @@ actor LearningMemoryRepository: LearningMemoryRepositoryProtocol {
     func snapshot() async -> LearnerMemorySnapshot {
         if let cached { return cached }
         let value = (try? await store.read(LearnerMemorySnapshot.self, from: key)) ?? LearnerMemorySnapshot()
-        cached = sanitized(value)
+        cached = Evidence.cleaned(sanitized(value))
         return cached ?? LearnerMemorySnapshot()
     }
 
@@ -245,6 +247,7 @@ actor LearningMemoryRepository: LearningMemoryRepositoryProtocol {
 
     func recordMistake(_ mistake: LearningMistake) async {
         var value = await snapshot()
+        guard let mistake = Evidence.checked(mistake, reports: value.pronunciationReports) else { return }
         if let index = value.mistakes.firstIndex(where: {
             $0.category == mistake.category && $0.prompt.caseInsensitiveCompare(mistake.prompt) == .orderedSame && !$0.resolved
         }) {

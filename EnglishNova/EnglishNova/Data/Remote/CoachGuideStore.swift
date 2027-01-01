@@ -54,13 +54,15 @@ final class CoachGuideStore: ObservableObject {
 
     // MARK: - When a study is worth its price
 
-    /// Once a day: when the day's plan is over, or the next morning if it never was. Nil when there is nothing new to read.
+    /// Once a day: when the day's plan is over, or the next morning if it never was. Once more if the learner went on and did as much again, so that
+    /// nobody is told about half of their day. Nil when there is nothing new to read.
     nonisolated static func occasion(guide: CoachGuide?, results: [Date], dayIsOver: Bool, told: Bool, now: Date = .now) -> String? {
         let today = DayPlanStore.dayKey(now)
         if told { return today + "/told/\(results.count)" }
         let since = guide?.date ?? .distantPast
         let new = results.filter { $0 > since }
-        guard new.count >= leastResults, guide?.day != today, let newest = new.max() else { return nil }
+        guard new.count >= leastResults, let newest = new.max() else { return nil }
+        if guide?.day == today { return dayIsOver ? today + "/more" : nil }
         if dayIsOver { return today + "/end" }
         return newest < Calendar.current.startOfDay(for: now) ? today + "/morning" : nil
     }
@@ -75,12 +77,19 @@ final class CoachGuideStore: ObservableObject {
         if lastRead.map({ Date().timeIntervalSince($0) > 6 * 3_600 }) ?? true { await read(token) }
         let day = DayPlanStore.shared, told = defaults.bool(forKey: Self.toldKey)
         let results = day.progress.practiceSessions.map(\.createdAt) + day.progress.lessons.values.compactMap(\.completedAt)
-        if let occasion = Self.occasion(guide: guide, results: results, dayIsOver: day.plan.map { $0.isFinished && !$0.done.isEmpty } ?? false, told: told),
+        if let occasion = Self.occasion(guide: guide, results: results, dayIsOver: isOver(day), told: told),
            occasion != defaults.string(forKey: Self.triedKey), await container.progressSyncService.push(showFeedback: false) {
             defaults.set(occasion, forKey: Self.triedKey)
             await study(container, token)
         }
         await day.refresh(container)
+    }
+
+    /// The steps are done, and the learner isn't still going on with the time they have left.
+    private func isOver(_ day: DayPlanStore) -> Bool {
+        guard let plan = day.plan, plan.isFinished, !plan.done.isEmpty else { return false }
+        let last = day.progress.practiceSessions.first?.createdAt ?? .distantPast
+        return day.timeLeft == nil || Date().timeIntervalSince(last) > 600
     }
 
     private func study(_ container: AppContainer, _ token: String) async {

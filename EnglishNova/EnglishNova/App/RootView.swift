@@ -78,6 +78,8 @@ struct MainTabView: View {
         .task { await router.openWaiting() }
         .task { await DayService.shared.start(container) }
         .onChange(of: scenePhase) { _, phase in
+            // Nobody is listened to while the app is away from the screen.
+            if phase == .background { SpeechService.closeMicrophone() }
             // An episode that goes on in the earphones is still study.
             if phase == .background, AudioCenter.shared.mode == nil { StudyClock.leave() }
             if phase == .active { StudyClock.comeBack() }

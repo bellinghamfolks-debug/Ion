@@ -234,8 +234,7 @@ struct ShadowingCoachView: View {
         Task {
             await container.learningMemoryRepository.recordPronunciation(value)
             await container.progressRepository.recordSkill(.practicalCommunication, correct: value.overall >= 0.72, at: .now)
-            let earlier = await container.learningMemoryRepository.snapshot().pronunciationReports
-            for word in value.needsPractice.filter({ !$0.expected.isEmpty && PronunciationAnalyzer.isHabit($0.expected, in: earlier) }).prefix(2) {
+            for word in value.needsPractice.prefix(4) where !word.expected.isEmpty {
                 await container.learningMemoryRepository.recordMistake(.init(
                     id: UUID().uuidString,
                     category: L("النطق"),
@@ -247,7 +246,7 @@ struct ShadowingCoachView: View {
                     createdAt: .now,
                     reviewCount: 0,
                     resolved: false,
-                    spoken: true
+                    basis: .heard
                 ))
             }
         }

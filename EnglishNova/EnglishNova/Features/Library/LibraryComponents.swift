@@ -84,11 +84,13 @@ struct QuizBlock: View {
 }
 
 extension AppContainer {
+    /// `measured` false: it was done and nobody can say how well. Its score passes the day and counts for nothing else.
     /// Records a finished library item: it counts in the daily minutes, the skill, the synced progress and the weekly report.
-    func finishedLibrary(_ id: String, title: String, domain: AdvancedSkillDomain, level: String, score: Double, minutes: Int) async {
+    func finishedLibrary(_ id: String, title: String, domain: AdvancedSkillDomain, level: String, score: Double, minutes: Int, measured: Bool = true) async {
         await progressRepository.recordPracticeSession(.init(
             id: UUID().uuidString, domain: domain, sourceID: LibraryBookmarks.knowledgeID(id), titleAr: title,
-            level: CEFRLevel(rawValue: level) ?? .a1, score: score, minutes: StudyClock.minutes(usual: minutes), createdAt: .now, details: []
+            level: CEFRLevel(rawValue: level) ?? .a1, score: score, minutes: StudyClock.minutes(usual: minutes), createdAt: .now, details: [],
+            isMeasured: measured ? nil : false
         ))
         // Today's news and braille are practice of their own in the day's plan.
         for (prefix, activity) in [("news-", "news"), ("braille-", "braille")] where id.hasPrefix(prefix) { await didPractise(activity) }

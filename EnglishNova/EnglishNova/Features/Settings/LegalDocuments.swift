@@ -14,7 +14,7 @@ struct LegalSection: Identifiable {
 }
 
 enum LegalDocuments {
-    static var updated: String { LE("تاريخ السريان: 31 ديسمبر 2026. الإصدار 3.7.", "Effective date: 31 December 2026. Version 3.7.") }
+    static var updated: String { LE("تاريخ السريان: 31 ديسمبر 2026. الإصدار 3.8.", "Effective date: 31 December 2026. Version 3.8.") }
     private static let contact = "ubdallahalrashdee@gmail.com"
 
     // MARK: - Privacy

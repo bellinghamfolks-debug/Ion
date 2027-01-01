@@ -25,8 +25,8 @@ final class SpeechServiceTests: XCTestCase {
     func testAMisheardSentenceIsMarkedAsHeard() throws {
         let lessons = try BundledContentLoader().loadCatalog().levels.flatMap(\.units).flatMap(\.lessons).flatMap(\.exercises)
         let spoken = try XCTUnwrap(lessons.first { $0.type == .speak }), written = try XCTUnwrap(lessons.first { $0.type.isGraded && $0.type != .speak })
-        XCTAssertEqual(LessonMistakeFactory.make(lessonID: "l", source: "s", exercise: spoken, response: "x").spoken, true)
-        XCTAssertNil(LessonMistakeFactory.make(lessonID: "l", source: "s", exercise: written, response: "x").spoken)
+        XCTAssertEqual(LessonMistakeFactory.make(lessonID: "l", source: "s", exercise: spoken, response: "x").basis, .heard)
+        XCTAssertNil(LessonMistakeFactory.make(lessonID: "l", source: "s", exercise: written, response: "x").basis)
     }
 
     func testANameIsSpelledByTheMachineAndNotByTheLearner() {

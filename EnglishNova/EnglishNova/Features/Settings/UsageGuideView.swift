@@ -377,6 +377,8 @@ struct UsageGuideView: View {
                    "The assessment listens to your voice itself, not to a transcript, and says which sound in which word to change and how. It is an educational estimate."),
                 LE("«النبر والنغمة والكلام السريع»: لماذا تُسمع gonna بدل going to، وأي كلمة تُقال أقوى.",
                    "Stress, tune and fast speech: why going to sounds like gonna, and which word is said more strongly."),
+                LE("حين تتكلم يكتب التطبيق ما سمعه، وقد يخطئ السمع. لذلك لا يُحسب عليك اسم كُتب بشكل آخر، ولا كلمة تعثرت مرة واحدة. ويُغلق الميكروفون وحده حين تتحقق من إجابتك أو تنتقل أو تخرج من التطبيق.",
+                   "When you speak, the app writes down what it heard, and it can mishear. So a name written another way is not held against you, nor is a word that went wrong once. The microphone closes by itself when you check your answer, move on or leave the app."),
                 LE("«دقيقة بلا توقف» تقيس سرعتك وصمتك من التسجيل، و«صوتي كل شهر» يحفظ على جهازك تسجيلًا للنص نفسه لتسمع الفرق.",
                    "One minute non-stop measures your speed and pauses from the recording, and My voice each month keeps a recording of the same text on your device so you hear the difference.")
             ]

@@ -96,7 +96,7 @@ final class CoachGuideStore: ObservableObject {
         isStudying = true
         defer { isStudying = false }
         let day = DayPlanStore.shared
-        let candidates = await day.candidates(container).map { Candidate(key: $0.key, level: $0.level, minutes: $0.minutes, title: $0.title) }
+        let candidates = await day.candidates(container).map { Candidate(key: $0.key, level: $0.level, minutes: $0.minutes, title: LE($0.titleAr, $0.title)) }
         let body = StudyBody(day: DayPlanStore.dayKey(.now), days: Array(day.memory.days.suffix(14)), candidates: candidates, asked: AskedAbout.all(), language: Localizer.shared.isEnglish ? "en" : "ar")
         do {
             let answer = try await api.send(path: "guide/study", method: "POST", body: body, response: Answer.self, bearerToken: token)

@@ -251,7 +251,7 @@ struct AIExerciseView: View {
             titleAr: title,
             level: session.selectedLevel,
             score: scoreRatio,
-            minutes: max(2, questions.count),
+            minutes: StudyClock.minutes(usual: max(2, questions.count)),
             createdAt: .now,
             details: [
                 Lf("إجابات صحيحة: %@ من %@", "\(correctCount)", "\(questions.count)"),

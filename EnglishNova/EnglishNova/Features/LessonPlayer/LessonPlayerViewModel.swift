@@ -16,10 +16,10 @@ final class LessonPlayerViewModel: ObservableObject {
 
     let lesson: Lesson
     @Published private(set) var steps: [Step]
-    @Published var currentIndex = 0 { didSet { shownAt = Date() } }
+    @Published var currentIndex = 0 { didSet { shownAt = StudyClock.now } }
     /// Boredom or fatigue detected: answers became quick and wrong, or the learner stalled.
     @Published var suggestsBreak = false
-    private var shownAt = Date()
+    private var shownAt = StudyClock.now
     private var quickWrongStreak = 0
     private var breakOffered = false
     @Published var selectedAnswer = ""
@@ -28,7 +28,7 @@ final class LessonPlayerViewModel: ObservableObject {
     @Published var answered = false
     @Published var lastWasCorrect = false
     @Published var phase: Phase = .lesson
-    @Published var startedAt = Date()
+    @Published var startedAt = StudyClock.now
     @Published private(set) var evidence: [LessonExerciseEvidence] = []
     /// Graded items answered wrongly on the first attempt.
     @Published private(set) var missed: [Exercise] = []
@@ -65,7 +65,7 @@ final class LessonPlayerViewModel: ObservableObject {
         guard place.index < baseCount || !missed.isEmpty else { missed = []; return }
         evidence = place.evidence
         correctCount = place.correct
-        startedAt = Date().addingTimeInterval(-min(7_200, max(0, place.seconds)))
+        startedAt = StudyClock.now.addingTimeInterval(-min(7_200, max(0, place.seconds)))
         if place.index >= baseCount {
             retryRoundStarted = true
             steps.append(contentsOf: missed.map { Step(exercise: $0, isRetry: true) })
@@ -80,12 +80,12 @@ final class LessonPlayerViewModel: ObservableObject {
         let next = min(baseCount, currentIndex + (answered ? 1 : 0))
         guard next > 0 else { return }
         LessonPlaces.save(lesson.id, LessonPlace(index: next, count: baseCount, evidence: evidence, missed: missed.map(\.id), correct: correctCount,
-                                                 seconds: Date().timeIntervalSince(startedAt)))
+                                                 seconds: StudyClock.now.timeIntervalSince(startedAt)))
     }
 
     /// The first half's time is counted on its own day.
     func countedHalf() {
-        startedAt = Date()
+        startedAt = StudyClock.now
         savePlace()
     }
 
@@ -156,7 +156,7 @@ final class LessonPlayerViewModel: ObservableObject {
 
     /// Three quick wrong answers in a row usually mean guessing out of boredom or tiredness.
     private func noteAnswerPace(correct: Bool) {
-        let seconds = Date().timeIntervalSince(shownAt)
+        let seconds = StudyClock.now.timeIntervalSince(shownAt)
         quickWrongStreak = (!correct && seconds < 2.5) ? quickWrongStreak + 1 : 0
         if quickWrongStreak >= 3 { offerBreak() }
     }
@@ -203,7 +203,7 @@ final class LessonPlayerViewModel: ObservableObject {
         isRetry && (currentIndex == 0 || !steps[currentIndex - 1].isRetry)
     }
 
-    var elapsedMinutes: Int { max(1, Int(Date().timeIntervalSince(startedAt) / 60)) }
+    var elapsedMinutes: Int { max(1, Int(StudyClock.now.timeIntervalSince(startedAt) / 60)) }
 
     /// Chance-level baseline for receptive scoring. Matching n pairs at random
     /// is right with probability 1/n!, so it is treated as n! options.

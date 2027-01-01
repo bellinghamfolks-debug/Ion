@@ -79,7 +79,76 @@ final class ShortDayTests: XCTestCase {
         func months(_ minutes: Int, _ days: Set<Int>) -> Double { 60 / RoadAhead.planned(minutes: minutes, days: days.count) * 7 / 30.4 }
         XCTAssertGreaterThan(months(10, five), months(15, five))
         XCTAssertGreaterThan(months(15, five), months(30, five))
+        XCTAssertGreaterThan(months(5, five), months(10, five))
         XCTAssertGreaterThan(months(10, five), months(10, week))
-        for minutes in [5, 10, 15, 30, 60, 240] { XCTAssertFalse(RoadAhead.levelTime(minutes: minutes, days: five).hasPrefix("0")) }
+        XCTAssertGreaterThan(RoadAhead.planned(minutes: 120, days: 5, level: .a1), RoadAhead.planned(minutes: 120, days: 5, level: .b1), "beginners take two lessons on long days")
+        // Five days a week have five study days; the sixth is for review.
+        XCTAssertEqual(RoadAhead.levelTime(minutes: 30, days: five, level: .a2), LE("3 أشهر ونصف", "3.5 months"))
+        XCTAssertEqual(RoadAhead.levelTime(minutes: 10, days: five, level: .a2), LE("10 أشهر", "10 months"))
+        XCTAssertEqual(RoadAhead.levelTime(minutes: 90, days: five, level: .a1), LE("شهرين", "2 months"))
+    }
+
+    // MARK: - Time really spent
+
+    override func tearDown() { StudyClock.reset(); super.tearDown() }
+
+    func testTheClockStandsStillWhileTheAppIsAway() {
+        StudyClock.reset()
+        let start = Date(timeIntervalSince1970: 1_790_000_000)
+        func at(_ minutes: Double) -> Date { start.addingTimeInterval(minutes * 60) }
+        XCTAssertEqual(StudyClock.minutes(usual: 15, at: at(0)), 15, "nothing was measured")
+        StudyClock.begin(at: at(0))
+        XCTAssertEqual(StudyClock.minutes(usual: 15, at: at(5)), 5, "five minutes are five minutes")
+        StudyClock.begin(at: at(5))
+        StudyClock.leave(at: at(8))
+        StudyClock.leave(at: at(9))
+        StudyClock.comeBack(at: at(68))
+        XCTAssertEqual(StudyClock.minutes(usual: 15, at: at(70)), 5, "an hour in a pocket is not study")
+        XCTAssertEqual(StudyClock.minutes(usual: 4, at: at(70.1)), 1, "the same minutes are not counted twice")
+        StudyClock.begin(at: at(71))
+        XCTAssertEqual(StudyClock.minutes(usual: 6, at: at(200)), 12, "a screen left open says nothing")
+    }
+
+    func testWhoeverIsFastKeepsTheirTime() {
+        let items = [StudyItem(id: "review", kind: .review, skill: .vocabulary, level: "A1", title: "r", titleAr: "r", minutes: 3), lesson(minutes: 10), say]
+        var day = plan(items, goal: 15)
+        day.took = [items[0].key: 1, items[1].key: 4, items[2].key: 0.5]
+        XCTAssertEqual(day.target, 15)
+        XCTAssertEqual(day.timeLeft(studied: day.spent), 9)
+        XCTAssertNil(day.timeLeft(studied: 12), "less than four minutes is nothing to begin with")
+        let more = StudyItem(id: "talk", kind: .talk, skill: .speaking, level: "A1", title: "t", titleAr: "t", minutes: 9)
+        day.steps.append(DayStep(item: more, reason: StepReason(kind: .added), block: 0))
+        day.added = [more.key]
+        XCTAssertNil(day.timeLeft(studied: day.spent), "the day isn't over while a step waits")
+        day.done.insert(more.key)
+        day.took?[more.key] = 9
+        XCTAssertEqual(day.target, 15, "what was added doesn't make the day longer")
+        XCTAssertNil(day.timeLeft(studied: day.spent))
+        day.took = [:]
+        day.feedback = .hard
+        XCTAssertNil(day.timeLeft(studied: 2))
+        XCTAssertNil(plan(items, goal: 15, kind: .review).timeLeft(studied: 2), "a light day stays light")
+    }
+
+    func testWhoeverIsSlowDoesNotOweTheRest() {
+        let items = [lesson(minutes: 10), say, StudyItem(id: "g", kind: .grammar, skill: .grammar, level: "A1", title: "g", titleAr: "g", minutes: 8)]
+        var day = plan(items, goal: 20, done: false)
+        XCTAssertFalse(day.isOverTime(studied: 25), "nothing is finished yet")
+        day.done = [items[0].key]
+        XCTAssertFalse(day.isOverTime(studied: 12))
+        XCTAssertTrue(day.isOverTime(studied: 20))
+        day.done = Set(items.map(\.key))
+        XCTAssertFalse(day.isOverTime(studied: 40))
+        day.stopped = true
+        XCTAssertNil(day.timeLeft(studied: 0))
+        XCTAssertNil(DayPlanner.onward(in: day, next: lesson("next")))
+    }
+
+    func testTheDaysReachTheLearnersRealSpeed() {
+        var memory = PlanMemory()
+        let grammar = StudyItem(id: "g", kind: .grammar, skill: .grammar, level: "A1", title: "g", titleAr: "g", minutes: 15)
+        // Nine minutes for what the app expects to take fifteen.
+        for _ in 0..<25 { memory.timed(.grammar, planned: memory.paced(grammar).minutes, actual: 9) }
+        XCTAssertEqual(Double(memory.paced(grammar).minutes), 9, accuracy: 1)
     }
 }

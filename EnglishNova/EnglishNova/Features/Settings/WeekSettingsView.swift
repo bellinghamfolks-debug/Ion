@@ -16,7 +16,7 @@ struct WeekSettingsView: View {
                     .accessibilityIdentifier("week.minutes")
             } footer: {
                 Text(isExam ? L("مسار IELTS 6.0 يحافظ على 180 دقيقة يوميًا على الأقل، لذلك لا يعمل الاختصار داخله.") : LE("يتغير يومك فورًا، وما أنجزته يبقى.", "Your day changes at once, and what you finished stays.") + " "
-                     + LfE("بهذا الوقت تنهي مستوى من ستين درسًا في نحو %@.", "With this much time a level of sixty lessons takes about %@.", RoadAhead.levelTime(minutes: settings.effectiveDailyGoalMinutes, days: settings.week.days)))
+                     + LfE("بهذا الوقت تنهي مستوى من ستين درسًا في نحو %@.", "With this much time a level of sixty lessons takes about %@.", RoadAhead.levelTime(minutes: settings.effectiveDailyGoalMinutes, days: settings.week.days, level: session.selectedLevel)))
             }
 
             Section {

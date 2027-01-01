@@ -249,6 +249,9 @@ final class DiagnosticsCenter: NSObject, MXMetricManagerSubscriber, @unchecked S
 extension View {
     /// Records that this screen was opened (for diagnostics).
     func diagnosticsScreen(_ name: String) -> some View {
-        onAppear { DiagnosticsCenter.shared.screen(name) }
+        onAppear {
+            DiagnosticsCenter.shared.screen(name)
+            if StudyClock.menus.contains(name) { StudyClock.begin() }
+        }
     }
 }

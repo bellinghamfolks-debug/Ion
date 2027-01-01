@@ -78,6 +78,9 @@ struct MainTabView: View {
         .task { await router.openWaiting() }
         .task { await DayService.shared.start(container) }
         .onChange(of: scenePhase) { _, phase in
+            // An episode that goes on in the earphones is still study.
+            if phase == .background, AudioCenter.shared.mode == nil { StudyClock.leave() }
+            if phase == .active { StudyClock.comeBack() }
             switch phase {
             case .active: Task { await DayService.shared.start(container) }
             // Re-plan reminders with fresh numbers whenever the app leaves the screen.

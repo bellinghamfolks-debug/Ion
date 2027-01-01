@@ -113,7 +113,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
         for _ in 0..<2 where btn("say.done").waitForExistence(timeout: 10) { scrollTo(btn("say.done")); btn("say.done").tap() }
         shot("day-say")
         if check(btn("step.next").waitForExistence(timeout: 10), "Next after speaking") { btn("step.next").tap() }
-        check(app.staticTexts.matching(NSPredicate(format: "label == %@", "انتهى يومك")).firstMatch.waitForExistence(timeout: 10), "the day ends")
+        check(app.staticTexts.matching(NSPredicate(format: "label == %@ OR label == %@", "انتهى يومك", "أنهيت خطوات يومك")).firstMatch.waitForExistence(timeout: 10), "the day ends")
         shot("day-end")
         let feel = btn("today.feel.right")
         if check(scrollTo(feel), "the question at the end") { feel.tap() }
@@ -126,7 +126,7 @@ final class EnglishNovaFeatureTests: XCTestCase {
             shot("day-lesson-offer")
             rest.tap()
             if check(btn("الخروج من الدرس").waitForExistence(timeout: 15), "the lesson goes on from the middle") { shot("day-lesson-rest"); exitLesson(toRoot: false) }
-            if check(btn("day.skip").waitForExistence(timeout: 8), "it can still be put away") { btn("day.skip").tap() }
+            if check(btn("day.skip").waitForExistence(timeout: 8), "it can still be put away") { scrollTo(btn("day.skip")); btn("day.skip").tap() }
             if check(scrollTo(btn("day.close")), "and the day is over again") { btn("day.close").tap() }
             check(!btn("today.lesson").waitForExistence(timeout: 3), "it isn't offered twice")
         }

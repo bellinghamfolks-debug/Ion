@@ -126,7 +126,7 @@ struct UnitTestView: View {
             let counted = value >= UnitMastery.passMark ? value : min(value, DelayedMastery.passMark - 0.01)
             await container.progressRepository.recordPracticeSession(.init(
                 id: UUID().uuidString, domain: .vocabulary, sourceID: stage.isAsked ? DelayedMastery.laterID(id) : id, titleAr: unit.titleAr,
-                level: level, score: counted, minutes: 8, createdAt: .now, details: []))
+                level: level, score: counted, minutes: StudyClock.minutes(usual: 8), createdAt: .now, details: []))
             if value >= Journey.skipMark, complete {
                 let progress = await container.progressRepository.snapshot(), known = unit.lessons.filter { !Journey.isOver($0, progress) }
                 for lesson in known { await container.progressRepository.recordKnowledge(itemID: Journey.skipID(lesson.id), score: value, at: .now) }

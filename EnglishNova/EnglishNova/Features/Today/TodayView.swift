@@ -296,10 +296,10 @@ struct DayEndCard: View {
     @ObservedObject private var coach = CoachGuideStore.shared
 
     var body: some View {
-        InfoCard(title: LE("انتهى يومك", "Your day is done"), systemImage: "trophy.fill", tint: AppTheme.success) {
+        InfoCard(title: store.timeLeft == nil ? LE("انتهى يومك", "Your day is done") : LE("أنهيت خطوات يومك", "You finished today's steps"), systemImage: "trophy.fill", tint: AppTheme.success) {
             if !done.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text(LfE("تدربت اليوم %@، وأنهيت:", "You practised for %@ today, and finished:", LE(ArabicCount.minutes(max(1, store.minutesToday)), "\(max(1, store.minutesToday)) minutes")))
+                    Text(LfE("تدربت اليوم %@، وأنهيت:", "You practised for %@ today, and finished:", LE(ArabicCount.minutes(max(1, Int(store.studied.rounded()))), "\(max(1, Int(store.studied.rounded()))) minutes")))
                     ForEach(done) { step in Label(LE(step.item.titleAr, step.item.title), systemImage: "checkmark") }
                 }
                 .accessibilityElement(children: .combine)
@@ -308,7 +308,7 @@ struct DayEndCard: View {
             if coach.isStudying { Text(LE("مدرّبك يقرأ نتائج يومك الآن ليجهّز ما بعده. لا تحتاج إلى الانتظار.", "Your coach is reading today's results to prepare what comes next. You don't need to wait.")) }
         }
         .task { await coach.follow(container) }
-        if let step = store.onward { onward(step) }
+        if store.timeLeft != nil || store.onward != nil { goOn(store.timeLeft, store.onward) }
         if let minutes = store.longerDay(settings) { longer(minutes) }
         if !done.isEmpty {
             InfoCard(title: LE("كيف كان يومك؟", "How was your day?"), systemImage: "slider.horizontal.3") {
@@ -341,18 +341,48 @@ struct DayEndCard: View {
         if nothingLeft { Text(LE("لا خطوة أخرى تناسبك الآن. تجد كل شيء في «تدرّب».", "No other step suits you now. Everything is in Practice.")) }
     }
 
-    private func onward(_ step: DayStep) -> some View {
-        let time = LE(ArabicCount.minutes(step.item.minutes), "\(step.item.minutes) min"), name = LE(step.item.titleAr, step.item.title)
-        let isRest = step.item.part == 2
-        return InfoCard(title: isRest ? LE("عندك وقت؟ أكمل درسك", "Have time? Finish your lesson") : LE("عندك وقت؟ ابدأ درسك القادم", "Have time? Start your next lesson"), systemImage: "book.fill", tint: AppTheme.accentTeal) {
-            Text(isRest ? LfE("بقي النصف الثاني من «%@».", "The second half of “%@” is left.", name) : LfE("درسك القادم: «%@».", "Your next lesson: “%@”.", name))
-            Text(LE("هذا اختياري: يومك مكتمل وسلسلتك محفوظة.", "It's up to you: your day is complete and your streak is safe.")).font(.footnote).foregroundStyle(.secondary)
-            Button { store.add(step); open(step) } label: {
-                Text(isRest ? LfE("أكمل الدرس، %@", "Finish the lesson, %@", time) : (step.item.part == 1 ? LfE("ابدأ نصف الدرس، %@", "Start half of it, %@", time) : LfE("ابدأ الدرس، %@", "Start the lesson, %@", time)))
-                    .frame(maxWidth: .infinity, minHeight: 44)
+    /// What is left of the learner's own time comes first. Without any, the lesson is only offered.
+    private func goOn(_ left: Int?, _ lesson: DayStep?) -> some View {
+        let lesson = lesson.flatMap { step in left.map { step.item.minutes <= $0 + 4 } ?? true ? step : nil }
+        let isRest = lesson?.item.part == 2, name = lesson.map { LE($0.item.titleAr, $0.item.title) } ?? ""
+        let title = left.map { LfE("بقي من وقتك نحو %@", "About %@ of your time is left", time($0)) }
+            ?? (isRest ? LE("عندك وقت؟ أكمل درسك", "Have time? Finish your lesson") : LE("عندك وقت؟ ابدأ درسك القادم", "Have time? Start your next lesson"))
+        return InfoCard(title: title, systemImage: left == nil ? "book.fill" : "clock.fill", tint: AppTheme.accentTeal) {
+            if left != nil {
+                Text(LfE("درست فعليًا %@ من %@.", "You really studied for %@ of %@.", time(max(1, Int(store.studied.rounded()))), time(plan.target)))
             }
-            .buttonStyle(.borderedProminent)
-            .accessibilityIdentifier("today.lesson")
+            if lesson != nil {
+                Text(isRest ? LfE("بقي النصف الثاني من «%@».", "The second half of “%@” is left.", name) : LfE("درسك القادم: «%@».", "Your next lesson: “%@”.", name))
+            }
+            Button { carryOn(lesson) } label: { Text(lesson.map(lessonTitle) ?? LE("أكمل وقتي", "Use my time")).frame(maxWidth: .infinity, minHeight: 44) }
+                .buttonStyle(.borderedProminent)
+                .disabled(busy)
+                .accessibilityIdentifier(lesson == nil ? "today.time" : "today.lesson")
+            Text(LE("ويمكنك أن تكتفي: يومك مكتمل وسلسلتك محفوظة.", "You can also stop here: your day is complete and your streak is safe.")).font(.footnote).foregroundStyle(.secondary)
+        }
+    }
+
+    private func time(_ value: Int) -> String { LE(ArabicCount.minutes(value), "\(value) min") }
+
+    private func lessonTitle(_ step: DayStep) -> String {
+        switch step.item.part {
+        case 2: return LfE("أكمل الدرس، %@", "Finish the lesson, %@", time(step.item.minutes))
+        case 1: return LfE("ابدأ نصف الدرس، %@", "Start half of it, %@", time(step.item.minutes))
+        default: return LfE("ابدأ الدرس، %@", "Start the lesson, %@", time(step.item.minutes))
+        }
+    }
+
+    private func carryOn(_ lesson: DayStep?) {
+        if let lesson {
+            store.add(lesson)
+            open(lesson)
+            return
+        }
+        guard !busy else { return }
+        busy = true
+        Task {
+            if let step = await store.useTimeLeft(container) { open(step) } else { nothingLeft = true }
+            busy = false
         }
     }
 

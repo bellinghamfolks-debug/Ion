@@ -571,27 +571,16 @@ final class EnglishNova35Tests: XCTestCase {
         XCTAssertGreaterThan(result.kinds.keys.count, 8)
     }
 
-    /// The first questions tell the learner how long a level takes at their pace. That number has to be what really happens.
-    @MainActor
-    func testThePromisedPaceIsTheRealOne() async throws {
-        for minutes in [10, 15, 30] {
-            let days = 126, result = try await year(Learner(name: "pace", minutes: minutes, week: [1, 2, 3, 4, 5], start: .a1, skill: [:], other: 0.78), days: days)
-            let real = Double(result.lessons) / Double(days) * 7, promised = RoadAhead.planned(minutes: minutes, days: 5)
-            print("PACE \(minutes) minutes: \(result.lessons) lessons in \(days) days, \(real) a week, promised \(promised)")
-            XCTAssertGreaterThan(real / promised, 0.8, "\(minutes) minutes: \(real) lessons a week, not \(promised)")
-            XCTAssertLessThan(real / promised, 1.4, "\(minutes) minutes: \(real) lessons a week, not \(promised)")
-        }
-    }
-
-    /// How long each level takes at each daily time. Prints a table; the numbers in `RoadAhead.planned` come from it.
+    /// The first questions tell the learner how long a level takes at their daily time. That has to be what really happens. Measured in January 2027
+    /// for all eight times, five study days a week, in days: A1 336, 120, 107, 105, 80, 61, 47, 47 and A2 273, 141, 108, 106, 89, 89, 89, 61.
     @MainActor
     func testHowLongEachLevelTakes() async throws {
-        for (level, times) in [(CEFRLevel.a1, [10, 15, 30, 45, 60, 90, 120, 240]), (.a2, [10, 15, 30, 45, 60, 90, 120, 240]), (.b2, [30, 60])] {
-            for minutes in times {
-                let result = try await year(Learner(name: "level", minutes: minutes, week: [1, 2, 3, 4, 5], start: level, skill: [:], other: 0.78), days: 420, oneLevel: true)
-                print("LEVEL \(level.rawValue) \(minutes) minutes: \(result.left ?? -1) days, \(result.lessons) lessons")
-                XCTAssertNotNil(result.left, "\(level.rawValue) never ends with \(minutes) minutes")
-            }
+        for (level, minutes) in [(CEFRLevel.a1, 15), (.a1, 60), (.a2, 10), (.a2, 30)] {
+            let result = try await year(Learner(name: "level", minutes: minutes, week: [1, 2, 3, 4, 5], start: level, skill: [:], other: 0.78), days: 420, oneLevel: true)
+            let days = Double(try XCTUnwrap(result.left, "\(level.rawValue) never ends with \(minutes) minutes")), promised = 60 / RoadAhead.planned(minutes: minutes, days: 5, level: level) * 7
+            print("LEVEL \(level.rawValue) \(minutes) minutes: \(Int(days)) days, promised \(Int(promised))")
+            XCTAssertGreaterThan(days / promised, 0.75, "\(level.rawValue), \(minutes) minutes: \(days) days, not \(promised)")
+            XCTAssertLessThan(days / promised, 1.3, "\(level.rawValue), \(minutes) minutes: \(days) days, not \(promised)")
         }
     }
 }

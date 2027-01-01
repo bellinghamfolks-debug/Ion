@@ -26,8 +26,15 @@ struct DayFlowView: View {
                     DayStepScreen(step: step) { next in path = next.map { [$0] } ?? [] }.id(step.id)
                 }
         }
-        .onAppear { DayPlanStore.shared.isOpen = true }
-        .onDisappear { DayPlanStore.shared.isOpen = false }
+        .onAppear {
+            DayPlanStore.shared.isOpen = true
+            DayPlanStore.shared.enter(path.last)
+        }
+        .onChange(of: path) { _, path in DayPlanStore.shared.enter(path.last) }
+        .onDisappear {
+            DayPlanStore.shared.enter(nil)
+            DayPlanStore.shared.isOpen = false
+        }
     }
 }
 
@@ -79,6 +86,13 @@ private struct DayBetweenView: View {
 
     @ViewBuilder
     private func next(_ step: DayStep, _ plan: DayPlan) -> some View {
+        if store.isOverTime {
+            let spent = Int(store.studied.rounded())
+            InfoCard(title: LE("أتممت وقتك اليوم", "Your time for today is complete"), systemImage: "clock.badge.checkmark", tint: AppTheme.success) {
+                Text(LfE("درست فعليًا %@. ما بقي ليس مطلوبًا اليوم، ويعود إليك إن احتجته.", "You really studied for %@. The rest isn't needed today, and comes back if you need it.", LE(ArabicCount.minutes(spent), "\(spent) minutes")))
+                Button(LE("يكفيني اليوم", "That's enough for today")) { store.stop() }.buttonStyle(.borderedProminent).frame(minHeight: 44).accessibilityIdentifier("day.enough")
+            }
+        }
         AccessibleProgressView(title: LfE("الخطوة %@ من %@", "Step %@ of %@", "\(plan.number(of: step))", "\(plan.steps.count)"), value: plan.progress)
         InfoCard(title: step.item.kind.title, systemImage: step.item.kind.icon) {
             Text(LE(step.item.titleAr, step.item.title)).font(.title2.bold())
@@ -133,7 +147,6 @@ private struct DayStepScreen: View {
     @EnvironmentObject private var container: AppContainer
     @ObservedObject private var store = DayPlanStore.shared
     @State private var busy = false
-    @State private var began = Date.now
 
     private var isDone: Bool { store.plan?.done.contains(step.id) ?? false }
     /// Nothing in the app can tell when these are over.
@@ -159,7 +172,7 @@ private struct DayStepScreen: View {
             }
             .onChange(of: isDone) { _, done in
                 guard done else { return }
-                store.timed(step, minutes: Date.now.timeIntervalSince(began) / 60)
+                store.timed(step)
                 AccessibilityNotification.Announcement(LE("اكتملت الخطوة. زر «التالي» أسفل الشاشة.", "Step done. The Next button is at the bottom of the screen.")).post()
             }
     }

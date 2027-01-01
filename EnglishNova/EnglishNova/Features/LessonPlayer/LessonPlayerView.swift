@@ -110,7 +110,7 @@ struct LessonPlayerView: View {
         }
         .onChange(of: model.phase) { _, phase in
             if phase == .result {
-                LessonDuration.record(lesson: model.lesson, seconds: Date().timeIntervalSince(model.startedAt))
+                LessonDuration.record(lesson: model.lesson, seconds: StudyClock.now.timeIntervalSince(model.startedAt))
             }
         }
         .task(id: "stall-\(model.currentIndex)") {
@@ -338,7 +338,7 @@ struct LessonPlayerView: View {
 
                 CoachTipCard(lesson: model.lesson, level: container.session.selectedLevel.rawValue, score: model.score,
                              correct: model.correctCount, total: model.evidence.count,
-                             seconds: Int(Date().timeIntervalSince(model.startedAt)), mistakes: model.coachMistakes)
+                             seconds: Int(StudyClock.now.timeIntervalSince(model.startedAt)), mistakes: model.coachMistakes)
 
                 NavigationLink {
                     LiveTutorCallView(lesson: model.lesson)

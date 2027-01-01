@@ -173,7 +173,7 @@ extension AppContainer {
     func practiced(_ id: String, title: String, domain: AdvancedSkillDomain, score: Double?, minutes: Int) async {
         guard let score else {
             await progressRepository.recordKnowledge(itemID: Activity.resultID(id), score: 1, at: .now)
-            await progressRepository.recordStudyTime(minutes: max(1, minutes), points: 5)
+            await progressRepository.recordStudyTime(minutes: StudyClock.minutes(usual: minutes), points: 5)
             await session.award(points: 5)
             return
         }
@@ -183,7 +183,7 @@ extension AppContainer {
     /// Stress and tune are practised aloud, sentence by sentence, and those have their own results.
     func finishedRhythm(_ id: String, minutes: Int) async {
         await progressRepository.recordKnowledge(itemID: LibraryBookmarks.knowledgeID(id), score: 1, at: .now)
-        await progressRepository.recordStudyTime(minutes: minutes, points: 5)
+        await progressRepository.recordStudyTime(minutes: StudyClock.minutes(usual: minutes), points: 5)
         await session.award(points: 5)
     }
 

@@ -123,6 +123,8 @@ struct DayPlan: Codable, Equatable {
     var added: Set<String>?
     /// Minutes that steps really took, by their id.
     var took: [String: Double]?
+    /// The learner's time was over before the steps were, and they stopped there.
+    var stopped: Bool?
     /// What the planner knew when it made the day.
     var facts: DayFacts?
     var updatedAt = Date.now
@@ -131,6 +133,18 @@ struct DayPlan: Codable, Equatable {
     func isOver(_ step: DayStep) -> Bool { done.contains(step.id) || skipped.contains(step.id) }
     var minutes: Int { steps.reduce(0) { $0 + $1.item.minutes } }
     var minutesLeft: Int { steps.filter { !isOver($0) }.reduce(0) { $0 + $1.item.minutes } }
+    /// The study the day was made for: without its rests, and without what the learner added to it.
+    var target: Int { min(goal, steps.filter { added?.contains($0.id) != true }.reduce(0) { $0 + $1.item.minutes }) }
+    /// Minutes really spent inside its steps.
+    var spent: Double { (took ?? [:]).values.reduce(0, +) }
+    /// Whoever was faster than expected still has this much of their own time. Nil when it isn't worth a step, or on a day that should stay light.
+    func timeLeft(studied: Double) -> Int? {
+        guard isFinished, !isExam, stopped != true, [.study, .comeback].contains(kind), feedback != .hard else { return nil }
+        let left = Int((Double(target) - studied).rounded(.down))
+        return left >= 4 ? left : nil
+    }
+    /// The time is over and steps are left: whoever is slower than expected doesn't owe the rest.
+    func isOverTime(studied: Double) -> Bool { !isFinished && !isExam && !done.isEmpty && minutesLeft >= 3 && studied >= Double(target) }
     var doneCount: Int { steps.filter { done.contains($0.id) }.count }
     var started: Bool { !done.isEmpty || !skipped.isEmpty }
     var isFinished: Bool { !steps.isEmpty && steps.allSatisfy(isOver) }
@@ -199,7 +213,7 @@ struct PlanMemory: Codable, Equatable {
         var score: Double?
         var activities: [String] = []
         var passedOver: [String]?
-        /// Minutes of study beyond the plan, because the learner wanted more.
+        /// Minutes really studied beyond the learner's own time.
         var extra: Int?
     }
 
@@ -217,7 +231,9 @@ struct PlanMemory: Codable, Equatable {
         let ratio = actual / Double(max(1, planned))
         guard ratio > 0.2, ratio < 3 else { return }
         var values = pace ?? [:]
-        values[kind.rawValue] = min(1.7, max(0.6, (values[kind.rawValue] ?? 1) * 0.7 + ratio * 0.3))
+        // `planned` was already measured by the old pace, so the two are multiplied; otherwise it would stop half way to the learner's real speed.
+        let old = values[kind.rawValue] ?? 1
+        values[kind.rawValue] = min(1.7, max(0.5, old * 0.7 + old * ratio * 0.3))
         pace = values
     }
 

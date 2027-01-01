@@ -298,7 +298,7 @@ extension AppContainer {
     func finishedCheck(_ id: String, title: String, domain: AdvancedSkillDomain, level: String, score: Double, minutes: Int) async {
         await progressRepository.recordPracticeSession(.init(
             id: UUID().uuidString, domain: domain, sourceID: DelayedMastery.laterID(id), titleAr: title,
-            level: CEFRLevel(rawValue: level) ?? .a1, score: score, minutes: max(1, minutes), createdAt: .now, details: []
+            level: CEFRLevel(rawValue: level) ?? .a1, score: score, minutes: StudyClock.minutes(usual: minutes), createdAt: .now, details: []
         ))
         await session.award(points: 10 + Int((score * 10).rounded()))
         FeedbackSoundEngine.shared.play(score >= DelayedMastery.passMark ? .milestone : .info)

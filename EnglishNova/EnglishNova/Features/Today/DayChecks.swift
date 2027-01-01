@@ -92,14 +92,14 @@ struct SurpriseView: View {
 extension AppContainer {
     func finishedProbe(_ rule: GrammarLesson, score: Double) async {
         await progressRepository.recordPracticeSession(.init(id: UUID().uuidString, domain: .grammar, sourceID: Diagnosis.probeID(rule.id), titleAr: rule.titleAr, level: CEFRLevel(rawValue: rule.level) ?? .a1,
-                                                             score: score, minutes: 4, createdAt: .now, details: []))
+                                                             score: score, minutes: StudyClock.minutes(usual: 4), createdAt: .now, details: []))
         await session.award(points: 5 + Int((score * 10).rounded()))
         FeedbackSoundEngine.shared.play(.lessonComplete)
     }
 
     func finishedSurprise(_ score: Double) async {
         await progressRepository.recordPracticeSession(.init(id: UUID().uuidString, domain: .vocabulary, sourceID: Surprise.resultID, titleAr: LE("على غير موعد", "Without warning"), level: session.selectedLevel,
-                                                             score: score, minutes: Surprise.minutes, createdAt: .now, details: []))
+                                                             score: score, minutes: StudyClock.minutes(usual: Surprise.minutes), createdAt: .now, details: []))
         await session.award(points: 10 + Int((score * 10).rounded()))
         FeedbackSoundEngine.shared.play(score >= 0.8 ? .milestone : .info)
     }

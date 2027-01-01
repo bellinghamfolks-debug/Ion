@@ -119,8 +119,12 @@ struct DayPlan: Codable, Equatable {
     var eased: Bool?
     /// Rules that wanted a place in it and got none (`DayRule`).
     var passedOver: [String]?
+    /// Steps the learner asked for after the day was over.
+    var added: Set<String>?
     /// Minutes that steps really took, by their id.
     var took: [String: Double]?
+    /// The learner's time was over before the steps were, and they stopped there.
+    var stopped: Bool?
     /// What the planner knew when it made the day.
     var facts: DayFacts?
     var updatedAt = Date.now
@@ -129,6 +133,23 @@ struct DayPlan: Codable, Equatable {
     func isOver(_ step: DayStep) -> Bool { done.contains(step.id) || skipped.contains(step.id) }
     var minutes: Int { steps.reduce(0) { $0 + $1.item.minutes } }
     var minutesLeft: Int { steps.filter { !isOver($0) }.reduce(0) { $0 + $1.item.minutes } }
+    /// The time that the learner gave the day, without its rests: a full day by their own choice, a shorter one after an absence. A day that was made
+    /// lighter asks for no more than its own steps, and what the learner added makes no day longer.
+    var target: Int {
+        let planned = min(goal, steps.filter { added?.contains($0.id) != true }.reduce(0) { $0 + $1.item.minutes })
+        guard let facts, eased != true, kind != .short else { return planned }
+        return max(5, min(goal, facts.minutes) - breaks.reduce(0, +))
+    }
+    /// Minutes really spent inside its steps.
+    var spent: Double { (took ?? [:]).values.reduce(0, +) }
+    /// Whoever was faster than expected still has this much of their own time. Nil when it isn't worth a step, or on a day that should stay light.
+    func timeLeft(studied: Double) -> Int? {
+        guard isFinished, !isExam, stopped != true, [.study, .comeback].contains(kind), feedback != .hard else { return nil }
+        let left = Int((Double(target) - studied).rounded(.down))
+        return left >= 4 ? left : nil
+    }
+    /// The time is over and steps are left: whoever is slower than expected doesn't owe the rest.
+    func isOverTime(studied: Double) -> Bool { !isFinished && !isExam && !done.isEmpty && minutesLeft >= 3 && studied >= Double(target) }
     var doneCount: Int { steps.filter { done.contains($0.id) }.count }
     var started: Bool { !done.isEmpty || !skipped.isEmpty }
     var isFinished: Bool { !steps.isEmpty && steps.allSatisfy(isOver) }
@@ -158,6 +179,8 @@ struct DayPlan: Codable, Equatable {
         result.rested = rested.union(other.rested)
         result.rejected = rejected.union(other.rejected)
         result.feedback = result.feedback ?? feedback ?? other.feedback
+        let more = (added ?? []).union(other.added ?? []).intersection(ids)
+        result.added = more.isEmpty ? nil : more
         result.took = (other.took ?? [:]).merging(took ?? [:]) { max($0, $1) }
         if result.took?.isEmpty == true { result.took = nil }
         result.eased = eased == true || other.eased == true ? true : nil
@@ -195,6 +218,8 @@ struct PlanMemory: Codable, Equatable {
         var score: Double?
         var activities: [String] = []
         var passedOver: [String]?
+        /// Minutes really studied beyond the learner's own time.
+        var extra: Int?
     }
 
     static let kept = 60
@@ -211,7 +236,9 @@ struct PlanMemory: Codable, Equatable {
         let ratio = actual / Double(max(1, planned))
         guard ratio > 0.2, ratio < 3 else { return }
         var values = pace ?? [:]
-        values[kind.rawValue] = min(1.7, max(0.6, (values[kind.rawValue] ?? 1) * 0.7 + ratio * 0.3))
+        // `planned` was already measured by the old pace, so the two are multiplied; otherwise it would stop half way to the learner's real speed.
+        let old = values[kind.rawValue] ?? 1
+        values[kind.rawValue] = min(1.7, max(0.5, old * 0.7 + old * ratio * 0.3))
         pace = values
     }
 
@@ -250,6 +277,16 @@ struct PlanMemory: Codable, Equatable {
             if ages.count >= 3, (ages.min() ?? 99) < 7 { resting.insert(kind) }
         }
         return (later, resting)
+    }
+
+    /// A longer day, for whoever studied beyond the plan on three study days in a row. Never done without asking, and asked at most once in two weeks.
+    func longerDay(than goal: Int, today: String, asked: String?) -> Int? {
+        guard goal < 60, let now = DayPlanStore.date(of: today) else { return nil }
+        func age(_ day: String) -> Double { DayPlanStore.date(of: day).map { now.timeIntervalSince($0) / 86_400 } ?? 99 }
+        if let asked, age(asked) < 13.5 { return nil }
+        let last = days.filter { $0.day <= today && $0.kind == .study && $0.done > 0 }.suffix(3)
+        guard last.count == 3, last.last?.day == today, age(last.first?.day ?? "") < 15, last.allSatisfy({ ($0.extra ?? 0) >= 3 && $0.feedback != .hard }) else { return nil }
+        return goal + (goal < 30 ? 5 : 15)
     }
 
     /// After a week or more away, the days grow back: half, three quarters, nearly whole, whole.

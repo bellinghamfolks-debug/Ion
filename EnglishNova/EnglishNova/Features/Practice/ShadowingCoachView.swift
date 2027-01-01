@@ -268,7 +268,7 @@ struct ShadowingCoachView: View {
                     titleAr: LE("قلّد النطق", "Imitate the pronunciation"),
                     level: session.selectedLevel,
                     score: average,
-                    minutes: max(1, reports.count / 2),
+                    minutes: StudyClock.minutes(usual: max(1, reports.count / 2)),
                     createdAt: .now,
                     details: sentences
                 ))

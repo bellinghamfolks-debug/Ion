@@ -88,7 +88,7 @@ extension AppContainer {
     func finishedLibrary(_ id: String, title: String, domain: AdvancedSkillDomain, level: String, score: Double, minutes: Int) async {
         await progressRepository.recordPracticeSession(.init(
             id: UUID().uuidString, domain: domain, sourceID: LibraryBookmarks.knowledgeID(id), titleAr: title,
-            level: CEFRLevel(rawValue: level) ?? .a1, score: score, minutes: max(1, minutes), createdAt: .now, details: []
+            level: CEFRLevel(rawValue: level) ?? .a1, score: score, minutes: StudyClock.minutes(usual: minutes), createdAt: .now, details: []
         ))
         // Today's news and braille are practice of their own in the day's plan.
         for (prefix, activity) in [("news-", "news"), ("braille-", "braille")] where id.hasPrefix(prefix) { await didPractise(activity) }

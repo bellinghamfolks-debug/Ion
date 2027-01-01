@@ -18,7 +18,7 @@ struct RemedialPracticeView: View {
     @State private var lastWasCorrect = false
     @State private var resolvedCount = 0
     @State private var finished = false
-    @State private var startedAt = Date()
+    @State private var startedAt = StudyClock.now
 
     var body: some View {
         Group {
@@ -127,7 +127,7 @@ struct RemedialPracticeView: View {
         let catalog = try? await container.courseRepository.catalog()
         let memory = await memoryValue
         items = RemedialPracticeEngine.items(mistakes: memory.mistakes, catalog: catalog, written: await LibraryStore.shared.writtenTasks())
-        startedAt = .now
+        startedAt = StudyClock.now
         isLoading = false
     }
 
@@ -172,7 +172,7 @@ struct RemedialPracticeView: View {
         finished = true
         let total = items.count
         let score = total > 0 ? Double(resolvedCount) / Double(total) : 1
-        let minutes = max(1, Int(Date().timeIntervalSince(startedAt) / 60))
+        let minutes = max(1, Int(StudyClock.now.timeIntervalSince(startedAt) / 60))
         let points = resolvedCount * 2
         FeedbackSoundEngine.shared.play(.success)
         onFinish?()

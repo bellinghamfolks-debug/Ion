@@ -118,7 +118,7 @@ struct ReadingComprehensionLabView: View {
             titleAr: passage.titleAr,
             level: passage.level,
             score: score,
-            minutes: passage.estimatedMinutes,
+            minutes: StudyClock.minutes(usual: passage.estimatedMinutes),
             createdAt: .now,
             details: passage.questions.compactMap { question in
                 answers[question.id] == question.answer ? nil : "\(question.prompt): \(question.answer)"
@@ -240,7 +240,7 @@ struct ListeningComprehensionLabView: View {
                 titleAr: item.titleAr,
                 level: item.level,
                 score: score,
-                minutes: max(2, replayCount + 2),
+                minutes: StudyClock.minutes(usual: max(2, replayCount + 2)),
                 createdAt: .now,
                 details: [Lf("عدد مرات التشغيل: %@", "\(replayCount)")]
             ))
@@ -378,7 +378,7 @@ struct WritingStudioView: View {
                 titleAr: prompt.titleAr,
                 level: prompt.level,
                 score: value.overall,
-                minutes: max(3, wordCount / 12),
+                minutes: StudyClock.minutes(usual: max(3, wordCount / 12)),
                 createdAt: .now,
                 details: value.improvementsAr
             ))

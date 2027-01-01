@@ -23,6 +23,8 @@ final class DayPlanStore: ObservableObject {
     var isOpen = false
     /// The first thing on the next study day.
     @Published private(set) var tomorrow: Tomorrow?
+    /// The next lesson on the path, or what is left of the one that was begun.
+    @Published private var nextLesson: StudyItem?
 
     struct Tomorrow: Equatable {
         let days: Int
@@ -358,6 +360,7 @@ final class DayPlanStore: ObservableObject {
         result.steps = finished.map { DayStep(item: $0.item, reason: $0.reason, block: 0, rule: $0.rule) } + rest
         result.done = ids
         result.rejected = old.rejected
+        result.added = old.added
         result.took = old.took
         result.asked = old.asked
         return result
@@ -379,10 +382,13 @@ final class DayPlanStore: ObservableObject {
     private func preview(_ container: AppContainer, _ facts: Facts, now: Date) {
         let level = container.session.selectedLevel, week = container.settings.week, calendar = Calendar.current
         let next = Self.nextLessons(facts.catalog, facts.progress, level: level, limit: 1).first
+        nextLesson = next.map(memory.paced)
         tomorrow = (1...7).lazy.compactMap { offset -> Tomorrow? in
             guard let date = calendar.date(byAdding: .day, value: offset, to: now) else { return nil }
-            let kind = week.kind(of: date)
+            var kind = week.kind(of: date)
             guard kind != .rest else { return nil }
+            // A beginner has nothing to review yet, and that day will be one of study (`kind(on:)`).
+            if kind == .review, !Self.hasBasics(facts.progress) { kind = .study }
             return Tomorrow(days: offset, weekday: calendar.component(.weekday, from: date), kind: kind,
                             lesson: kind == .study ? next.map { LE($0.titleAr, $0.title) } : nil, secondHalf: next?.part == 2)
         }.first
@@ -443,7 +449,7 @@ final class DayPlanStore: ObservableObject {
     /// The day as it stands, for whoever has to explain or repair it later.
     private func journal() {
         guard let plan, !plan.steps.isEmpty else { return }
-        DayJournal.write(plan, progress: progress, cards: cards, minutes: minutesToday, defaults: defaults)
+        DayJournal.write(plan, progress: progress, cards: cards, minutes: Int(studied.rounded()), defaults: defaults)
     }
 
     private func change(_ edit: (inout DayPlan) -> Void) {
@@ -466,11 +472,58 @@ final class DayPlanStore: ObservableObject {
         memory.refuse(step.item.kind, on: Self.dayKey(.now))
         change { $0.skipped.insert(step.id) }
     }
-    /// How long a step really took, so that the next days are measured by the learner's own speed.
-    func timed(_ step: DayStep, minutes: Double) {
-        memory.timed(step.item.kind, planned: step.item.minutes, actual: minutes)
-        change { $0.took = ($0.took ?? [:]).merging([step.id: (minutes * 10).rounded() / 10]) { old, new in old + new } }
+    // MARK: Time really spent
+
+    private var onScreen: (step: DayStep, since: Date)?
+
+    /// The step the learner is in now, or nil when they are between steps.
+    func enter(_ step: DayStep?) {
+        settle()
+        onScreen = step.map { ($0, StudyClock.now) }
+        if step != nil { StudyClock.begin() }
     }
+
+    /// Writes down the time of the step on the screen. Somebody who leaves in the middle has studied too.
+    private func settle() {
+        guard let (step, since) = onScreen else { return }
+        let now = StudyClock.now, minutes = now.timeIntervalSince(since) / 60
+        onScreen = (step, now)
+        guard minutes >= 0.05, plan?.steps.contains(where: { $0.id == step.id }) == true else { return }
+        // A screen left open is not study: nobody needs more than two and a half times as long.
+        let most = Double(step.item.minutes) * 2.5 + 2, total = min(most, (plan?.took?[step.id] ?? 0) + minutes)
+        change { $0.took = ($0.took ?? [:]).merging([step.id: (total * 100).rounded() / 100]) { _, new in new } }
+    }
+
+    /// The step is done: the next days are measured by the learner's own speed.
+    func timed(_ step: DayStep) {
+        settle()
+        if let minutes = plan?.took?[step.id] { memory.timed(step.item.kind, planned: step.item.minutes, actual: minutes) }
+        save()
+    }
+
+    /// Real minutes of study today. What was finished outside the plan counts as well.
+    var studied: Double { max(plan?.spent ?? 0, Double(minutesToday)) }
+    var timeLeft: Int? { plan?.timeLeft(studied: studied) }
+    var isOverTime: Bool { plan?.isOverTime(studied: studied) ?? false }
+
+    /// The learner's time is over. What is left isn't owed: its rules ask again tomorrow, a little louder.
+    func stop() {
+        change { plan in
+            let left = plan.steps.filter { !plan.isOver($0) }
+            plan.passedOver = Array(Set(plan.passedOver ?? []).union(left.compactMap(\.rule))).sorted()
+            let gone = Set(left.map(\.id))
+            plan.steps.removeAll { gone.contains($0.id) }
+            plan.stopped = true
+        }
+    }
+
+    /// What goes best into the time that is left: the lesson that was begun, or whatever suits the learner.
+    func useTimeLeft(_ container: AppContainer) async -> DayStep? {
+        guard let left = timeLeft else { return nil }
+        if let step = onward, step.item.minutes <= left + 4 { add(step); return step }
+        return await addStep(container, room: left)
+    }
+
     func endRest(_ block: Int) { change { $0.rested.insert(block) } }
     func rate(_ feedback: DayFeedback) { change { $0.feedback = feedback } }
 
@@ -489,12 +542,41 @@ final class DayPlanStore: ObservableObject {
     }
 
     /// One more step, for whoever has time.
-    func addStep(_ container: AppContainer) async -> DayStep? {
+    func addStep(_ container: AppContainer, room: Int? = nil) async -> DayStep? {
         guard let plan, let facts = await self.facts(container, now: .now) else { return nil }
         let input = await self.input(container, facts, minutes: max(30, plan.goal), kind: .study, now: .now)
-        guard let step = DayPlanner.extra(in: plan, input) else { return nil }
-        change { $0.steps.append(step) }
+        guard let step = DayPlanner.extra(in: plan, input, room: room) else { return nil }
+        add(step)
         return step
+    }
+
+    /// The learner's own choice after the day was over, so it is counted beside the plan.
+    func add(_ step: DayStep) {
+        change { plan in
+            guard !plan.steps.contains(where: { $0.id == step.id }) else { return }
+            plan.steps.append(step)
+            plan.added = (plan.added ?? []).union([step.id])
+        }
+    }
+
+    /// The rest of the lesson, or the next one: five minutes that nobody has to take.
+    var onward: DayStep? { plan.flatMap { DayPlanner.onward(in: $0, next: nextLesson) } }
+
+    private static let askedKey = "day.longer.asked"
+
+    /// Another daily time to suggest. Nil almost always.
+    func longerDay(_ settings: AppSettings) -> Int? {
+        guard let plan, plan.isFinished, !plan.isExam, !settings.reduceLearningPressure, settings.selectedLearningPathway != .academicIELTS else { return nil }
+        return memory.longerDay(than: settings.effectiveDailyGoalMinutes, today: plan.day, asked: defaults.string(forKey: Self.askedKey))
+    }
+
+    /// `minutes` nil: the learner keeps their time. Today is over either way, and the new time begins with the next day.
+    func answerLongerDay(_ minutes: Int?, _ settings: AppSettings) {
+        defaults.set(Self.dayKey(.now), forKey: Self.askedKey)
+        objectWillChange.send()
+        guard let minutes else { return }
+        change { $0.goal = minutes }
+        settings.dailyGoalMinutes = minutes
     }
 
     /// A hard day: ten minutes in all.
@@ -536,8 +618,10 @@ final class DayPlanStore: ObservableObject {
     private func summary(of plan: DayPlan) -> PlanMemory.Day {
         let results = progress.practiceSessions.filter { Self.dayKey($0.createdAt) == plan.day }.map(\.score)
         let done = plan.steps.filter { plan.done.contains($0.id) }
+        // Only real minutes say that somebody has more time than they chose.
+        let extra = plan.day == Self.dayKey(.now) ? Int(studied) - plan.goal : memory.days.last { $0.day == plan.day }?.extra ?? 0
         return PlanMemory.Day(day: plan.day, kind: plan.kind, steps: plan.steps.count, done: done.count, feedback: plan.feedback,
-                              score: results.isEmpty ? nil : results.reduce(0, +) / Double(results.count), activities: Array(Set(done.map(\.item.kind.rawValue))).sorted(), passedOver: plan.passedOver)
+                              score: results.isEmpty ? nil : results.reduce(0, +) / Double(results.count), activities: Array(Set(done.map(\.item.kind.rawValue))).sorted(), passedOver: plan.passedOver, extra: extra > 0 ? extra : nil)
     }
 
     /// What the learner's other devices need in order to show the same day.

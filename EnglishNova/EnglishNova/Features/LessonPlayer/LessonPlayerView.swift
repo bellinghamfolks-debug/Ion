@@ -110,7 +110,7 @@ struct LessonPlayerView: View {
         }
         .onChange(of: model.phase) { _, phase in
             if phase == .result {
-                LessonDuration.record(lesson: model.lesson, seconds: Date().timeIntervalSince(model.startedAt))
+                LessonDuration.record(lesson: model.lesson, seconds: StudyClock.now.timeIntervalSince(model.startedAt))
             }
         }
         .task(id: "stall-\(model.currentIndex)") {
@@ -298,7 +298,7 @@ struct LessonPlayerView: View {
                 Text(LE("أنهيت نصف الدرس", "Half of the lesson is done"))
                     .font(.title2.bold())
                     .accessibilityAddTraits(.isHeader)
-                Text(LE("النصف الثاني أول ما ينتظرك في يومك القادم، ومكانك محفوظ.", "The other half is the first thing on your next day, and your place is saved."))
+                Text(LE("النصف الثاني أول ما ينتظرك في يومك القادم، ومكانك محفوظ. وإن بقي عندك وقت تجده أيضًا في نهاية يومك.", "The other half is the first thing on your next day, and your place is saved. If you have time left, you also find it at the end of your day."))
                     .multilineTextAlignment(.center)
                 Button(LE("عندي وقت، أكمل الدرس الآن", "I have time, finish it now")) { model.goOnAfterHalf() }
                     .buttonStyle(.bordered)
@@ -338,7 +338,7 @@ struct LessonPlayerView: View {
 
                 CoachTipCard(lesson: model.lesson, level: container.session.selectedLevel.rawValue, score: model.score,
                              correct: model.correctCount, total: model.evidence.count,
-                             seconds: Int(Date().timeIntervalSince(model.startedAt)), mistakes: model.coachMistakes)
+                             seconds: Int(StudyClock.now.timeIntervalSince(model.startedAt)), mistakes: model.coachMistakes)
 
                 NavigationLink {
                     LiveTutorCallView(lesson: model.lesson)

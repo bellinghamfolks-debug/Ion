@@ -272,7 +272,7 @@ struct WritingCoachView: View {
                 titleAr: LE("صحّح ما كتبته", "Correct what I wrote"),
                 level: session.selectedLevel,
                 score: Double(score) / 100,
-                minutes: min(15, max(2, wordCount / 20 + 1)),
+                minutes: StudyClock.minutes(usual: min(15, max(2, wordCount / 20 + 1))),
                 createdAt: .now,
                 details: Array((result.strengthsAr + result.improvementsAr).prefix(6))
             )

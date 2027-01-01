@@ -607,13 +607,31 @@ enum DayPlanner {
     }
 
     /// One more step, for whoever has time.
-    static func extra(in plan: DayPlan, _ input: Input) -> DayStep? {
+    /// `room`: minutes of the learner's own time that are left. Nil: they only said that they have more.
+    static func extra(in plan: DayPlan, _ input: Input, room: Int? = nil) -> DayStep? {
         var input = input
         input.rejected = plan.rejected.union(plan.steps.map(\.id))
         var builder = Builder(input, goal: max(10, input.minutes))
         for step in plan.steps { builder.given[step.item.skill, default: 0] += Double(step.item.minutes) }
-        guard let item = builder.pick(StudyPlanEngine.skills.filter { $0 != .vocabulary }, nil, room: 10, stretch: true) else { return nil }
+        let skills = StudyPlanEngine.skills.filter { $0 != .vocabulary }
+        guard let item = room.flatMap({ builder.pick(skills, nil, room: $0, stretch: false) }) ?? builder.pick(skills, nil, room: min(10, room ?? 10), stretch: true) else { return nil }
         return DayStep(item: item, reason: StepReason(kind: .added, detail: item.skill.rawValue), block: plan.steps.map(\.block).max() ?? 0)
+    }
+
+    /// What is left of the lesson, or the next one when the day had none: for whoever has a few more minutes after a day that is already complete.
+    static func onward(in plan: DayPlan, next: StudyItem?) -> DayStep? {
+        guard let next, plan.isFinished, !plan.isExam, plan.stopped != true, [.study, .comeback].contains(plan.kind), plan.feedback != .hard else { return nil }
+        let step: DayStep
+        if next.part == 2 {
+            step = DayStep(item: next, reason: StepReason(kind: .secondHalf), block: 0)
+        } else if plan.steps.contains(where: { $0.item.kind == .lesson && plan.done.contains($0.id) }) {
+            return nil
+        } else if plan.goal < 15 {
+            step = DayStep(item: next.firstHalf, reason: StepReason(kind: .firstHalf), block: 0)
+        } else {
+            step = DayStep(item: next, reason: StepReason(kind: .nextLesson), block: 0)
+        }
+        return plan.steps.contains { $0.id == step.id } || plan.rejected.contains(step.id) ? nil : step
     }
 
     /// The best thing to do now among these kinds.

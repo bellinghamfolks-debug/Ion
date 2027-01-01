@@ -124,9 +124,9 @@ struct OnboardingView: View {
     private var timeStep: some View {
         VStack(alignment: .leading, spacing: 14) {
             heading(LE("كم دقيقة في اليوم؟", "How many minutes a day?"),
-                    LE("القليل كل يوم أفضل من الكثير مرة واحدة.", "A little every day beats a lot once in a while."))
+                    LE("القليل كل يوم أفضل من الكثير مرة واحدة. ومدة المستوى تقدير لستين درسًا.", "A little every day beats a lot once in a while. The time for a level is an estimate for sixty lessons."))
             ForEach(minuteOptions, id: \.self) { value in
-                OptionRow(title: LE(ArabicCount.minutes(value), "\(value) minutes"), detail: Self.detail(value), systemImage: "clock.fill", selected: minutes == value) { minutes = value }
+                OptionRow(title: LE(ArabicCount.minutes(value), "\(value) minutes"), detail: pathway == .academicIELTS ? Self.detail(value) : Self.detail(value) + "\n" + LfE("المستوى في نحو %@", "A level in about %@", RoadAhead.levelTime(minutes: value, days: days, level: level ?? .a1)), systemImage: "clock.fill", selected: minutes == value) { minutes = value }
             }
         }
     }
@@ -156,6 +156,14 @@ struct OnboardingView: View {
                     level == nil ? LE("نبدأ باختبار مستواك، ثم يجهز يومك عليه.", "We start with your level test, and your day is built on it.") : LE("هكذا يبدأ، ثم تختار نتائجك ما بعده.", "This is how it starts; your results choose what follows."))
             InfoCard(title: LE("خطوات يومك", "The steps of your day"), systemImage: "list.number") {
                 ForEach(Array(parts.enumerated()), id: \.offset) { index, part in Text(verbatim: "\(index + 1). \(part)") }
+            }
+            if pathway != .academicIELTS {
+                InfoCard(title: LE("إلى أين تصل بهذا الوقت؟", "Where does this take you?"), systemImage: "map.fill", tint: AppTheme.accentTeal) {
+                    Text(LfE("تنهي مستوى كاملًا في نحو %@، وتتغير المدة بسرعتك أنت.", "You finish a whole level in about %@. It changes with your own pace.", RoadAhead.levelTime(minutes: minutes, days: days, level: level ?? .a1)))
+                    if minutes < 15 {
+                        Text(LfE("وبخمس دقائق أخرى كل يوم يصير نحو %@. يمكنك زيادتها متى شئت.", "With five more minutes a day it is about %@. You can add them at any time.", RoadAhead.levelTime(minutes: 15, days: days, level: level ?? .a1)))
+                    }
+                }
             }
             Toggle(isOn: $reminderOn) { Label(LE("ذكّرني في أيام دراستي", "Remind me on my study days"), systemImage: "bell.fill").font(.headline) }
                 .padding()

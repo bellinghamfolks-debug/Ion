@@ -45,7 +45,7 @@ final class LessonReviewSessionViewModel: ObservableObject {
     @Published var lastWasCorrect = false
     @Published var phase: Phase = .review
     @Published private(set) var evidence: [LessonExerciseEvidence] = []
-    @Published private(set) var startedAt = Date()
+    @Published private(set) var startedAt = StudyClock.now
 
     init(candidate: LessonReviewCandidate) {
         self.candidate = candidate
@@ -82,7 +82,7 @@ final class LessonReviewSessionViewModel: ObservableObject {
     }
 
     var elapsedMinutes: Int {
-        max(1, Int(Date().timeIntervalSince(startedAt) / 60))
+        max(1, Int(StudyClock.now.timeIntervalSince(startedAt) / 60))
     }
 
     func submit(response: String? = nil) {

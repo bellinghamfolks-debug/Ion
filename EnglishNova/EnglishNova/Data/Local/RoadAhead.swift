@@ -30,10 +30,31 @@ struct RoadAhead: Equatable {
     let isMeasured: Bool
     let stops: [Stop]
 
-    /// Lessons a day of this length usually holds.
-    static func planned(minutes: Int, days: Int) -> Double {
-        let daily = minutes < 15 ? 0.4 : (minutes < 25 ? 0.7 : (minutes < 180 ? 1 : 2))
+    /// Lessons a week, with the reviews, checks and tests that stand between them. Measured by walking whole levels day by day
+    /// (`testHowLongEachLevelTakes`), not guessed: short days spend many of their minutes on keeping what is known.
+    static func planned(minutes: Int, days: Int, level: CEFRLevel = .a2) -> Double {
+        let isBeginner = [.a0, .a1].contains(level), daily: Double
+        switch minutes {
+        case ..<10: daily = 0.028 * Double(max(1, minutes))
+        case ..<15: daily = 0.28
+        case ..<25: daily = 0.65
+        case ..<50: daily = 0.8
+        case ..<75: daily = isBeginner ? 1.05 : 0.95
+        case ..<105: daily = isBeginner ? 1.4 : 0.95
+        case ..<180: daily = isBeginner ? 1.8 : 0.95
+        default: daily = isBeginner ? 1.8 : 1.4
+        }
         return daily * Double(max(1, days))
+    }
+
+    /// About how long a level of sixty lessons takes: "نحو" always stands before it. Days of review teach nothing new, so they don't count.
+    static func levelTime(minutes: Int, days: Set<Int>, level: CEFRLevel, lessons: Int = 60) -> String {
+        let studied = days.subtracting(StudyWeek.standardReview(days).map { [$0] } ?? []).count
+        let exact = Double(lessons) / planned(minutes: minutes, days: studied, level: level) * 7 / 30.4
+        // Half a month matters while there are few of them.
+        let halves = exact < 6 ? max(2, Int((exact * 2).rounded())) : Int(exact.rounded()) * 2, months = halves / 2, isHalf = halves % 2 == 1
+        return LE(ArabicCount.phrase(months, one: "شهر", two: "شهرين", few: "أشهر", many: "شهرًا") + (isHalf ? " ونصف" : ""),
+                  isHalf ? "\(months).5 months" : (months == 1 ? "a month" : "\(months) months"))
     }
 
     static func make(course: CourseLevel?, progress: UserProgressSnapshot, cards: [ReviewCard], rules: [String], week: StudyWeek, minutes: Int, now: Date = .now) -> RoadAhead {
@@ -42,7 +63,7 @@ struct RoadAhead: Equatable {
         let weeks = min(4, max(1, now.timeIntervalSince(first) / (7 * 86_400)))
         let studied = week.days.subtracting(week.review.map { [$0] } ?? []).count
         let isMeasured = recent >= 3
-        let pace = isMeasured ? Double(recent) / weeks : planned(minutes: minutes, days: studied)
+        let pace = isMeasured ? Double(recent) / weeks : planned(minutes: minutes, days: studied, level: course?.level ?? .a2)
         var stops: [Stop] = []
         func after(_ days: Double) -> Date { now.addingTimeInterval(days * 86_400) }
         // The pace itself is uncertain, the more so the fewer lessons it is taken from.

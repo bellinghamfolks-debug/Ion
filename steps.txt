@@ -1,0 +1,189 @@
+[feature-test] ok   the level can be left to the test
+[feature-test] ok   the day is shown before it starts
+[feature-test] STEP OK   1 Onboarding
+[feature-test] ok   the first lesson opened by itself
+[feature-test] ok   the step says why it was chosen
+[feature-test] ok   the page between steps
+[feature-test] ok   the lesson opened again
+[feature-test] ok   half of the lesson is a whole step
+[feature-test] ok   Next appears when the step is done
+[feature-test] ok   Next after speaking
+[feature-test] ok   the day ends
+[feature-test] ok   the question at the end
+[feature-test] ok   the day can be closed
+[feature-test] ok   Today shows that the day is done
+[feature-test] ok   the rest of the lesson is offered
+[feature-test] ok   the lesson goes on from the middle
+[feature-test] ok   it can still be put away
+[feature-test] ok   and the day is over again
+[feature-test] ok   it isn't offered twice
+[feature-test] STEP OK   1b The first day, step by step
+[feature-test] ok   tab اليوم exists
+[feature-test] ok   tab الدروس exists
+[feature-test] ok   tab تدرّب exists
+[feature-test] ok   tab أنا exists
+[feature-test] ok   the first day is simple
+[feature-test] ok   everything can be shown
+[feature-test] ok   door talk exists
+[feature-test] ok   door talk suggests something
+[feature-test] ok   door listening exists
+[feature-test] ok   door listening suggests something
+[feature-test] ok   door reading exists
+[feature-test] ok   door reading suggests something
+[feature-test] ok   door speaking exists
+[feature-test] ok   door speaking suggests something
+[feature-test] ok   door writing exists
+[feature-test] ok   door writing suggests something
+[feature-test] ok   door grammar exists
+[feature-test] ok   door grammar suggests something
+[feature-test] ok   door tests exists
+[feature-test] ok   door tests suggests something
+[feature-test] ok   door games exists
+[feature-test] ok   door games suggests something
+[feature-test] STEP OK   2 Tabs and doors
+[feature-test] ok   a lesson is listed in the path
+[feature-test] ok   lesson reached its result
+[feature-test] ok   result saved automatically
+[feature-test] ok   coach card shown
+[feature-test] STEP OK   3 Lesson (signed out)
+[feature-test] ℹ️ POST /api/englishnova/auth/register → 201
+[feature-test] ℹ️ account created through server API
+[feature-test] ok   app signed in with the new account
+[feature-test] STEP OK   4 Create account
+[feature-test] ok   a lesson is listed in the path
+[feature-test] ok   lesson reached its result
+[feature-test] ok   result saved automatically
+[feature-test] ok   coach card shown
+[feature-test] STEP OK   5 Lesson signed in
+[feature-test] ok   library is behind the door listening
+[feature-test] ok   screen library opened
+[feature-test] ok   audio-lessons is behind the door listening
+[feature-test] ok   screen audio-lessons opened
+[feature-test] ok   hear-write is behind the door listening
+[feature-test] ok   dictation is behind the door listening
+[feature-test] ok   screen dictation opened
+[feature-test] ok   braille is behind the door reading
+[feature-test] ok   screen braille opened
+[feature-test] ok   skills-reading is behind the door reading
+[feature-test] ok   screen skills-reading opened
+[feature-test] ok   hard-sounds is behind the door speaking
+[feature-test] ok   sounds is behind the door speaking
+[feature-test] ok   screen sounds opened
+[feature-test] ok   rhythm is behind the door speaking
+[feature-test] ok   screen rhythm opened
+[feature-test] ok   repeat is behind the door speaking
+[feature-test] ok   echo is behind the door speaking
+[feature-test] ok   screen echo opened
+[feature-test] ok   one-minute is behind the door speaking
+[feature-test] ok   screen one-minute opened
+[feature-test] ok   voice-diary is behind the door speaking
+[feature-test] ok   screen voice-diary opened
+[feature-test] ok   grammar-all is behind the door grammar
+[feature-test] ok   contrast is behind the door grammar
+[feature-test] ok   screen contrast opened
+[feature-test] ok   top-words is behind the door grammar
+[feature-test] ok   screen top-words opened
+[feature-test] ok   phrases is behind the door grammar
+[feature-test] ok   screen phrases opened
+[feature-test] ok   letters is behind the door grammar
+[feature-test] ok   screen letters opened
+[feature-test] ok   careers is behind the door grammar
+[feature-test] ok   screen careers opened
+[feature-test] ok   step-forms is behind the door tests
+[feature-test] ok   screen step-forms opened
+[feature-test] ok   mock is behind the door tests
+[feature-test] ok   screen mock opened
+[feature-test] ok   pathways is behind the door tests
+[feature-test] ok   screen pathways opened
+[feature-test] ok   screen أين أنا بصدق opened
+[feature-test] ok   screen شهاداتي opened
+[feature-test] ok   screen مجموعات الأصدقاء opened
+[feature-test] ok   screen دفتر المفردات opened
+[feature-test] STEP OK   5b Every new screen opens
+[feature-test] ok   writing-course is behind the door writing
+[feature-test] ok   writing-course lists its content
+[feature-test] ok   produce is behind the door writing
+[feature-test] ok   produce lists its content
+[feature-test] ok   articles is behind the door reading
+[feature-test] ok   articles lists its content
+[feature-test] ok   situations is behind the door listening
+[feature-test] ok   situations lists its content
+[feature-test] ok   missions is behind the door speaking
+[feature-test] ok   missions lists its content
+[feature-test] ok   hard-sounds is behind the door speaking
+[feature-test] ok   sound-drills is behind the door speaking
+[feature-test] ok   sound-drills lists its content
+[feature-test] ok   grammar-all is behind the door grammar
+[feature-test] ok   grammar-course is behind the door grammar
+[feature-test] ok   grammar lessons are listed
+[feature-test] ok   a written exercise exists
+[feature-test] ok   a wrong answer gets a second try
+[feature-test] ok   the answer is shown with its reason
+[feature-test] STEP OK   5b2 Courses and the daily plan
+[feature-test] ok   the search box is there
+[feature-test] ok   search finds grammar rules
+[feature-test] ok   a result can be opened
+[feature-test] ok   course progress is shown
+[feature-test] ok   course badges are listed
+[feature-test] STEP OK   5b3 Search and course progress
+[feature-test] ok   library is behind the door listening
+[feature-test] ok   an A1 episode is listed
+[feature-test] ok   the series lists its parts
+[feature-test] ok   play button exists
+[feature-test] STEP OK   5c Library: a full episode
+[feature-test] ok   audio-lessons is behind the door listening
+[feature-test] ok   an audio lesson is listed
+[feature-test] ok   audio lesson plays
+[feature-test] STEP OK   5d Audio lesson
+[feature-test] ok   group name field
+[feature-test] ok   group created with a shared goal
+[feature-test] STEP OK   5e Friend group
+[feature-test] STEP SKIP 5f Today's news (paid, not requested)
+[feature-test] ok   coach is behind the door talk
+[feature-test] ok   a place to tell the coach something
+[feature-test] STEP OK   6 The coach's page
+[feature-test] STEP SKIP 7 Live tutor call (paid, not requested)
+[feature-test] STEP SKIP 8 Daily episode (paid, not requested)
+[feature-test] STEP SKIP 9 Interactive story (paid, not requested)
+[feature-test] ok   games is behind the door games
+[feature-test] ok   game تحدّي اليوم played to the end
+[feature-test] ok   games is behind the door games
+[feature-test] ok   game التقط الكلمة played to the end
+[feature-test] ok   games is behind the door games
+[feature-test] ok   game قنبلة المعاني played to the end
+[feature-test] ok   games is behind the door games
+[feature-test] ok   game خمّن اللهجة played to the end
+[feature-test] ok   games is behind the door games
+[feature-test] ok   game الأصوات المتشابهة played to the end
+[feature-test] ok   games is behind the door games
+[feature-test] ok   game ذاكرة الأصوات played to the end
+[feature-test] ok   games is behind the door games
+[feature-test] ok   game المسابقة الكبرى played to the end
+[feature-test] STEP OK   10 Audio games
+[feature-test] ok   placement is behind the door tests
+[feature-test] ok   adaptive test asked between 12 and 25 questions (12)
+[feature-test] ok   writing part shown
+[feature-test] ok   placement result shown
+[feature-test] ok   placement result saved automatically
+[feature-test] ok   placement level applied
+[feature-test] STEP OK   10b Placement test
+[feature-test] ok   my day and week
+[feature-test] ok   the days of the week
+[feature-test] ok   voice settings
+[feature-test] ok   natural voice settings shown
+[feature-test] ok   advanced settings
+[feature-test] ok   Arabic instructions option exists
+[feature-test] ok   content update link exists
+[feature-test] ok   content update button is enabled
+[feature-test] ok   the published content is offered
+[feature-test] ok   the whole content is downloaded and installed
+[feature-test] ok   after the update the content is the latest
+[feature-test] ok   privacy controls link exists
+[feature-test] ok   privacy settings loaded from the server
+[feature-test] ok   diagnostics link exists
+[feature-test] ok   send report button exists
+[feature-test] ok   diagnostic report sent and numbered
+[feature-test] STEP OK   11 Settings and voices
+[feature-test] ok   test account deleted
+[feature-test] STEP OK   12 Delete test account
+[feature-test] ℹ️ DELETE /api/englishnova/me → 401

@@ -1,0 +1,188 @@
+ok   the level can be left to the test
+ok   the day is shown before it starts
+STEP OK   1 Onboarding
+ok   the first lesson opened by itself
+ok   the step says why it was chosen
+ok   the page between steps
+ok   the lesson opened again
+ok   half of the lesson is a whole step
+ok   Next appears when the step is done
+ok   Next after speaking
+ok   the day ends
+ok   the question at the end
+ok   the day can be closed
+ok   Today shows that the day is done
+ok   the rest of the lesson is offered
+ok   the lesson goes on from the middle
+ok   it can still be put away
+ok   and the day is over again
+ok   it isn't offered twice
+STEP OK   1b The first day, step by step
+ok   tab اليوم exists
+ok   tab الدروس exists
+ok   tab تدرّب exists
+ok   tab أنا exists
+ok   the first day is simple
+ok   everything can be shown
+ok   door talk exists
+ok   door talk suggests something
+ok   door listening exists
+ok   door listening suggests something
+ok   door reading exists
+ok   door reading suggests something
+ok   door speaking exists
+ok   door speaking suggests something
+ok   door writing exists
+ok   door writing suggests something
+ok   door grammar exists
+ok   door grammar suggests something
+ok   door tests exists
+ok   door tests suggests something
+ok   door games exists
+ok   door games suggests something
+STEP OK   2 Tabs and doors
+ok   a lesson is listed in the path
+ok   lesson reached its result
+ok   result saved automatically
+ok   coach card shown
+STEP OK   3 Lesson (signed out)
+ℹ️ POST /api/englishnova/auth/register → 201
+ℹ️ account created through server API
+ok   app signed in with the new account
+STEP OK   4 Create account
+ok   a lesson is listed in the path
+ok   lesson reached its result
+ok   result saved automatically
+ok   coach card shown
+STEP OK   5 Lesson signed in
+ok   library is behind the door listening
+ok   screen library opened
+ok   audio-lessons is behind the door listening
+ok   screen audio-lessons opened
+ok   hear-write is behind the door listening
+ok   dictation is behind the door listening
+ok   screen dictation opened
+ok   braille is behind the door reading
+ok   screen braille opened
+ok   skills-reading is behind the door reading
+ok   screen skills-reading opened
+ok   hard-sounds is behind the door speaking
+ok   sounds is behind the door speaking
+ok   screen sounds opened
+ok   rhythm is behind the door speaking
+ok   screen rhythm opened
+ok   repeat is behind the door speaking
+ok   echo is behind the door speaking
+ok   screen echo opened
+ok   one-minute is behind the door speaking
+ok   screen one-minute opened
+ok   voice-diary is behind the door speaking
+ok   screen voice-diary opened
+ok   grammar-all is behind the door grammar
+ok   contrast is behind the door grammar
+ok   screen contrast opened
+ok   top-words is behind the door grammar
+ok   screen top-words opened
+ok   phrases is behind the door grammar
+ok   screen phrases opened
+ok   letters is behind the door grammar
+ok   screen letters opened
+ok   careers is behind the door grammar
+ok   screen careers opened
+ok   step-forms is behind the door tests
+ok   screen step-forms opened
+ok   mock is behind the door tests
+ok   screen mock opened
+ok   pathways is behind the door tests
+ok   screen pathways opened
+ok   screen أين أنا بصدق opened
+ok   screen شهاداتي opened
+ok   screen مجموعات الأصدقاء opened
+ok   screen دفتر المفردات opened
+STEP OK   5b Every new screen opens
+ok   writing-course is behind the door writing
+ok   writing-course lists its content
+ok   produce is behind the door writing
+ok   produce lists its content
+ok   articles is behind the door reading
+ok   articles lists its content
+ok   situations is behind the door listening
+ok   situations lists its content
+ok   missions is behind the door speaking
+ok   missions lists its content
+ok   hard-sounds is behind the door speaking
+ok   sound-drills is behind the door speaking
+ok   sound-drills lists its content
+ok   grammar-all is behind the door grammar
+ok   grammar-course is behind the door grammar
+ok   grammar lessons are listed
+ok   a written exercise exists
+ok   a wrong answer gets a second try
+ok   the answer is shown with its reason
+STEP OK   5b2 Courses and the daily plan
+ok   the search box is there
+ok   search finds grammar rules
+ok   a result can be opened
+ok   course progress is shown
+ok   course badges are listed
+STEP OK   5b3 Search and course progress
+ok   library is behind the door listening
+ok   an A1 episode is listed
+ok   the series lists its parts
+ok   play button exists
+STEP OK   5c Library: a full episode
+ok   audio-lessons is behind the door listening
+ok   an audio lesson is listed
+ok   audio lesson plays
+STEP OK   5d Audio lesson
+ok   group name field
+ok   group created with a shared goal
+STEP OK   5e Friend group
+STEP SKIP 5f Today's news (paid, not requested)
+ok   coach is behind the door talk
+ok   a place to tell the coach something
+STEP OK   6 The coach's page
+STEP SKIP 7 Live tutor call (paid, not requested)
+STEP SKIP 8 Daily episode (paid, not requested)
+STEP SKIP 9 Interactive story (paid, not requested)
+ok   games is behind the door games
+ok   game تحدّي اليوم played to the end
+ok   games is behind the door games
+ok   game التقط الكلمة played to the end
+ok   games is behind the door games
+ok   game قنبلة المعاني played to the end
+ok   games is behind the door games
+ok   game خمّن اللهجة played to the end
+ok   games is behind the door games
+ok   game الأصوات المتشابهة played to the end
+ok   games is behind the door games
+ok   game ذاكرة الأصوات played to the end
+ok   games is behind the door games
+ok   game المسابقة الكبرى played to the end
+STEP OK   10 Audio games
+ok   placement is behind the door tests
+ok   adaptive test asked between 12 and 25 questions (12)
+ok   writing part shown
+ok   placement result shown
+ok   placement result saved automatically
+ok   placement level applied
+STEP OK   10b Placement test
+ok   my day and week
+ok   the days of the week
+ok   voice settings
+ok   natural voice settings shown
+ok   advanced settings
+ok   Arabic instructions option exists
+ok   content update link exists
+ok   content update button is enabled
+ok   the published content is offered
+ok   the whole content is downloaded and installed
+ok   after the update the content is the latest
+ok   privacy controls link exists
+ok   privacy settings loaded from the server
+ok   diagnostics link exists
+ok   send report button exists
+ok   diagnostic report sent and numbered
+STEP OK   11 Settings and voices
+ok   test account deleted
+STEP OK   12 Delete test account

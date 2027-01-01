@@ -1,0 +1,2 @@
+Test Case '-[EnglishNovaUITests.EnglishNovaFeatureTests testEveryFeature]' started.
+Test Case '-[EnglishNovaUITests.EnglishNovaFeatureTests testEveryFeature]' passed (2543.880 seconds).
